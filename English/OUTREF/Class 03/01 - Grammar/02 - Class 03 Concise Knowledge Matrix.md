@@ -21,12 +21,14 @@
 
 #### A. NF đảm nhiệm ba vai trò trong câu (SOC)
 
+> **Phần chữ màu xanh là NF** — hãy nhận diện toàn bộ danh từ/cụm danh từ, đại từ hoặc danh động từ đang đảm nhiệm vai trò S, O hoặc C.
+
 | STT | NF | **Subject (S)** | **Object (O)** | **Complement (C)** |
 |---|---|---|---|---|
-| **1a** | **NF1 — Noun** | A student goes to school. | I meet a student.<br>I dance with a student. | John is a student. |
-| **1b** | **eNF1 —<br>Adj + N<br>từ bổ nghĩa + N** | A nice girl follows me.<br>Which man works? | I see a nice girl.<br>I agree with a nice girl.<br>Which man do you see? | My niece is a nice girl.<br>Which man is that? |
-| **2** | **NF2 — Pronoun** | She makes a cake. | You hate her.<br>He thinks of her. | It's hers. |
-| **3** | **NF3 — Gerund** | Swimming is good. | I like swimming.<br>I exercise by swimming. | My hobby is swimming. |
+| **1a** | **NF1 — Noun** | <span style="color:#22D3EE"><strong>A student</strong></span> goes to school. | I meet <span style="color:#22D3EE"><strong>a student</strong></span>.<br>I dance with <span style="color:#22D3EE"><strong>a student</strong></span>. | John is <span style="color:#22D3EE"><strong>a student</strong></span>. |
+| **1b** | **eNF1 —<br>Adj + N<br>từ bổ nghĩa + N** | <span style="color:#22D3EE"><strong>A nice girl</strong></span> follows me.<br><span style="color:#22D3EE"><strong>Which man</strong></span> works? | I see <span style="color:#22D3EE"><strong>a nice girl</strong></span>.<br>I agree with <span style="color:#22D3EE"><strong>a nice girl</strong></span>.<br><span style="color:#22D3EE"><strong>Which man</strong></span> do you see? | My niece is <span style="color:#22D3EE"><strong>a nice girl</strong></span>.<br><span style="color:#22D3EE"><strong>Which man</strong></span> is that? |
+| **2** | **NF2 — Pronoun** | <span style="color:#22D3EE"><strong>She</strong></span> makes a cake. | You hate <span style="color:#22D3EE"><strong>her</strong></span>.<br>He thinks of <span style="color:#22D3EE"><strong>her</strong></span>. | It's <span style="color:#22D3EE"><strong>hers</strong></span>. |
+| **3** | **NF3 — Gerund** | <span style="color:#22D3EE"><strong>Swimming</strong></span> is good. | I like <span style="color:#22D3EE"><strong>swimming</strong></span>.<br>I exercise by <span style="color:#22D3EE"><strong>swimming</strong></span>. | My hobby is <span style="color:#22D3EE"><strong>swimming</strong></span>. |
 
 #### B. Nhận diện SOC qua câu hỏi
 
