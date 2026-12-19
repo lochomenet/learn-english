@@ -2,7 +2,7 @@
 
 ## 1. Khung tạo câu đúng — Noun Functions và Verb Functions
 
-### 2.1 Noun Functions (NF)
+### 1.1 Noun Functions (NF)
 
 > **Cách học:** Nhìn NF qua ba vị trí **Subject (S) – Object (O) – Complement (C)** như bảng trong Lesson 01. Lesson 02 giúp nhận diện thêm các **eNF1** có từ bổ nghĩa hoặc từ hỏi đứng trước danh từ. Giữ ví dụ theo lesson để dễ đối chiếu với bài học gốc.
 
@@ -32,7 +32,7 @@
 
 **Nguồn:** Lesson 01 — *Where? / Place*, mục *A. Noun Functions*; Lesson 02 — *3 Verb Functions*, mục *E–G: Noun Function và SOC*.
  
-### 2.2 Four Verb Functions (VF)
+### 1.2 Four Verb Functions (VF)
 
 > **Cách nhận diện:** Chú ý động từ chính được tô xanh. VF4 được chia thành **VF4a** và **VF4b** để phân biệt hai cách sắp xếp DO và IO.
 
