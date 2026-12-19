@@ -21,12 +21,17 @@
 
 #### A. NF đảm nhiệm ba vai trò trong câu (SOC)
 
-| NF | **Subject (S)** | **Object (O)** | **Complement (C)** |
-|---|---|---|---|
-| **NF1 — Noun** | A student goes to school. | I meet a student. / I dance with a student. | John is a student. |
-| **eNF1 — Adj + N / từ bổ nghĩa + N** | A nice girl follows me. / Which man works? | I see a nice girl. / I agree with a nice girl. / Which man do you see? | My niece is a nice girl. / Which man is that? |
-| **NF2 — Pronoun** | She makes a cake. | You hate her. / He thinks of her. | It's hers. |
-| **NF3 — Gerund** | Swimming is good. | I like swimming. / I exercise by swimming. | My hobby is swimming. |
+| STT | NF | **Subject (S)** | **Object (O)** | **Complement (C)** |
+|---|---|---|---|---|
+| **1a** | **NF1 — Noun** | A student goes to school. | I meet a student. | John is a student. |
+|  |  |  | I dance with a student. |  |
+| **1b** | **eNF1 — Adj + N / từ bổ nghĩa + N** | A nice girl follows me. | I see a nice girl. | My niece is a nice girl. |
+|  |  | Which man works? | I agree with a nice girl. | Which man is that? |
+|  |  |  | Which man do you see? |  |
+| **2** | **NF2 — Pronoun** | She makes a cake. | You hate her. | It's hers. |
+|  |  |  | He thinks of her. |  |
+| **3** | **NF3 — Gerund** | Swimming is good. | I like swimming. | My hobby is swimming. |
+|  |  |  | I exercise by swimming. |  |
 
 #### B. Nhận diện SOC qua câu hỏi
 
