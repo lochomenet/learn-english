@@ -9,10 +9,10 @@
 | 3 | [Verb Functions (VF)](#3-verb-functions-vf) |
 | 4 | [Sentence Expansion — Long Sentence (LS)](#4-sentence-expansion--long-sentence-ls) |
 | 5 | [Adverb Patterns — HOW, WHERE, WHEN, WHY, PURPOSE](#5-adverb-patterns--how-where-when-why-purpose) |
-| 6 | [Các cấu trúc động từ trọng tâm](#6-các-cấu-trúc-động-từ-trọng-tâm) |
-| 7 | [Tenses và Verb Changes](#7-tenses-và-verb-changes) |
-| 8 | [Prepositions và Conjunctions](#8-prepositions-và-conjunctions) |
-| 9 | [WH-Question Patterns](#9-wh-question-patterns) |
+| 6 | [WH-Question Patterns](#6-wh-question-patterns) |
+| 7 | [Các cấu trúc động từ trọng tâm](#7-các-cấu-trúc-động-từ-trọng-tâm) |
+| 8 | [Tenses và Verb Changes](#8-tenses-và-verb-changes) |
+| 9 | [Prepositions và Conjunctions](#9-prepositions-và-conjunctions) |
 | 10 | [Application Patterns](#10-application-patterns) |
 
 ---
@@ -67,7 +67,7 @@
 
 | Trường hợp | Công thức / dạng | Ví dụ | Lưu ý |
 |---|---|---|---|
-| **Simple Present** | S + V(s/es) | He **works**. | Ngôi thứ ba số ít thường thêm -s/-es. Xem thêm Section 7. |
+| **Simple Present** | S + V(s/es) | He **works**. | Ngôi thứ ba số ít thường thêm -s/-es. Xem thêm Section 8. |
 | **Simple Past** | S + V2/ed | He **worked**. | Dùng dạng quá khứ. Xem thêm Section 7. |
 | **Present Continuous** | be + V-ing | She is **working**. | V-ing thuộc thì tiếp diễn, không phải Gerund. |
 | **Gerund** | V-ing làm danh từ | **Swimming** is fun. | Cùng hình thức V-ing nhưng chức năng khác với thì tiếp diễn. |
@@ -196,122 +196,7 @@
 | Purpose clause | so that / in order that + S + modal + V | I left early so that I shouldn't be late.<br>I cancelled my trip in order that I may stay home. |
 | Purpose clause (mẫu trong giáo trình) | that + S + modal + V | I study English so that I can go overseas. |
 
-## 6. Các cấu trúc động từ trọng tâm
-
-### 6.1 To Be — Present và Past
-
-| Chủ ngữ | Present | Past |
-|---|---|---|
-| I | am | was |
-| You / We / They | are | were |
-| He / She / It | is | was |
-
-| Dạng câu | Công thức | Ví dụ / ghi nhớ |
-|---|---|---|
-| Affirmative | S + am/is/are/was/were + ... | She is happy. |
-| Negative | S + be + not + ... | She is not happy. |
-| Interrogative | Be + S + ...? | Is she happy? |
-| Interro-negative | Be + not + S...? / Be contraction | Isn't she happy? |
-| **Ghi nhớ** | Đảo **am/is/are/was/were** lên trước Subject khi đặt câu hỏi với To Be. | **Không thêm do/does/did** trong câu hỏi với To Be. |
-
-### 6.2 Adjective và Adjective + Preposition
-
-| Nhóm | Dấu hiệu / ví dụ | Ghi chú |
-|---|---|---|
-| Adjective sau To Be | He is handsome. | Adjective làm Complement cho Subject. |
-| Adjective trước noun | He is a handsome man. | Bổ nghĩa cho noun. |
-| Adjective + preposition | I am interested in this lesson.<br>She is proud of her family.<br>He is worried about the exam.<br>I am afraid of snakes. | Học adjective cùng giới từ đi kèm. |
-| Adjective + preposition | I am tired of swimming.<br>She is capable of singing. | Ví dụ thuộc nhóm V-ing, xem Section 1 — Bảng 1. |
-| Khả năng | She is able to dance. | Ví dụ thuộc nhóm To + V, xem Section 1 — Bảng 2. |
-| Đánh giá hành động | It is easy to answer. | Ví dụ thuộc nhóm To + V, xem Section 1 — Bảng 2. |
-| for/of + person | It is good for you to stay home.<br>It is kind of you to help me. | Ví dụ thuộc nhóm To + V, xem Section 1 — Bảng 2; for đánh giá hành động, of nhận xét người. |
-| Enough / Too | He is clever enough to learn quickly.<br>He is too lazy to learn new skills. | Ví dụ thuộc nhóm To + V, xem Section 1 — Bảng 2. |
-
-### 6.3 Degree và Frequency
-
-| Nhóm | Từ / Pattern | Vị trí / cách dùng |
-|---|---|---|
-| Adverbs of degree | very, fairly, pretty, rather, quite, too, really, extremely | Thường đứng trước adjective/adverb |
-| so...that | so + adjective/adverb + that + clause | so dùng với adjective/adverb theo Lesson 10 |
-| such...that | such + NF / noun phrase + that + clause | such dùng với NF / noun phrase theo Lesson 10 |
-| Adverbs of frequency | always, usually, often, frequently, sometimes, seldom, rarely, never | Trước động từ thường; sau To Be |
-
-### 6.4 Phrasal Verbs — phân nhóm theo cách dùng
-
-| Nhóm | Pattern / ví dụ | Nghĩa / ghi nhớ |
-|---|---|---|
-| Transitive 2-word verbs | I gave away my old books.<br>I picked up my sister after work.<br>I put off the meeting until Friday. | Có object; một số cụm có thể tách |
-| Intransitive 2-word verbs | My sister dresses up for the party.<br>He fell behind his classmates.<br>They gave up after several attempts. | Không có Direct Object trong cách phân loại của lesson |
-| 3-word verbs | I catch up with my classmates.<br>I brush up on my grammar before the test.<br>She keeps up with the latest news. | Học cả cụm và giới từ/particle đi kèm |
-| **Tách được — separable** | Verb + particle + noun / Verb + noun + particle / Verb + pronoun + particle | I check over my homework.<br>I check my homework over.<br>I check it over. |
-| **Không tự suy rộng** | Khả năng tách tùy từng phrasal verb | Học theo từng cụm cụ thể trong lesson. |
-
-## 7. Tenses và Verb Changes
-
-### 7.1 Tense overview
-
-| Tense | Affirmative | Negative | Question | Time cues |
-|---|---|---|---|---|
-| Simple Present | S + V(s/es) | S + do/does not + V | Do/Does + S + V? | every day, usually, often |
-| Simple Past | S + V2/ed | S + did not + V | Did + S + V? | yesterday, last week, ago |
-| Simple Future | S + will + V | S + will not (won't) + V | Will + S + V? | tomorrow, next week |
-
-### 7.2 Past Simple — quy tắc viết -ed
-
-| Trường hợp | Quy tắc | Ví dụ |
-|---|---|---|
-| Kết thúc bằng e | + d | I danced yesterday. |
-| Phụ âm + y | y → ied | I studied English last night. |
-| Nguyên âm + y | + ed | The children played outside. |
-| Một nguyên âm + một phụ âm (mẫu phù hợp) | Gấp đôi phụ âm + ed | The driver stopped the car. |
-| Hai âm tiết, nhấn âm cuối theo mẫu lesson | Gấp đôi phụ âm + ed | She admitted her mistake. |
-| Hai âm tiết, nhấn âm đầu theo mẫu lesson | + ed | I visited my aunt last week. |
-
-### 7.3 Pronunciation of -ed
-
-| Phát âm | Khi nào | Ví dụ trong lesson |
-|---|---|---|
-| /t/ | Sau âm vô thanh | I crossed the road.<br>She fixed the bicycle.<br>He washed the dishes. |
-| /d/ | Sau âm hữu thanh | Someone robbed the shop.<br>I cleaned my room.<br>She loved the film. |
-| /ɪd/ | Sau /t/ hoặc /d/ | I wanted a new book.<br>We visited our grandparents.<br>She needed some help. |
-
-### 7.4 Simple Future — will
-
-| Hình thức | Công thức | Ví dụ |
-|---|---|---|
-| Affirmative | S + will + V | I will see him tomorrow. |
-| Negative | S + will not (won't) + V | I won't see him tomorrow. |
-| Interrogative | Will + S + V? | Will you see him tomorrow? |
-| Interro-negative | Won't + S + V? | Won't you see him tomorrow? |
-| **Future + time / condition clauses — Lesson 16** | Sau when, before, after, while, whenever, as soon as, once, until/till, as long as, if, unless: dùng **Present Simple** trong mệnh đề thời gian/điều kiện theo mẫu lesson. | I will call you when I arrive. |
-
-## 8. Prepositions và Conjunctions
-
-### 8.1 Prepositions — giới từ đi với object
-
-| Ý nghĩa | Prepositions / phrases | Object theo sau |
-|---|---|---|
-| Place | in, on, at, under, behind, between, among, next to, in front of | noun / pronoun / noun phrase |
-| Time | at, on, in, since, before, after, by, for, until, within, during | noun / time phrase |
-| Manner / means | by, on, with, without | noun / pronoun; cấu trúc với hành động xem Section 1 — Bảng 1 |
-| Reason | due to, because of, thanks to, owing to | noun / noun phrase |
-| Adjective combinations | interested in, worried about, proud of, afraid of, similar to, tired of, capable of | noun / pronoun; ví dụ hành động xem Section 1 — Bảng 1 |
-| **Cấu trúc cần nhớ** | Preposition giới thiệu object | Object có thể là noun, pronoun, noun phrase hoặc Gerund (xem Section 1 — Bảng 1). |
-
-### 8.2 Conjunctions — liên từ nối ý
-
-| Ý nghĩa | Conjunctions tiêu biểu | Cấu trúc |
-|---|---|---|
-| Bổ sung | and | clause + and + clause |
-| Kết quả | so | clause + so + clause |
-| Tương phản | but, yet, although, though, even though, however, nevertheless | clause + conjunction + clause |
-| Lý do | because, since, as, now that, inasmuch as | conjunction + S + V |
-| Mục đích | so that, in order that, that (mẫu trong giáo trình) | conjunction + S + modal + V |
-| Thời gian | when, before, after, while, whenever, as soon as, once, until, till | conjunction + S + V |
-| Điều kiện | if, unless, as long as | conjunction + S + V |
-| **Ghi nhớ** | Conjunction có thể nối **2 words, 2 phrases hoặc 2 clauses**. | Một clause có hình thức một Correct Sentence (CS) theo cách trình bày trong lesson. |
-
-## 9. WH-Question Patterns
+## 6. WH-Question Patterns
 
 ### Bảng 1 — WH và cách đặt câu hỏi
 
@@ -375,6 +260,121 @@
 | What time | ✕ | ✕ | ✕ | ✕ | ✓ |
 | Why | ✕ | ✕ | ✕ | ✕ | ✓ |
 | What ... for | ✕ | ✕ | ✕ | ✕ | ✓ |
+
+## 7. Các cấu trúc động từ trọng tâm
+
+### 6.1 To Be — Present và Past
+
+| Chủ ngữ | Present | Past |
+|---|---|---|
+| I | am | was |
+| You / We / They | are | were |
+| He / She / It | is | was |
+
+| Dạng câu | Công thức | Ví dụ / ghi nhớ |
+|---|---|---|
+| Affirmative | S + am/is/are/was/were + ... | She is happy. |
+| Negative | S + be + not + ... | She is not happy. |
+| Interrogative | Be + S + ...? | Is she happy? |
+| Interro-negative | Be + not + S...? / Be contraction | Isn't she happy? |
+| **Ghi nhớ** | Đảo **am/is/are/was/were** lên trước Subject khi đặt câu hỏi với To Be. | **Không thêm do/does/did** trong câu hỏi với To Be. |
+
+### 6.2 Adjective và Adjective + Preposition
+
+| Nhóm | Dấu hiệu / ví dụ | Ghi chú |
+|---|---|---|
+| Adjective sau To Be | He is handsome. | Adjective làm Complement cho Subject. |
+| Adjective trước noun | He is a handsome man. | Bổ nghĩa cho noun. |
+| Adjective + preposition | I am interested in this lesson.<br>She is proud of her family.<br>He is worried about the exam.<br>I am afraid of snakes. | Học adjective cùng giới từ đi kèm. |
+| Adjective + preposition | I am tired of swimming.<br>She is capable of singing. | Ví dụ thuộc nhóm V-ing, xem Section 1 — Bảng 1. |
+| Khả năng | She is able to dance. | Ví dụ thuộc nhóm To + V, xem Section 1 — Bảng 2. |
+| Đánh giá hành động | It is easy to answer. | Ví dụ thuộc nhóm To + V, xem Section 1 — Bảng 2. |
+| for/of + person | It is good for you to stay home.<br>It is kind of you to help me. | Ví dụ thuộc nhóm To + V, xem Section 1 — Bảng 2; for đánh giá hành động, of nhận xét người. |
+| Enough / Too | He is clever enough to learn quickly.<br>He is too lazy to learn new skills. | Ví dụ thuộc nhóm To + V, xem Section 1 — Bảng 2. |
+
+### 6.3 Degree và Frequency
+
+| Nhóm | Từ / Pattern | Vị trí / cách dùng |
+|---|---|---|
+| Adverbs of degree | very, fairly, pretty, rather, quite, too, really, extremely | Thường đứng trước adjective/adverb |
+| so...that | so + adjective/adverb + that + clause | so dùng với adjective/adverb theo Lesson 10 |
+| such...that | such + NF / noun phrase + that + clause | such dùng với NF / noun phrase theo Lesson 10 |
+| Adverbs of frequency | always, usually, often, frequently, sometimes, seldom, rarely, never | Trước động từ thường; sau To Be |
+
+### 6.4 Phrasal Verbs — phân nhóm theo cách dùng
+
+| Nhóm | Pattern / ví dụ | Nghĩa / ghi nhớ |
+|---|---|---|
+| Transitive 2-word verbs | I gave away my old books.<br>I picked up my sister after work.<br>I put off the meeting until Friday. | Có object; một số cụm có thể tách |
+| Intransitive 2-word verbs | My sister dresses up for the party.<br>He fell behind his classmates.<br>They gave up after several attempts. | Không có Direct Object trong cách phân loại của lesson |
+| 3-word verbs | I catch up with my classmates.<br>I brush up on my grammar before the test.<br>She keeps up with the latest news. | Học cả cụm và giới từ/particle đi kèm |
+| **Tách được — separable** | Verb + particle + noun / Verb + noun + particle / Verb + pronoun + particle | I check over my homework.<br>I check my homework over.<br>I check it over. |
+| **Không tự suy rộng** | Khả năng tách tùy từng phrasal verb | Học theo từng cụm cụ thể trong lesson. |
+
+## 8. Tenses và Verb Changes
+
+### 7.1 Tense overview
+
+| Tense | Affirmative | Negative | Question | Time cues |
+|---|---|---|---|---|
+| Simple Present | S + V(s/es) | S + do/does not + V | Do/Does + S + V? | every day, usually, often |
+| Simple Past | S + V2/ed | S + did not + V | Did + S + V? | yesterday, last week, ago |
+| Simple Future | S + will + V | S + will not (won't) + V | Will + S + V? | tomorrow, next week |
+
+### 7.2 Past Simple — quy tắc viết -ed
+
+| Trường hợp | Quy tắc | Ví dụ |
+|---|---|---|
+| Kết thúc bằng e | + d | I danced yesterday. |
+| Phụ âm + y | y → ied | I studied English last night. |
+| Nguyên âm + y | + ed | The children played outside. |
+| Một nguyên âm + một phụ âm (mẫu phù hợp) | Gấp đôi phụ âm + ed | The driver stopped the car. |
+| Hai âm tiết, nhấn âm cuối theo mẫu lesson | Gấp đôi phụ âm + ed | She admitted her mistake. |
+| Hai âm tiết, nhấn âm đầu theo mẫu lesson | + ed | I visited my aunt last week. |
+
+### 7.3 Pronunciation of -ed
+
+| Phát âm | Khi nào | Ví dụ trong lesson |
+|---|---|---|
+| /t/ | Sau âm vô thanh | I crossed the road.<br>She fixed the bicycle.<br>He washed the dishes. |
+| /d/ | Sau âm hữu thanh | Someone robbed the shop.<br>I cleaned my room.<br>She loved the film. |
+| /ɪd/ | Sau /t/ hoặc /d/ | I wanted a new book.<br>We visited our grandparents.<br>She needed some help. |
+
+### 7.4 Simple Future — will
+
+| Hình thức | Công thức | Ví dụ |
+|---|---|---|
+| Affirmative | S + will + V | I will see him tomorrow. |
+| Negative | S + will not (won't) + V | I won't see him tomorrow. |
+| Interrogative | Will + S + V? | Will you see him tomorrow? |
+| Interro-negative | Won't + S + V? | Won't you see him tomorrow? |
+| **Future + time / condition clauses — Lesson 16** | Sau when, before, after, while, whenever, as soon as, once, until/till, as long as, if, unless: dùng **Present Simple** trong mệnh đề thời gian/điều kiện theo mẫu lesson. | I will call you when I arrive. |
+
+## 9. Prepositions và Conjunctions
+
+### 8.1 Prepositions — giới từ đi với object
+
+| Ý nghĩa | Prepositions / phrases | Object theo sau |
+|---|---|---|
+| Place | in, on, at, under, behind, between, among, next to, in front of | noun / pronoun / noun phrase |
+| Time | at, on, in, since, before, after, by, for, until, within, during | noun / time phrase |
+| Manner / means | by, on, with, without | noun / pronoun; cấu trúc với hành động xem Section 1 — Bảng 1 |
+| Reason | due to, because of, thanks to, owing to | noun / noun phrase |
+| Adjective combinations | interested in, worried about, proud of, afraid of, similar to, tired of, capable of | noun / pronoun; ví dụ hành động xem Section 1 — Bảng 1 |
+| **Cấu trúc cần nhớ** | Preposition giới thiệu object | Object có thể là noun, pronoun, noun phrase hoặc Gerund (xem Section 1 — Bảng 1). |
+
+### 8.2 Conjunctions — liên từ nối ý
+
+| Ý nghĩa | Conjunctions tiêu biểu | Cấu trúc |
+|---|---|---|
+| Bổ sung | and | clause + and + clause |
+| Kết quả | so | clause + so + clause |
+| Tương phản | but, yet, although, though, even though, however, nevertheless | clause + conjunction + clause |
+| Lý do | because, since, as, now that, inasmuch as | conjunction + S + V |
+| Mục đích | so that, in order that, that (mẫu trong giáo trình) | conjunction + S + modal + V |
+| Thời gian | when, before, after, while, whenever, as soon as, once, until, till | conjunction + S + V |
+| Điều kiện | if, unless, as long as | conjunction + S + V |
+| **Ghi nhớ** | Conjunction có thể nối **2 words, 2 phrases hoặc 2 clauses**. | Một clause có hình thức một Correct Sentence (CS) theo cách trình bày trong lesson. |
 
 ## 10. Application Patterns
 
