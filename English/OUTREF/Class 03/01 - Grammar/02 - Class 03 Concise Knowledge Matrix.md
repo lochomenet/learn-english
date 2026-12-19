@@ -75,13 +75,6 @@
 | **Adverb Phrase**<br>(cụm trạng từ) | by car, on foot, in English<br>with my heart, within my abilities<br>without thinking, like him | at home, on the table, in the living room<br>by / in front of / behind / under<br>near / far from / next to / close to<br>among / between / along / around | at night, on Sunday, in June<br>every day, every other month<br>this week, next week, last week | due to the rain<br>owing to my parents<br>because of the heat<br>thanks to her | to learn English<br>in order to go overseas<br>for fun, for doing homework<br>not to see her<br>in order not to fail an exam |
 | **Adverb Clause**<br>(mệnh đề trạng từ) | Chưa học ở phần này — giáo trình ghi sẽ học ở Level 25. | where he works<br>wherever he goes | when he comes back<br>whenever he has free time<br>before I go to school<br>after I finish my work<br>once I know him | because it rained<br>since I had no money<br>for I forget his name<br>as I have a lot of money<br>now that I have a new car | in order that I may stay home<br>so that I shouldn't be late<br>that I can go overseas |
 
-> **Phân biệt ba hình thức**
-> - **Adverb:** một trạng từ đơn — today, here, quickly.
-> - **Adverb Phrase:** một cụm từ làm trạng ngữ — at home, by car, due to the rain.
-> - **Adverb Clause:** một mệnh đề có Subject + Verb, thường được mở đầu bằng conjunction — when I have time, because it rained.
-
-**Ghi nhớ theo giáo trình:** HOW, WHERE và WHEN có thể được mở rộng bằng adverb, adverb phrase hoặc adverb clause. WHY và WHAT...FOR được trình bày bằng phrase hoặc clause, không dùng adverb đơn trong bảng này. Adverb clauses of manner được để dành cho Level 25.
-
 ### 3.2 Cấu trúc cần nhớ theo từng nhóm
 
 #### A. HOW — Manner (cách thức)
