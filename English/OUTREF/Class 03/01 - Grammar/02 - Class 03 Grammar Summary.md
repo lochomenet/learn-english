@@ -4,7 +4,7 @@
 
 | STT | Nhóm ngữ pháp |
 |---:|---|
-| 1 | [Verb Forms — Chọn dạng động từ](#1-verb-forms--chọn-dạng-động-từ) |
+| 1 | [Verb Forms — Chọn dạng động từ](#1-verb-forms) |
 | 2 | [Noun Functions (NF)](#2-noun-functions-nf) |
 | 3 | [Verb Functions (VF)](#3-verb-functions-vf) |
 | 4 | [Sentence Expansion — Long Sentence (LS)](#4-sentence-expansion--long-sentence-ls) |
@@ -17,7 +17,7 @@
 
 ---
 
-## 1. Verb Forms — Chọn dạng động từ
+## 1. Verb Forms
 
 ### Bảng 1 — V-ing
 
@@ -25,7 +25,7 @@
 |---|---|---|---|
 | **V-ing làm Subject (S)** | V-ing + Verb | **Swimming** is good. | V-ing đóng vai trò danh từ (Gerund / NF3). |
 | **V-ing làm Object (O)** | Verb + V-ing | I like **swimming**. | Học theo động từ đi trước và ví dụ trong lesson. |
-| **V-ing làm Complement (C)** | S + be + V-ing (Gerund) | My hobby is **swimming**. | V-ing làm bổ ngữ cho Subject. |
+| **V-ing làm Complement (C)** | S + be + Gerund (V-ing) | My hobby is **swimming**. | V-ing làm bổ ngữ cho Subject. |
 | **Sau giới từ** | Preposition + V-ing | by **studying**; without **thinking**; for **working** | Nếu object của giới từ là một hành động, dùng V-ing. |
 | **Phủ định sau giới từ** | Preposition + not + V-ing | by not **eating** out; for not **working** | not đứng trước V-ing. |
 | **Sau Adjective + Preposition** | adjective + preposition + V-ing | tired of **swimming**; capable of **singing** | Học cả adjective và giới từ đi kèm. |
@@ -141,7 +141,7 @@
 | Phương tiện | by + noun | Phương tiện di chuyển | by car; by bus |
 | Cách thức | on foot | Đi bộ | go to school on foot |
 | Công cụ / cách thức | with + noun | Công cụ hoặc cách thực hiện | with a pen; with my heart |
-| Ví dụ HOW | by studying hard; by not going out; without thinking | Ví dụ ứng dụng của nhóm V-ing trong Section 1 — Bảng 1. |
+| Ví dụ HOW | Preposition + action | Phương pháp / không thực hiện hành động; quy tắc V-ing xem Section 1 — Bảng 1. | by studying hard; by not going out; without thinking |
 
 ### 5.2 WHERE — Place (nơi chốn)
 
