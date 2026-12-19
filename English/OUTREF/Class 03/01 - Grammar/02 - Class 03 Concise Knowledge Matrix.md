@@ -389,34 +389,6 @@ Lesson 19–20 là danh sách tham chiếu từ vựng. Không gán thêm nghĩa
 >
 > Đây là ví dụ minh họa do AI tạo, không phải câu trích từ giáo trình.
 
-## Related Notes
-
-- [[00 - Grammar - By Lesson|Grammar — By Lesson]]
-- [[01 - Class 03 Grammar Guide|Class 03 Grammar Guide]]
-- [[../00 - lesson/00 - Opening Day - Reflex 3000 - Pronunciation|Opening Day — Reflex 3000]]
-- [[../00 - lesson/01 - Lesson 01 - Where - Place|Lesson 01 — Where / Place]]
-- [[../00 - lesson/02 - Lesson 02 - 3 Verb Functions|Lesson 02 — 3 Verb Functions]]
-- [[../00 - lesson/03 - Lesson 03 - How - Manner|Lesson 03 — How / Manner]]
-- [[../00 - lesson/04 - Lesson 04 - Time expressions|Lesson 04 — Time]]
-- [[../00 - lesson/05 - Lesson 05 - Why and reasons|Lesson 05 — Why / Reasons]]
-- [[../00 - lesson/06 - Lesson 06 - What For - Purpose|Lesson 06 — What For / Purpose]]
-- [[../00 - lesson/07 - Lesson 07 - To Be|Lesson 07 — To Be]]
-- [[../00 - lesson/08 - Lesson 08 - Phrasal Verbs and Verb Functions|Lesson 08 — Phrasal Verbs and Verb Functions]]
-- [[../00 - lesson/09 - Lesson 09 - Questions and Autobiography|Lesson 09 — Questions and Autobiography]]
-- [[../00 - lesson/10 - Lesson 10 - Adjectives|Lesson 10 — Adjectives]]
-- [[../00 - lesson/11 - Lesson 11 - Adjective and Preposition|Lesson 11 — Adjective and Preposition]]
-- [[../00 - lesson/12 - Lesson 12 - Descriptive Formula|Lesson 12 — Descriptive Formula]]
-- [[../00 - lesson/13 - Lesson 13 - Prepositions and Conjunctions|Lesson 13 — Prepositions and Conjunctions]]
-- [[../00 - lesson/14 - Lesson 14 - Talking About Your Job or School|Lesson 14 — Job or School]]
-- [[../00 - lesson/15 - Lesson 15 - What Did You Do Yesterday|Lesson 15 — Past Simple]]
-- [[../00 - lesson/16 - Lesson 16 - The Simple Future Tense|Lesson 16 — Future Simple]]
-- [[../00 - lesson/17 - Lesson 17 - Complete Review for Your Final Exam|Lesson 17 — Final Review]]
-- [[../00 - lesson/18 - Lesson 18 - Dialog Practice and Final Exam|Lesson 18 — Dialog Practice]]
-- [[../00 - lesson/19 - The Noun List|Lesson 19 — Noun List]]
-- [[../00 - lesson/20 - List 1 - The Transitive Verbs|Lesson 20 — Transitive Verbs]]
-
----
-
 ## Appendix — Bản đồ toàn khóa
 
 ### Bản đồ toàn khóa
