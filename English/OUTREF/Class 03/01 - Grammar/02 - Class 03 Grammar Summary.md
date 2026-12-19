@@ -217,18 +217,16 @@
 
 ### 6.2 Adjective và Adjective + Preposition
 
-| Nhóm | Pattern | Ví dụ / ghi nhớ |
+| Nhóm | Dấu hiệu / ví dụ | Ghi chú |
 |---|---|---|
-| Adjective sau To Be | be + adjective | He is handsome. |
-| Adjective trước noun | adjective + noun | a handsome man |
-| Adjective + preposition | be + adjective + preposition | interested in; proud of; worried about; afraid of |
-| Adjective + preposition | tired of swimming; capable of singing (dạng V-ing xem Section 1 — Bảng 2) |
-| Khả năng | be able to | to be able to dance (dạng động từ xem Section 1 — Bảng 3) |
-| Đánh giá hành động | It is easy to answer (dạng động từ xem Section 1 — Bảng 3) |
-| Đánh giá hành động đối với ai | It's good for you to stay home (dạng động từ xem Section 1 — Bảng 3) |
-| Nhận xét hành vi / tính cách | It's kind of you to help (dạng động từ xem Section 1 — Bảng 3) |
-| Đủ mức độ để làm gì | He's clever enough to learn (dạng động từ xem Section 1 — Bảng 3) |
-| Quá mức để làm gì | He's too lazy to learn (dạng động từ xem Section 1 — Bảng 3) |
+| Adjective sau To Be | be + adjective — He is handsome. | Adjective làm Complement cho Subject. |
+| Adjective trước noun | adjective + noun — a handsome man | Bổ nghĩa cho noun. |
+| Adjective + preposition | interested in; proud of; worried about; afraid of | Học adjective cùng giới từ đi kèm. |
+| Adjective + preposition | tired of swimming; capable of singing | Dạng V-ing xem Section 1 — Bảng 2. |
+| Khả năng | be able to dance | Dạng động từ xem Section 1 — Bảng 3. |
+| Đánh giá hành động | It is easy to answer. | Dạng To-infinitive xem Section 1 — Bảng 3. |
+| for/of + person | It's good for you to stay home.<br>It's kind of you to help. | Dạng To-infinitive xem Section 1 — Bảng 3; for đánh giá hành động, of nhận xét người. |
+| Enough / Too | He's clever enough to learn.<br>He's too lazy to learn. | Dạng To-infinitive xem Section 1 — Bảng 3. |
 
 ### 6.3 Degree và Frequency
 
