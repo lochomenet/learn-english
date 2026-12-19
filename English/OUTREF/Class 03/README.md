@@ -36,4 +36,3 @@ tags: [english, class-03]
 - [[01 - Grammar/02 - Class 03 Concise Knowledge Matrix|Class 03 — Concise Knowledge Matrix]]
 - [[02 - vocabulary/0 - Vocabulary Index|Vocabulary — danh mục từ vựng theo Lesson]]
 
-- [[ENGLISH_STUDY_RULES|Quy tắc ghi chép và học tập]]
