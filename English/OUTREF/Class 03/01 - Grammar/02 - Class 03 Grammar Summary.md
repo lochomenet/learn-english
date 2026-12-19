@@ -40,7 +40,7 @@
 | **2** | **Object (O)** | NF đứng sau động từ; khi hỏi tân ngữ, cụm hỏi được đưa lên đầu câu. | I like <span style="color:#22D3EE"><strong>which teacher</strong></span> → <span style="color:#22D3EE"><strong>Which teacher</strong></span> do I like? |
 | **3** | **Complement (C)** | NF đứng sau To Be để bổ nghĩa hoặc định danh Subject. | He is <span style="color:#22D3EE"><strong>whose son</strong></span> → <span style="color:#22D3EE"><strong>Whose son</strong></span> is he?<br>This is <span style="color:#22D3EE"><strong>what university</strong></span> → <span style="color:#22D3EE"><strong>What university</strong></span> is this? |
 | **4** | **Object of preposition** | NF đứng ngay sau giới từ (with, to, at...). Khi hỏi, cụm NF được đưa lên đầu câu; giới từ thường vẫn ở cuối câu hỏi trong mẫu này. | I go with <span style="color:#22D3EE"><strong>whose teacher</strong></span> → <span style="color:#22D3EE"><strong>Whose teacher</strong></span> do I go with? |
-| **Ghi nhớ** | **SOC** | Ba vai trò NF trọng tâm: **Subject – Object – Complement**. | Object of preposition được nhận diện theo vị trí đứng sau giới từ. | Nguồn: Lesson 01 — *Where? / Place*, mục *A. Noun Functions*; Lesson 02 — *3 Verb Functions*, mục *E–G: Noun Function và SOC*. |
+| **Ghi nhớ** | **SOC** | Ba vai trò NF trọng tâm: **Subject – Object – Complement**. Object of preposition được nhận diện theo vị trí đứng sau giới từ. | Nguồn: Lesson 01 — *Where? / Place*, mục *A. Noun Functions*; Lesson 02 — *3 Verb Functions*, mục *E–G: Noun Function và SOC*. |
 
 ### 1.2 Four Verb Functions (VF)
 
