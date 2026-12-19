@@ -308,7 +308,7 @@
 |---|---|
 | always, usually, often, frequently, sometimes, seldom, rarely, never | Thường đứng trước động từ thường; đứng sau To Be. |
 
-## 9 Result Structures — So...that & Such...that
+## 9. Result Structures — So...that & Such...that
 
 Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm gây ra. Mệnh đề bắt đầu bằng **that** nêu kết quả.
 
@@ -319,7 +319,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 
 **Phân biệt:** **so** bổ nghĩa cho adjective/adverb; **such** đi với noun phrase. Với danh từ đếm được số ít, thường dùng **such a/an + adjective + noun**.
 
-## 10 Phrasal Verbs — phân nhóm theo cách dùng
+## 10. Phrasal Verbs — phân nhóm theo cách dùng
 
 | Nhóm | Pattern / ví dụ | Nghĩa / ghi nhớ |
 |---|---|---|
