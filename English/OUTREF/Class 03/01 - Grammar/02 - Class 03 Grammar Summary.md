@@ -4,7 +4,7 @@
 
 | STT | Nhóm ngữ pháp |
 |---:|---|
-| 1 | [Verb Form Patterns — Gerund, Infinitive và Bare Infinitive](#1-verb-form-patterns--gerund-infinitive-và-bare-infinitive) |
+| 1 | [Chọn dạng động từ — Verb Form Guide](#1-chọn-dạng-động-từ--verb-form-guide) |
 | 2 | [Noun Functions (NF)](#2-noun-functions-nf) |
 | 3 | [Verb Functions (VF)](#3-verb-functions-vf) |
 | 4 | [Sentence Expansion — Long Sentence (LS)](#4-sentence-expansion--long-sentence-ls) |
@@ -17,23 +17,65 @@
 
 ---
 
-## 1. Verb Form Patterns — Gerund, Infinitive và Bare Infinitive
+## 1. Chọn dạng động từ — Verb Form Guide
 
-| Nhóm | Công thức cần nhớ | Ví dụ / mẫu trong lesson | Ghi nhớ |
+### Bảng 1 — Bản đồ chọn dạng động từ
+
+| Khi gặp cấu trúc nào? | Dạng động từ cần dùng | Ví dụ |
+|---|---|---|
+| Động từ làm Subject / Object / Complement (Gerund / NF3) | **V-ing** | Swimming is good.<br>I like swimming. |
+| Giới từ (Preposition) + hành động | **Preposition + V-ing** | by studying; without thinking; for working |
+| Cụm động từ yêu cầu Gerund | **Verb phrase + V-ing** | feel like dancing; put off studying |
+| Dấu hiệu To-infinitive | **to + V** | to learn; in order to study |
+| Modal verb | **Modal + V nguyên mẫu** | can study; should go; will work |
+| Trợ động từ do / does / did trong câu hỏi hoặc phủ định | **do / does / did + V nguyên mẫu** | Does he work?<br>Did you study? |
+| Hành động đang diễn ra | **be + V-ing** | She is working. |
+
+### Bảng 2 — Nhóm cấu trúc dùng V-ing
+
+| Nhóm | Công thức / dấu hiệu | Ví dụ từ lesson | Ghi nhớ |
 |---|---|---|---|
-| **Gerund — NF3** | V-ing làm **Subject / Object / Complement** | **Swimming** is good.<br>I like **swimming**.<br>My hobby is **swimming**. | V-ing có thể đảm nhiệm chức năng danh từ (NF3). |
-| **Preposition + V-ing** | Preposition + V-ing | by **studying**; without **thinking**; for **working** | Sau giới từ, nếu dùng động từ thì dùng **V-ing**. |
-| **Preposition + not + V-ing** | Preposition + not + V-ing | by not **eating** out; for not **working** | not đứng trước V-ing. |
-| **Adjective + Preposition + V-ing** | be + adjective + preposition + V-ing | tired of **swimming**; capable of **singing** | Nhớ cả giới từ đi sau adjective và dùng V-ing theo sau giới từ. |
-| **Verb / phrase + Gerund** | feel like / go on / keep on / put off / do without + V-ing | feel like **dancing** | Học theo cụm; không đổi V-ing thành to + V. |
-| **To-infinitive** | to + V<br>in order to + V | to learn English<br>in order to go overseas | Sau to / in order to dùng **bare verb sau to** (to-infinitive). |
-| **Negative To-infinitive** | not to + V<br>in order not to + V | not to miss the plane<br>in order not to meet him | not đứng trước to. |
-| **Adjective + To-infinitive** | It is + adjective + to + V | It is easy to answer. | Động từ sau to ở dạng nguyên mẫu. |
-| **Adjective + for/of + person + To-infinitive** | It is + adjective + for/of + person + to + V | It's good for you to stay home.<br>It's kind of you to help. | for: đánh giá hành động đối với người; of: nhận xét tính cách/hành vi người đó. |
-| **Enough / Too + To-infinitive** | S + be + adjective + enough + to + V<br>S + be + too + adjective + to + V | He's clever enough to learn.<br>He's too lazy to learn. | enough = đủ để; too = quá ... đến mức không thể. |
-| **Modal + Bare Infinitive** | modal + V | can learn; may stay; should go; will see | Sau modal dùng V nguyên mẫu **không to, không -ing**. |
-| **Able to** | be able to + V | to be able to dance | Sau able to dùng V nguyên mẫu, không dùng V-ing. |
-| **V-ing trong thì tiếp diễn** | be + V-ing | She is working. | Không phải mọi V-ing đều là Gerund; trong cấu trúc này V-ing thuộc thì tiếp diễn. |
+| **A. Gerund (NF3)** | V-ing làm **Subject (S)** | **Swimming** is good. | V-ing đóng vai trò danh từ. |
+| **A. Gerund (NF3)** | V-ing làm **Object (O)** | I like **swimming**. | V-ing là tân ngữ của động từ. |
+| **A. Gerund (NF3)** | V-ing làm **Complement (C)** | My hobby is **swimming**. | V-ing bổ nghĩa cho Subject. |
+| **B. Preposition + V-ing** | by + V-ing | by **studying** hard | Phương pháp thực hiện. |
+| **B. Preposition + V-ing** | by + not + V-ing | by not **eating** out | Phương pháp bằng cách không làm. |
+| **B. Preposition + V-ing** | without + V-ing | without **thinking** | Không thực hiện hành động. |
+| **B. Preposition + V-ing** | for + V-ing / for + not + V-ing | for **working**; for not **working** | for là giới từ; theo sau là V-ing khi diễn tả hành động. |
+| **C. Adjective + Preposition** | adjective + preposition + V-ing | tired of **swimming**; capable of **singing** | Nhớ cả adjective và giới từ đi kèm. |
+| **D. Verb phrase + Gerund** | feel like + V-ing | feel like **dancing** | Học nguyên cụm. |
+| **D. Verb phrase + Gerund** | go on / keep on + V-ing | go on **working**; keep on **studying** | Học nguyên cụm. |
+| **D. Verb phrase + Gerund** | put off + V-ing | put off **studying** | Học nguyên cụm. |
+| **D. Verb phrase + Gerund** | do without + V-ing | do without **working** | Học nguyên cụm. |
+
+### Bảng 3 — Nhóm To-infinitive và Bare Infinitive
+
+| Nhóm | Dấu hiệu / công thức | Ví dụ | Ghi nhớ |
+|---|---|---|---|
+| **A. To-infinitive** | to + V | to **learn** English | Sau dấu hiệu infinitive dùng V nguyên mẫu. |
+| **A. To-infinitive** | in order to + V | in order to **go** overseas | Diễn tả mục đích. |
+| **A. To-infinitive phủ định** | not to + V | not to **miss** the plane | not đứng trước to. |
+| **A. To-infinitive phủ định** | in order not to + V | in order not to **meet** him | not đứng sau in order, trước to. |
+| **A. Adjective + To-infinitive** | It is + adjective + to + V | It is easy to **answer**. | Đánh giá một hành động. |
+| **A. for/of + person + To-infinitive** | It is + adjective + for/of + person + to + V | good for you to **stay** home;<br>kind of you to **help** | for: đánh giá hành động đối với ai; of: nhận xét tính cách/hành vi người đó. |
+| **A. Enough / Too + To-infinitive** | adjective + enough + to + V;<br>too + adjective + to + V | clever enough to **learn**;<br>too lazy to **learn** | enough = đủ để; too = quá ... đến mức không thể. |
+| **A. Able to** | be able to + V | be able to **dance** | Sau able to dùng V nguyên mẫu. |
+| **B. Modal + Bare Infinitive** | can / could / may / might / should / will + V | can **study**; should **go**; will **work** | Không thêm to, -ing hoặc -s/-ed vào động từ chính. |
+| **B. Do / Does / Did + Bare Infinitive** | do / does / did + S + V? | Does he **work**?<br>Did you **study**? | Trong câu hỏi, động từ chính trở về nguyên mẫu. |
+| **B. Do / Does / Did + not + Bare Infinitive** | S + do / does / did + not + V | does not **work**;<br>did not **study** | Trong câu phủ định, động từ chính trở về nguyên mẫu. |
+
+### Bảng 4 — Những trường hợp dễ nhầm
+
+| Trường hợp | Dạng đúng | Không dùng nhầm thành | Lý do |
+|---|---|---|---|
+| Giới từ + hành động | by **studying** | by study | Sau giới từ, hành động dùng V-ing. |
+| To-infinitive | to **study** | to studying | To-infinitive dùng V nguyên mẫu. |
+| Modal + động từ | can **study** | can to study | Sau Modal không có to. |
+| Gerund làm Subject | **Swimming** is fun. | Nhầm với Present Continuous | Swimming là NF3, đóng vai trò danh từ. |
+| Present Continuous | She is **working**. | Nhầm working là Gerund | be + V-ing diễn tả hành động đang diễn ra. |
+| To là giới từ | I send a letter **to my father**. | Nhầm mọi chữ to đều theo sau bởi V nguyên mẫu | Ở đây to là giới từ, theo sau là noun phrase. |
+
+---
 
 ## 2. Noun Functions (NF)
 
@@ -100,9 +142,7 @@
 | Phương tiện | by + noun | Phương tiện di chuyển | by car; by bus |
 | Cách thức | on foot | Đi bộ | go to school on foot |
 | Công cụ / cách thức | with + noun | Công cụ hoặc cách thực hiện | with a pen; with my heart |
-| Phương pháp | by + V-ing | Phương pháp thực hiện | by studying hard |
-| Phương pháp phủ định | by not + V-ing | Thực hiện bằng cách không làm | by not going out |
-| Không thực hiện hành động | without + V-ing | Không làm việc gì | without thinking |
+| Phương pháp bằng hành động | Ví dụ ứng dụng (quy tắc V-ing xem Section 1 — Bảng 2) | Thực hiện phương pháp / không thực hiện hành động | by studying hard; by not going out; without thinking |
 
 ### 5.2 WHERE — Place (nơi chốn)
 
@@ -151,7 +191,7 @@
 |---|---|---|
 | Purpose phrase | to + V | to learn English |
 | Purpose phrase | in order to + V | in order to go overseas |
-| Purpose phrase | for + noun / V-ing | for fun; for doing homework; for working |
+| Purpose phrase | for + noun | for fun; for doing homework |
 | Negative purpose | not to + V | not to see her; not to miss the plane |
 | Negative purpose | in order not to + V | in order not to fail an exam |
 | Purpose clause | so that / in order that + S + modal + V | so that I shouldn't be late; in order that I may stay home |
@@ -182,13 +222,13 @@
 | Adjective sau To Be | be + adjective | He is handsome. |
 | Adjective trước noun | adjective + noun | a handsome man |
 | Adjective + preposition | be + adjective + preposition | interested in; proud of; worried about; afraid of |
-| Adjective + preposition + V-ing | be + adjective + preposition + V-ing | tired of swimming; capable of singing |
-| Able to | be able to + V | to be able to dance — dùng V nguyên mẫu sau to |
-| It + adjective + infinitive | It is + adjective + to + V | It is easy to answer. |
-| for + person + infinitive | It is + adjective + for + person + to + V | It's good for you to stay home. |
-| of + person + infinitive | It is + adjective + of + person + to + V | It's kind of you to help. |
-| enough + infinitive | S + be + adjective + enough + to + V | He's clever enough to learn. |
-| too + infinitive | S + be + too + adjective + to + V | He's too lazy to learn. |
+| Adjective + preposition | tired of swimming; capable of singing (dạng V-ing xem Section 1 — Bảng 2) |
+| Khả năng | be able to | to be able to dance (dạng động từ xem Section 1 — Bảng 3) |
+| Đánh giá hành động | It is easy to answer (dạng động từ xem Section 1 — Bảng 3) |
+| Đánh giá hành động đối với ai | It's good for you to stay home (dạng động từ xem Section 1 — Bảng 3) |
+| Nhận xét hành vi / tính cách | It's kind of you to help (dạng động từ xem Section 1 — Bảng 3) |
+| Đủ mức độ để làm gì | He's clever enough to learn (dạng động từ xem Section 1 — Bảng 3) |
+| Quá mức để làm gì | He's too lazy to learn (dạng động từ xem Section 1 — Bảng 3) |
 
 ### 6.3 Degree và Frequency
 
@@ -206,10 +246,6 @@
 | Transitive 2-word verbs | give away, pick up, put off | Có object; một số cụm có thể tách |
 | Intransitive 2-word verbs | dress up, fall behind, give up | Không có Direct Object trong cách phân loại của lesson |
 | 3-word verbs | catch up with; brush up on; keep up with | Học cả cụm và giới từ/particle đi kèm |
-| **Verb phrase + Gerund** | feel like + V-ing | feel like dancing |
-| **Verb phrase + Gerund** | go on + V-ing; keep on + V-ing | go on; keep on |
-| **Verb phrase + Gerund** | put off + V-ing | put off + hành động |
-| **Verb phrase + Gerund** | do without + V-ing | do without + hành động |
 | **Tách được — separable** | Verb + particle + noun / Verb + noun + particle / Verb + pronoun + particle | check over my homework / check my homework over / check it over |
 | **Không tự suy rộng** | Khả năng tách tùy từng phrasal verb | Học theo từng cụm cụ thể trong lesson. |
 
@@ -260,10 +296,10 @@
 |---|---|---|
 | Place | in, on, at, under, behind, between, among, next to, in front of | noun / pronoun / noun phrase |
 | Time | at, on, in, since, before, after, by, for, until, within, during | noun / time phrase |
-| Manner / means | by, on, with, without | noun / pronoun / V-ing |
+| Manner / means | by, on, with, without | noun / pronoun; cấu trúc với hành động xem Section 1 — Bảng 2 |
 | Reason | due to, because of, thanks to, owing to | noun / noun phrase |
-| Adjective combinations | interested in, worried about, proud of, afraid of, similar to, tired of, capable of | noun / pronoun; V-ing nếu theo sau là hành động |
-| **Cấu trúc cần nhớ** | Preposition + object | Object có thể là NF1, NF2, NF3 hoặc eNF1; nếu dùng động từ sau giới từ thì dùng **V-ing**. |
+| Adjective combinations | interested in, worried about, proud of, afraid of, similar to, tired of, capable of | noun / pronoun; ví dụ hành động xem Section 1 — Bảng 2 |
+| **Cấu trúc cần nhớ** | Preposition giới thiệu object | Object có thể là noun, pronoun, noun phrase hoặc Gerund (xem Section 1 — Bảng 2). |
 
 ### 8.2 Conjunctions — liên từ nối ý
 
