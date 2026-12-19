@@ -2,54 +2,47 @@
 
 ## Mục lục
 
-- [1. Khung tạo câu đúng — Noun Functions và Verb Functions](#1-khung-tạo-câu-đúng--noun-functions-và-verb-functions)
-- [2. Mở rộng câu — Long Sentence (LS)](#2-mở-rộng-câu--long-sentence-ls)
-- [3. Cấu trúc cần nhớ theo từng nhóm](#3-cấu-trúc-cần-nhớ-theo-từng-nhóm)
-- [4. Các cấu trúc động từ trọng tâm](#4-các-cấu-trúc-động-từ-trọng-tâm)
-- [5. Thì và cách biến đổi câu](#5-thì-và-cách-biến-đổi-câu)
-- [6. Mô tả người, vật và hoạt động](#6-mô-tả-người-vật-và-hoạt-động)
-- [7. Prepositions và Conjunctions](#7-prepositions-và-conjunctions)
-- [8. Giao tiếp và kể chuyện](#8-giao-tiếp-và-kể-chuyện)
-- [9. Tài liệu tham chiếu](#9-tài-liệu-tham-chiếu)
-- [10. Lộ trình áp dụng một câu hoàn chỉnh](#10-lộ-trình-áp-dụng-một-câu-hoàn-chỉnh)
-- [Appendix — Bản đồ toàn khóa](#appendix--bản-đồ-toàn-khóa)
+| STT | Phần |
+|---:|---|
+| 1 | [Khung tạo câu đúng — Noun Functions và Verb Functions](#1-khung-tạo-câu-đúng--noun-functions-và-verb-functions) |
+| 2 | [Mở rộng câu — Long Sentence (LS)](#2-mở-rộng-câu--long-sentence-ls) |
+| 3 | [Cấu trúc cần nhớ theo từng nhóm](#3-cấu-trúc-cần-nhớ-theo-từng-nhóm) |
+| 4 | [Các cấu trúc động từ trọng tâm](#4-các-cấu-trúc-động-từ-trọng-tâm) |
+| 5 | [Thì và cách biến đổi câu](#5-thì-và-cách-biến-đổi-câu) |
+| 6 | [Mô tả người, vật và hoạt động](#6-mô-tả-người-vật-và-hoạt-động) |
+| 7 | [Prepositions và Conjunctions](#7-prepositions-và-conjunctions) |
+| 8 | [Giao tiếp và kể chuyện](#8-giao-tiếp-và-kể-chuyện) |
+| 9 | [Tài liệu tham chiếu](#9-tài-liệu-tham-chiếu) |
+| 10 | [Lộ trình áp dụng một câu hoàn chỉnh](#10-lộ-trình-áp-dụng-một-câu-hoàn-chỉnh) |
+| — | [Appendix — Bản đồ toàn khóa](#appendix--bản-đồ-toàn-khóa) |
+
 ---
 
 ## 1. Khung tạo câu đúng — Noun Functions và Verb Functions
 
 ### 1.1 Noun Functions (NF)
 
-> **Cách học:** Nhìn NF qua ba vị trí **Subject (S) – Object (O) – Complement (C)** như bảng trong Lesson 01. Lesson 02 giúp nhận diện thêm các **eNF1** có từ bổ nghĩa hoặc từ hỏi đứng trước danh từ. Giữ ví dụ theo lesson để dễ đối chiếu với bài học gốc.
-
 #### A. NF đảm nhiệm ba vai trò trong câu (SOC)
-
-> **Phần chữ màu xanh là NF** — hãy nhận diện toàn bộ danh từ/cụm danh từ, đại từ hoặc danh động từ đang đảm nhiệm vai trò S, O hoặc C.
 
 | STT | NF | **Subject (S)** | **Object (O)** | **Complement (C)** |
 |---|---|---|---|---|
 | **1a** | **NF1 — Noun** | <span style="color:#22D3EE"><strong>A student</strong></span> goes to school. | I meet <span style="color:#22D3EE"><strong>a student</strong></span>.<br>I dance with <span style="color:#22D3EE"><strong>a student</strong></span>. | John is <span style="color:#22D3EE"><strong>a student</strong></span>. |
-| **1b** | **eNF1 —<br>Adj + N<br>từ bổ nghĩa + N** | <span style="color:#22D3EE"><strong>A nice girl</strong></span> follows me.<br><span style="color:#22D3EE"><strong>Which man</strong></span> works? | I see <span style="color:#22D3EE"><strong>a nice girl</strong></span>.<br>I agree with <span style="color:#22D3EE"><strong>a nice girl</strong></span>.<br><span style="color:#22D3EE"><strong>Which man</strong></span> do you see? | My niece is <span style="color:#22D3EE"><strong>a nice girl</strong></span>.<br><span style="color:#22D3EE"><strong>Which man</strong></span> is that? |
+| **1b** | **eNF1 — Adj + N**<br>(từ bổ nghĩa + N) | <span style="color:#22D3EE"><strong>A nice girl</strong></span> follows me.<br><span style="color:#22D3EE"><strong>Which man</strong></span> works? | I see <span style="color:#22D3EE"><strong>a nice girl</strong></span>.<br>I agree with <span style="color:#22D3EE"><strong>a nice girl</strong></span>.<br><span style="color:#22D3EE"><strong>Which man</strong></span> do you see? | My niece is <span style="color:#22D3EE"><strong>a nice girl</strong></span>.<br><span style="color:#22D3EE"><strong>Which man</strong></span> is that? |
 | **2** | **NF2 — Pronoun** | <span style="color:#22D3EE"><strong>She</strong></span> makes a cake. | You hate <span style="color:#22D3EE"><strong>her</strong></span>.<br>He thinks of <span style="color:#22D3EE"><strong>her</strong></span>. | It's <span style="color:#22D3EE"><strong>hers</strong></span>. |
 | **3** | **NF3 — Gerund** | <span style="color:#22D3EE"><strong>Swimming</strong></span> is good. | I like <span style="color:#22D3EE"><strong>swimming</strong></span>.<br>I exercise by <span style="color:#22D3EE"><strong>swimming</strong></span>. | My hobby is <span style="color:#22D3EE"><strong>swimming</strong></span>. |
+| **Ghi nhớ** | **NF** | NF có thể là danh từ, cụm danh từ, đại từ hoặc danh động từ. | Nhận diện NF theo vai trò trong câu. | **Nhìn toàn bộ cụm eNF1**, không chỉ danh từ chính. |
 
 #### B. Nhận diện SOC qua câu hỏi
 
-> **Quy tắc nhận diện:** Xác định NF đang giữ vị trí nào trong câu. Phần chữ màu xanh là **NF / cụm NF** cần chú ý.
-
 | STT | Vai trò | Cách nhận diện | Ví dụ từ lesson |
 |---|---|---|---|
-| **1** | **Subject (S)** | NF đứng ở vị trí **chủ ngữ**; câu hỏi có thể hỏi trực tiếp vào chủ ngữ. | <span style="color:#22D3EE"><strong>Which teacher</strong></span> eats dinner?<br><span style="color:#22D3EE"><strong>Which woman</strong></span> looks at me? |
-| **2** | **Object (O)** | NF đứng sau **động từ**; khi hỏi tân ngữ, cụm hỏi được đưa lên đầu câu. | I like <span style="color:#22D3EE"><strong>which teacher</strong></span> → <span style="color:#22D3EE"><strong>Which teacher</strong></span> do I like? |
-| **3** | **Complement (C)** | NF đứng sau **To Be** để bổ nghĩa hoặc định danh Subject. | He is <span style="color:#22D3EE"><strong>whose son</strong></span> → <span style="color:#22D3EE"><strong>Whose son</strong></span> is he?<br>This is <span style="color:#22D3EE"><strong>what university</strong></span> → <span style="color:#22D3EE"><strong>What university</strong></span> is this? |
-| **4** | **Object of preposition** | NF đứng ngay sau **giới từ** (with, to, at...). Khi hỏi, cụm NF được đưa lên đầu câu; giới từ thường vẫn ở cuối câu hỏi trong mẫu này. | I go with <span style="color:#22D3EE"><strong>whose teacher</strong></span> → <span style="color:#22D3EE"><strong>Whose teacher</strong></span> do I go with? |
+| **1** | **Subject (S)** | NF đứng ở vị trí chủ ngữ; câu hỏi có thể hỏi trực tiếp vào chủ ngữ. | <span style="color:#22D3EE"><strong>Which teacher</strong></span> eats dinner?<br><span style="color:#22D3EE"><strong>Which woman</strong></span> looks at me? |
+| **2** | **Object (O)** | NF đứng sau động từ; khi hỏi tân ngữ, cụm hỏi được đưa lên đầu câu. | I like <span style="color:#22D3EE"><strong>which teacher</strong></span> → <span style="color:#22D3EE"><strong>Which teacher</strong></span> do I like? |
+| **3** | **Complement (C)** | NF đứng sau To Be để bổ nghĩa hoặc định danh Subject. | He is <span style="color:#22D3EE"><strong>whose son</strong></span> → <span style="color:#22D3EE"><strong>Whose son</strong></span> is he?<br>This is <span style="color:#22D3EE"><strong>what university</strong></span> → <span style="color:#22D3EE"><strong>What university</strong></span> is this? |
+| **4** | **Object of preposition** | NF đứng ngay sau giới từ (with, to, at...). Khi hỏi, cụm NF được đưa lên đầu câu; giới từ thường vẫn ở cuối câu hỏi trong mẫu này. | I go with <span style="color:#22D3EE"><strong>whose teacher</strong></span> → <span style="color:#22D3EE"><strong>Whose teacher</strong></span> do I go with? |
+| **Ghi nhớ** | **SOC** | Ba vai trò NF trọng tâm: **Subject – Object – Complement**. | Object of preposition được nhận diện theo vị trí đứng sau giới từ. | Nguồn: Lesson 01 — *Where? / Place*, mục *A. Noun Functions*; Lesson 02 — *3 Verb Functions*, mục *E–G: Noun Function và SOC*. |
 
-**Ghi nhớ cốt lõi:** NF chỉ đảm nhiệm ba vai trò **S – O – C**. Một NF có thể là một danh từ/đại từ/danh động từ đơn lẻ (NF1–NF3), hoặc là danh từ được mở rộng (eNF1). Khi học eNF1, hãy nhìn cả cụm, không chỉ nhìn riêng danh từ chính.
-
-**Nguồn:** Lesson 01 — *Where? / Place*, mục *A. Noun Functions*; Lesson 02 — *3 Verb Functions*, mục *E–G: Noun Function và SOC*.
- 
 ### 1.2 Four Verb Functions (VF)
-
-> **Cách nhận diện:** Chú ý động từ chính được tô xanh. VF4 được chia thành **VF4a** và **VF4b** để phân biệt hai cách sắp xếp DO và IO.
 
 | STT | VF | Công thức | Loại động từ | Ví dụ |
 |---|---|---|---|---|
@@ -58,28 +51,23 @@
 | **3** | **VF3** | S + Vlk + C | Linking verb — nối Subject với Complement | I <span style="color:#22D3EE"><strong>am</strong></span> a student.<br>She <span style="color:#22D3EE"><strong>looks</strong></span> happy. |
 | **4a** | **VF4a** | S + Vt + DO + to + IO | Ditransitive verb — DO đứng trước, IO theo sau giới từ **to** | I <span style="color:#22D3EE"><strong>send</strong></span> a letter to my father. |
 | **4b** | **VF4b** | S + Vt + IO + DO | Ditransitive verb — IO đứng trước DO, không dùng **to** | I <span style="color:#22D3EE"><strong>send</strong></span> my father a letter. |
-
-**Ghi nhớ VF4:**
-
-- **VF4a:** V + DO + **to** + IO → I send a letter to my father.
-- **VF4b:** V + IO + DO → I send my father a letter.
-- Khi **IO đứng trước DO** trong mẫu VF4b, không dùng `to`.
+| **Ghi nhớ VF4** | **VF4a** | V + DO + **to** + IO | DO đứng trước; IO theo sau **to**. | I send a letter to my father. |
+| **Ghi nhớ VF4** | **VF4b** | V + IO + DO | IO đứng trước DO; **không dùng to**. | I send my father a letter. |
 
 ## 2. Mở rộng câu — Long Sentence (LS)
-
-**Long Sentence (LS)** được tạo bằng cách lấy một **Correct Sentence (CS)** làm câu lõi, sau đó bổ sung thông tin về **Manner (HOW), Place (WHERE), Time (WHEN), Reason (WHY)** và **Purpose (WHAT...FOR)**.
 
 ### 2.1 LS1 — Mở rộng câu bằng Adverb, Adverb Phrase và Adverb Clause
 
 | Hình thức | **HOW? — Manner** | **WHERE? — Place** | **WHEN? — Time** | **WHY? — Reason** | **WHAT...FOR? — Purpose** |
 |---|---|---|---|---|---|
+| **Câu lõi** | Correct Sentence (CS) | Correct Sentence (CS) | Correct Sentence (CS) | Correct Sentence (CS) | Correct Sentence (CS) |
 | **Adverb**<br>(trạng từ) | hard, well, fast<br>cleverly, nicely, quickly | here, there, overseas<br>back, away, ahead | today, yesterday, tomorrow<br>now, again, soon | Không dùng adverb để trả lời WHY theo bảng trong giáo trình. | Không dùng adverb để trả lời WHAT...FOR theo bảng trong giáo trình. |
 | **Adverb Phrase**<br>(cụm trạng từ) | by car, on foot, in English<br>with my heart, within my abilities<br>without thinking, like him | at home, on the table, in the living room<br>by / in front of / behind / under<br>near / far from / next to / close to<br>among / between / along / around | at night, on Sunday, in June<br>every day, every other month<br>this week, next week, last week | due to the rain<br>owing to my parents<br>because of the heat<br>thanks to her | to learn English<br>in order to go overseas<br>for fun, for doing homework<br>not to see her<br>in order not to fail an exam |
 | **Adverb Clause**<br>(mệnh đề trạng từ) | Chưa học ở phần này — giáo trình ghi sẽ học ở Level 25. | where he works<br>wherever he goes | when he comes back<br>whenever he has free time<br>before I go to school<br>after I finish my work<br>once I know him | because it rained<br>since I had no money<br>for I forget his name<br>as I have a lot of money<br>now that I have a new car | in order that I may stay home<br>so that I shouldn't be late<br>that I can go overseas |
 
 ### 2.2 LS2 — Nối hai mệnh đề
 
-| Công thức | Chức năng | Liên từ tiêu biểu | Ví dụ |
+| Công thức | Chức năng | Liên từ tiêu biểu | Ví dụ / ghi nhớ |
 |---|---|---|---|
 | Clause + and + Clause | Bổ sung | and | I study and he works. |
 | Clause + but + Clause | Tương phản | but, yet, however, nevertheless | I was tired, but I continued. |
@@ -87,8 +75,7 @@
 | Clause + so that + Clause | Nêu mục đích | so that, in order that | I study so that I can improve. |
 | Clause + time conjunction + Clause | Trình tự/thời điểm | when, before, after, while, once, until | I study when I have time. |
 | Clause + condition conjunction + Clause | Điều kiện/nhượng bộ | if, unless, although, even though | I will go if I have time. |
-
-Một clause trong cách trình bày của giáo trình có dạng một Correct Sentence. Liên từ có thể nối words, phrases hoặc clauses.
+| **Ghi nhớ** | **Clause** | Một clause trong cách trình bày của giáo trình có dạng một Correct Sentence (CS). | Liên từ có thể nối **words, phrases hoặc clauses**. |
 
 ## 3. Cấu trúc cần nhớ theo từng nhóm
 
@@ -106,23 +93,19 @@ Một clause trong cách trình bày của giáo trình có dạng một Correct
 
 ### 3.2 WHERE — Place (nơi chốn)
 
-| Nhóm | Prepositions / phrases |
-|---|---|
-| Phía trước / phía sau | in front of, behind |
-| Trên / dưới | on, above, over, under, beneath |
-| Bên trong / bên ngoài | in, inside, outside |
-| Gần / cạnh | near, close to, next to, beside |
-| Giữa / xung quanh | between, among, around |
-| Hướng / nguồn / đường đi | to, from, along |
-
-**Adverb clauses of place:** where + S + V; wherever + S + V.
-
-- where he works
-- wherever he goes
+| Nhóm | Prepositions / patterns | Ví dụ |
+|---|---|---|
+| Phía trước / phía sau | in front of, behind | in front of the house; behind me |
+| Trên / dưới | on, above, over, under, beneath | on the table; under the chair |
+| Bên trong / bên ngoài | in, inside, outside | in the room; outside the school |
+| Gần / cạnh | near, close to, next to, beside | next to me; near my house |
+| Giữa / xung quanh | between, among, around | between two buildings; around the city |
+| Hướng / nguồn / đường đi | to, from, along | go to school; from home; along the street |
+| Adverb clause of place | where + S + V; wherever + S + V | where he works; wherever he goes |
 
 ### 3.3 WHEN — Time (thời gian)
 
-| Preposition / pattern | Dùng với | Ví dụ |
+| Preposition / pattern | Dùng với | Ví dụ / ghi nhớ |
 |---|---|---|
 | at | Giờ, mốc thời điểm | at 6 AM, at noon, at midnight |
 | on | Ngày, thứ, ngày cụ thể | on Monday, on my birthday |
@@ -135,16 +118,8 @@ Một clause trong cách trình bày của giáo trình có dạng một Correct
 | within | Trong giới hạn thời gian | within three days |
 | during | Trong suốt một giai đoạn | during the summer |
 | from...to... | Khoảng từ–đến | from Monday to Wednesday |
-
-**Adverb clauses of time:** when, whenever, before, after, once + clause.
-
-- when he comes back
-- whenever he has free time
-- before I go to school
-- after I finish my work
-- once I know him
-
-**Ghi nhớ từ Lesson 04:** các cụm có every, last, this, next như every week, last night, this month, next week không thêm at/on/in ở trước theo mẫu được dạy trong lesson.
+| Adverb clause of time | when, whenever, before, after, once + clause | when he comes back; whenever he has free time; before I go to school; after I finish my work; once I know him |
+| **Ghi nhớ — Lesson 04** | Cụm có **every, last, this, next** | every week; last night; this month; next week — **không thêm at/on/in ở trước** theo mẫu được dạy trong lesson. |
 
 ### 3.4 WHY — Reason (lý do)
 
@@ -159,7 +134,7 @@ Một clause trong cách trình bày của giáo trình có dạng một Correct
 
 ### 3.5 WHAT...FOR? — Purpose (mục đích)
 
-| Hình thức | Pattern | Ví dụ |
+| Hình thức | Pattern | Ví dụ / ghi nhớ |
 |---|---|---|
 | Purpose phrase | to + V | to learn English |
 | Purpose phrase | in order to + V | in order to go overseas |
@@ -168,8 +143,7 @@ Một clause trong cách trình bày của giáo trình có dạng một Correct
 | Negative purpose | in order not to + V | in order not to fail an exam |
 | Purpose clause | so that / in order that + S + modal + V | so that I shouldn't be late; in order that I may stay home |
 | Purpose clause (mẫu trong giáo trình) | that + S + modal + V | that I can go overseas |
-
-**Verb form cần nhớ:** sau to trong to + V và in order to + V dùng **to-infinitive**. Sau modal như can/could/may/might/should dùng **bare infinitive (V nguyên mẫu không to)**.
+| **Verb form** | Sau **to** trong to + V / in order to + V: **to-infinitive**.<br>Sau modal (can/could/may/might/should): **bare infinitive (V nguyên mẫu không to)**. | to learn; can learn; should go |
 
 ## 4. Các cấu trúc động từ trọng tâm
 
@@ -181,14 +155,13 @@ Một clause trong cách trình bày của giáo trình có dạng một Correct
 | You / We / They | are | were |
 | He / She / It | is | was |
 
-| Dạng câu | Công thức | Ví dụ |
+| Dạng câu | Công thức | Ví dụ / ghi nhớ |
 |---|---|---|
 | Affirmative | S + am/is/are/was/were + ... | She is happy. |
 | Negative | S + be + not + ... | She is not happy. |
 | Interrogative | Be + S + ...? | Is she happy? |
 | Interro-negative | Be + not + S...? / Be contraction | Isn't she happy? |
-
-**Khác với động từ thường:** câu hỏi với `to be` đảo `am/is/are/was/were` lên trước Subject; không thêm `do/does/did`.
+| **Ghi nhớ** | Đảo **am/is/are/was/were** lên trước Subject khi đặt câu hỏi với To Be. | **Không thêm do/does/did** trong câu hỏi với To Be. |
 
 ### 4.2 Adjective và Adjective + Preposition
 
@@ -205,30 +178,27 @@ Một clause trong cách trình bày của giáo trình có dạng một Correct
 
 ### 4.3 Degree và Frequency
 
-| Nhóm | Từ tiêu biểu | Vị trí / cách dùng trong lesson |
+| Nhóm | Từ tiêu biểu | Vị trí / cách dùng |
 |---|---|---|
 | Adverbs of degree | very, fairly, pretty, rather, quite, too, really, extremely | Thường đứng trước adjective/adverb |
 | so...that | so + adjective/adverb + that + clause | Mức độ dẫn đến kết quả |
-| such...that | such + noun phrase + that + clause | `such` đi cùng noun phrase |
+| such...that | such + noun phrase + that + clause | such đi cùng noun phrase |
 | Adverbs of frequency | always, usually, often, frequently, sometimes, seldom, rarely, never | Trước động từ thường; sau To Be |
 
 ### 4.4 Phrasal Verbs và verb form
 
-| Nhóm trong Lesson 08 | Ví dụ | Điểm nhận diện |
+| Nhóm trong Lesson 08 | Ví dụ | Điểm nhận diện / ghi nhớ |
 |---|---|---|
 | Transitive 2-word verbs | give away, pick up, put off | Có object; một số cụm có thể tách |
 | Intransitive 2-word verbs | dress up, fall behind, give up | Không có direct object trong cách phân loại của lesson |
 | 3-word verbs | catch up with, look forward to? | Cần học cả cụm và giới từ đi kèm |
-
-**Tách được / không tách được (ví dụ trong Lesson 08):**
+| **Lưu ý** | Khả năng tách phrasal verb | Không suy rộng khả năng tách cho mọi phrasal verb; học theo từng cụm cụ thể. |
 
 | Dạng | Ví dụ |
 |---|---|
 | Verb + particle + noun | I check over my homework. |
 | Verb + noun + particle | I check my homework over. |
 | Verb + pronoun + particle | I check it over. |
-
-Không tự suy rộng khả năng tách cho mọi phrasal verb; học theo từng cụm cụ thể.
 
 ### 4.5 Transitive / Intransitive / Linking / Ditransitive
 
@@ -241,7 +211,7 @@ Không tự suy rộng khả năng tách cho mọi phrasal verb; học theo từ
 
 ## 5. Thì và cách biến đổi câu
 
-| Tense | Affirmative | Negative | Question | Time cues trong lessons |
+| Tense | Affirmative | Negative | Question | Time cues |
 |---|---|---|---|---|
 | Simple Present | S + V(s/es) | S + do/does not + V | Do/Does + S + V? | every day, usually, often |
 | Simple Past | S + V2/ed | S + did not + V | Did + S + V? | yesterday, last week, ago |
@@ -274,10 +244,7 @@ Không tự suy rộng khả năng tách cho mọi phrasal verb; học theo từ
 | Negative | S + will not (won't) + V | I won't see. |
 | Interrogative | Will + S + V? | Will you see? |
 | Interro-negative | Won't + S + V? | Won't you see? |
-
-> [!important] Future + time clauses
-> Theo Lesson 16, sau các liên từ chỉ thời gian như `when`, `before`, `after`, `while`, `as soon as`, `once`, `until`, `if`, `unless`, dùng **Present Simple** trong mệnh đề thời gian/điều kiện thay vì will theo mẫu được dạy.  
-> Ví dụ: `I will call you when I arrive.`
+| **Future + time / condition clauses — Lesson 16** | Sau when, before, after, while, as soon as, once, until, if, unless: dùng **Present Simple** trong mệnh đề thời gian/điều kiện, thay vì will theo mẫu được dạy. | I will call you when I arrive. |
 
 ## 6. Mô tả người, vật và hoạt động
 
@@ -293,9 +260,7 @@ Không tự suy rộng khả năng tách cho mọi phrasal verb; học theo từ
 | AND | Thêm ý cùng chiều | kind and patient |
 | BUT | Thêm ý tương phản | intelligent but lazy |
 | so...that | Nêu kết quả | so delicious that everybody ate a lot |
-
-**Khung ghi nhớ:**  
-`How is + person/thing?` → `Subject + degree adverb + adjective(s) + 2–3 supporting actions/details.`
+| **Question / frame** | **How is + person/thing?** | **Subject + degree adverb + adjective(s) + 2–3 supporting actions/details.** |
 
 ### 6.2 Job / School — Lesson 14
 
@@ -367,15 +332,14 @@ Không tự suy rộng khả năng tách cho mọi phrasal verb; học theo từ
 
 ## 9. Tài liệu tham chiếu
 
-| Tài liệu | Dùng để tra cứu |
+| Tài liệu | Dùng để tra cứu / ghi chú |
 |---|---|
 | Lesson 19 — The Noun List | Danh từ theo nhóm Lesson: đồ vật, địa điểm, con người, nghề nghiệp |
 | Lesson 20 — The Transitive Verbs | Động từ và cụm động từ ngoại động từ theo nhóm Lesson |
 | Lesson 08 — Phrasal Verbs | Nghĩa, cách dùng, khả năng tách cụm, trọng âm theo tài liệu |
 | Grammar by Lesson | Tra cứu công thức theo từng lesson |
 | Class 03 Grammar Guide | Đọc giải thích và ví dụ tích hợp |
-
-Lesson 19–20 là danh sách tham chiếu từ vựng. Không gán thêm nghĩa hoặc ví dụ cho mục từ nếu tài liệu nguồn không cung cấp.
+| **Lưu ý tra cứu** | Lesson 19–20 là danh sách tham chiếu từ vựng; không gán thêm nghĩa hoặc ví dụ cho mục từ nếu tài liệu nguồn không cung cấp. |
 
 ## 10. Lộ trình áp dụng một câu hoàn chỉnh
 
@@ -392,18 +356,6 @@ Lesson 19–20 là danh sách tham chiếu từ vựng. Không gán thêm nghĩa
 | 9 | Which tense? | Chọn Present / Past / Future phù hợp thời gian |
 | 10 | Can I ask and answer about it? | Tạo WH-question, Yes/No question và dialog |
 
-> [!example] Ví dụ ghép câu (AI-generated, dùng để minh họa khung)
-> **I study English at home every evening by reviewing my notes because I want to communicate with international clients.**  
-> Tôi học tiếng Anh ở nhà mỗi tối bằng cách ôn lại ghi chú vì tôi muốn giao tiếp với khách hàng quốc tế.
->
-> - Core: I study English.
-> - WHERE: at home.
-> - WHEN: every evening.
-> - HOW: by reviewing my notes.
-> - WHY / purpose context: because I want to communicate with international clients.
->
-> Đây là ví dụ minh họa do AI tạo, không phải câu trích từ giáo trình.
-
 ## Appendix — Bản đồ toàn khóa
 
 | Giai đoạn | Lessons | Trọng tâm | Kết quả cần làm được |
@@ -414,5 +366,3 @@ Lesson 19–20 là danh sách tham chiếu từ vựng. Không gán thêm nghĩa
 | Ghép ý và mô tả | 12–14 | Descriptive Formula, LS1–LS2, daily activities, job/school | Mô tả người và trình bày hoạt động có trình tự |
 | Kể chuyện theo thời gian | 15–18 | Past Simple, Simple Future, review, dialogs | Kể việc đã làm, dự định và hội thoại dài |
 | Tra cứu từ | 19–20 | Noun List, Transitive Verb List | Có vốn danh từ và động từ để thay vào mẫu câu |
-
-**Luồng học cốt lõi:**
