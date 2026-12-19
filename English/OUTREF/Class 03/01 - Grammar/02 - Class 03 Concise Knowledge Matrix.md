@@ -1,18 +1,5 @@
 # CLASS 03 — CONCISE KNOWLEDGE MATRIX
 
-## 1. Bản đồ toàn khóa
-
-| Giai đoạn | Lessons | Trọng tâm | Kết quả cần làm được |
-|---|---:|---|---|
-| Xây khung câu | 01–02 | Noun Functions, Correct Sentence, VF1–VF3, WH-questions | Nhận diện thành phần và tạo câu đúng |
-| Thêm thông tin | 03–06 | How, Where, When, Why, What...for | Trả lời cách thức, nơi chốn, thời gian, lý do, mục đích |
-| Mở rộng cấu trúc | 07–11 | To Be, phrasal verbs, questions, adjectives, adjective + preposition | Đặt câu hỏi, diễn tả trạng thái và kết hợp từ |
-| Ghép ý và mô tả | 12–14 | Descriptive Formula, LS1–LS2, daily activities, job/school | Mô tả người và trình bày hoạt động có trình tự |
-| Kể chuyện theo thời gian | 15–18 | Past Simple, Simple Future, review, dialogs | Kể việc đã làm, dự định và hội thoại dài |
-| Tra cứu từ | 19–20 | Noun List, Transitive Verb List | Có vốn danh từ và động từ để thay vào mẫu câu |
-
-**Luồng học cốt lõi:**
-
 ## 2. Khung tạo câu đúng — Noun Functions và Verb Functions
 
 ### 2.1 Noun Functions (NF)
@@ -427,3 +414,20 @@ Lesson 19–20 là danh sách tham chiếu từ vựng. Không gán thêm nghĩa
 - [[../00 - lesson/18 - Lesson 18 - Dialog Practice and Final Exam|Lesson 18 — Dialog Practice]]
 - [[../00 - lesson/19 - The Noun List|Lesson 19 — Noun List]]
 - [[../00 - lesson/20 - List 1 - The Transitive Verbs|Lesson 20 — Transitive Verbs]]
+
+---
+
+## Appendix — Bản đồ toàn khóa
+
+### Bản đồ toàn khóa
+
+| Giai đoạn | Lessons | Trọng tâm | Kết quả cần làm được |
+|---|---:|---|---|
+| Xây khung câu | 01–02 | Noun Functions, Correct Sentence, VF1–VF3, WH-questions | Nhận diện thành phần và tạo câu đúng |
+| Thêm thông tin | 03–06 | How, Where, When, Why, What...for | Trả lời cách thức, nơi chốn, thời gian, lý do, mục đích |
+| Mở rộng cấu trúc | 07–11 | To Be, phrasal verbs, questions, adjectives, adjective + preposition | Đặt câu hỏi, diễn tả trạng thái và kết hợp từ |
+| Ghép ý và mô tả | 12–14 | Descriptive Formula, LS1–LS2, daily activities, job/school | Mô tả người và trình bày hoạt động có trình tự |
+| Kể chuyện theo thời gian | 15–18 | Past Simple, Simple Future, review, dialogs | Kể việc đã làm, dự định và hội thoại dài |
+| Tra cứu từ | 19–20 | Noun List, Transitive Verb List | Có vốn danh từ và động từ để thay vào mẫu câu |
+
+**Luồng học cốt lõi:**
