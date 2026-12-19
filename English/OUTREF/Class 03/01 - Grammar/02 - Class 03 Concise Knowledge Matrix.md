@@ -1,23 +1,5 @@
 # CLASS 03 — CONCISE KNOWLEDGE MATRIX
 
-> [!summary] Mục đích
-> Bản đồ kiến thức cô đọng của Class 03: từ cấu trúc câu cơ bản → mở rộng câu bằng thông tin → đặt câu hỏi → kể chuyện ở hiện tại, quá khứ và tương lai. Đây là tài liệu ôn tập tổng hợp, không thay thế bản chép lesson hoặc đáp án của giáo viên.
-
-## Mục lục
-
-- [[#1. Bản đồ toàn khóa|1. Bản đồ toàn khóa]]
-- [[#2. Khung tạo câu đúng — Noun Functions và Verb Functions|2. Noun Functions và Verb Functions]]
-- [[#3. Mở rộng câu — Long Sentence|3. Long Sentence]]
-- [[#4. Năm nhóm câu hỏi mở rộng thông tin|4. Question Words]]
-- [[#5. Các cấu trúc động từ trọng tâm|5. Verb Structures]]
-- [[#6. Thì và cách biến đổi câu|6. Tenses]]
-- [[#7. Mô tả người, vật và hoạt động|7. Description]]
-- [[#8. Prepositions và Conjunctions|8. Prepositions và Conjunctions]]
-- [[#9. Giao tiếp và kể chuyện|9. Speaking Tasks]]
-- [[#10. Tài liệu tham chiếu|10. Reference Lists]]
-- [[#11. Lộ trình áp dụng một câu hoàn chỉnh|11. Sentence-building Workflow]]
-- [[#Related Notes|Related Notes]]
-
 ## 1. Bản đồ toàn khóa
 
 | Giai đoạn | Lessons | Trọng tâm | Kết quả cần làm được |
