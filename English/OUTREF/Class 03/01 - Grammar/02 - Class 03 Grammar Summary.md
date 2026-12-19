@@ -141,7 +141,7 @@
 | Phương tiện | by + noun | Phương tiện di chuyển | I go to work by car.<br>She travels by bus. |
 | Cách thức | on foot | Đi bộ | I go to school on foot. |
 | Công cụ / cách thức | with + noun | Công cụ hoặc cách thực hiện | I write with a pen.<br>She sings with all her heart. |
-| Ví dụ HOW | Preposition + action | Phương pháp / không thực hiện hành động; quy tắc V-ing xem Section 1 — Bảng 1. | I learn English by studying hard.<br>I save money by not going out.<br>He answered without thinking. |
+| Phương pháp / không làm | by + V-ing / without + V-ing | Dùng **by + V-ing** để nói cách thực hiện một việc; dùng **without + V-ing** để nói làm việc gì mà không thực hiện hành động khác. Sau giới từ, động từ dùng dạng V-ing. | I learn English by studying hard.<br>I save money by not going out.<br>He answered without thinking. |
 
 ### 5.2 WHERE — Place (nơi chốn)
 
