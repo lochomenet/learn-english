@@ -13,37 +13,13 @@
 
 **Luồng học cốt lõi:**
 
-`NOUN / PRONOUN / GERUND` → `VERB FUNCTION` → `CORRECT SENTENCE` → `HOW / WHERE / WHEN / WHY / WHAT FOR` → `LONG SENTENCE` → `QUESTION / DIALOG / PARAGRAPH`
-
 ## 2. Khung tạo câu đúng — Noun Functions và Verb Functions
 
 ### 2.1 Noun Functions (NF)
 
 > **Cách học:** Nhìn NF qua ba vị trí **Subject (S) – Object (O) – Complement (C)** như bảng trong Lesson 01. Lesson 02 giúp nhận diện thêm các **eNF1** có từ bổ nghĩa hoặc từ hỏi đứng trước danh từ. Giữ ví dụ theo lesson để dễ đối chiếu với bài học gốc.
 
-#### A. Bốn dạng Noun Functions
-
-| Dạng | Thành phần theo lesson | Ví dụ trực quan |
-|---|---|---|
-| **NF1** | A Noun — một danh từ | a university, a law office, a teacher |
-| **NF2** | A Pronoun — một đại từ | they, them, his, her |
-| **NF3** | A Gerund — một danh động từ (V-ing) | working, swimming |
-| **eNF1** | A Noun with Adjectives — danh từ đi kèm tính từ/từ bổ nghĩa | a big university, a good student, a handsome teacher, my shop, many law offices |
-
-**Các cụm hỏi đứng trước danh từ cũng được xếp vào eNF1 trong Lesson 02:**
-
-| Cụm eNF1 | Ví dụ / cách trả lời trong lesson |
-|---|---|
-| Which university? | HCM university. |
-| Which language school? | OUTEREF School |
-| Which law office? | Saigon law office |
-| Which teacher? | The handsome teacher |
-| What zoo? | (The) Saigon zoo |
-| Whose shop? | My (your, his, her, our, their) shop |
-| How many cars? | Several (many, a few, some) cars |
-| How much beer? | A lot of (a little) beer. |
-
-#### B. NF đảm nhiệm ba vai trò trong câu (SOC)
+#### A. NF đảm nhiệm ba vai trò trong câu (SOC)
 
 | NF | **Subject (S)** | **Object (O)** | **Complement (C)** |
 |---|---|---|---|
@@ -52,7 +28,7 @@
 | **NF3 — Gerund** | Swimming is good. | I like swimming. / I exercise by swimming. | My hobby is swimming. |
 | **eNF1 — Adj + N / từ bổ nghĩa + N** | A nice girl follows me. / Which man works? | I see a nice girl. / I agree with a nice girl. / Which man do you see? | My niece is a nice girl. / Which man is that? |
 
-#### C. Nhận diện SOC qua câu hỏi
+#### B. Nhận diện SOC qua câu hỏi
 
 | Vai trò | Cách nhận diện | Ví dụ từ lesson |
 |---|---|---|
