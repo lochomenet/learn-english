@@ -1,17 +1,3 @@
----
-title: "Class 03 — Concise Knowledge Matrix"
-aliases:
-  - "OUTREF Class 03 Summary"
-  - "Bảng tổng hợp kiến thức Class 03"
-type: study-summary
-status: draft
-updated: 2026-12-16
-tags: [english, outref, class-03, summary, knowledge-matrix]
-related:
-  - "[[00 - Grammar - By Lesson]]"
-  - "[[01 - Class 03 Grammar Guide]]"
----
-
 # CLASS 03 — CONCISE KNOWLEDGE MATRIX
 
 > [!summary] Mục đích
