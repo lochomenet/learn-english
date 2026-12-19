@@ -91,10 +91,10 @@ Tổng hợp công thức, cấu trúc và giải thích ngữ pháp
 
 ### OUTREF/Class 03/02 - vocabulary
 
-Từ vựng theo bài học và từ vựng cá nhân
+Từ vựng theo từng bài học và danh sách từ vựng bổ sung phục vụ việc ôn tập
 
 - **0 - Vocabulary Index.md** — `OUTREF/Class 03/02 - vocabulary/0 - Vocabulary Index.md`
-- **00 - Me.md** — `OUTREF/Class 03/02 - vocabulary/00 - Me.md`
+- **00 - Personal Vocabulary.md** — `OUTREF/Class 03/02 - vocabulary/00 - Me.md`
 - **01 - Lesson 01.md** — `OUTREF/Class 03/02 - vocabulary/01 - Lesson 01.md`
 - **02 - Lesson 02.md** — `OUTREF/Class 03/02 - vocabulary/02 - Lesson 02.md`
 - **03 - Lesson 03.md** — `OUTREF/Class 03/02 - vocabulary/03 - Lesson 03.md`
