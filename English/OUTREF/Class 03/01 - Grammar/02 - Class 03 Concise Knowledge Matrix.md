@@ -47,21 +47,21 @@
  
 ### 2.2 Four Verb Functions (VF)
 
-| VF | Công thức | Loại động từ | Ví dụ |
-|---|---|---|---|
-| VF1 | S + Vi | Intransitive verb — không cần Direct Object | I dance. |
-| VF2 | S + Vt + DO | Transitive verb — có Direct Object | I like music. |
-| VF3 | S + Vlk + C | Linking verb — nối Subject với Complement | I am a student. / She looks happy. |
-| VF4 | S + Vt + DO + IO | Động từ có Direct Object và Indirect Object | I send a letter to my father. |
+> **Cách nhận diện:** Chú ý động từ chính được tô xanh. VF4 được chia thành **VF4a** và **VF4b** để phân biệt hai cách sắp xếp DO và IO.
 
-**VF4 có hai cách sắp xếp thường gặp trong tài liệu:**
+| STT | VF | Công thức | Loại động từ | Ví dụ |
+|---|---|---|---|---|
+| **1** | **VF1** | S + Vi | Intransitive verb — không cần Direct Object | I <span style="color:#22D3EE"><strong>dance</strong></span>. |
+| **2** | **VF2** | S + Vt + DO | Transitive verb — có Direct Object | I <span style="color:#22D3EE"><strong>like</strong></span> music. |
+| **3** | **VF3** | S + Vlk + C | Linking verb — nối Subject với Complement | I <span style="color:#22D3EE"><strong>am</strong></span> a student.<br>She <span style="color:#22D3EE"><strong>looks</strong></span> happy. |
+| **4a** | **VF4a** | S + Vt + DO + to + IO | Ditransitive verb — DO đứng trước, IO theo sau giới từ **to** | I <span style="color:#22D3EE"><strong>send</strong></span> a letter to my father. |
+| **4b** | **VF4b** | S + Vt + IO + DO | Ditransitive verb — IO đứng trước DO, không dùng **to** | I <span style="color:#22D3EE"><strong>send</strong></span> my father a letter. |
 
-| Cấu trúc | Ví dụ |
-|---|---|
-| V + DO + to + IO | I send a letter to my father. |
-| V + IO + DO | I send my father a letter. |
+**Ghi nhớ VF4:**
 
-Khi IO đứng trước DO trong mẫu này, không dùng `to`.
+- **VF4a:** V + DO + **to** + IO → I send a letter to my father.
+- **VF4b:** V + IO + DO → I send my father a letter.
+- Khi **IO đứng trước DO** trong mẫu VF4b, không dùng `to`.
 
 ## 3. Mở rộng câu — Long Sentence
 
