@@ -1,55 +1,3 @@
-# CLASS 03 — CONCISE KNOWLEDGE MATRIX
-
-## 2. Khung tạo câu đúng — Noun Functions và Verb Functions
-
-### 2.1 Noun Functions (NF)
-
-> **Cách học:** Nhìn NF qua ba vị trí **Subject (S) – Object (O) – Complement (C)** như bảng trong Lesson 01. Lesson 02 giúp nhận diện thêm các **eNF1** có từ bổ nghĩa hoặc từ hỏi đứng trước danh từ. Giữ ví dụ theo lesson để dễ đối chiếu với bài học gốc.
-
-#### A. NF đảm nhiệm ba vai trò trong câu (SOC)
-
-> **Phần chữ màu xanh là NF** — hãy nhận diện toàn bộ danh từ/cụm danh từ, đại từ hoặc danh động từ đang đảm nhiệm vai trò S, O hoặc C.
-
-| STT | NF | **Subject (S)** | **Object (O)** | **Complement (C)** |
-|---|---|---|---|---|
-| **1a** | **NF1 — Noun** | <span style="color:#22D3EE"><strong>A student</strong></span> goes to school. | I meet <span style="color:#22D3EE"><strong>a student</strong></span>.<br>I dance with <span style="color:#22D3EE"><strong>a student</strong></span>. | John is <span style="color:#22D3EE"><strong>a student</strong></span>. |
-| **1b** | **eNF1 —<br>Adj + N<br>từ bổ nghĩa + N** | <span style="color:#22D3EE"><strong>A nice girl</strong></span> follows me.<br><span style="color:#22D3EE"><strong>Which man</strong></span> works? | I see <span style="color:#22D3EE"><strong>a nice girl</strong></span>.<br>I agree with <span style="color:#22D3EE"><strong>a nice girl</strong></span>.<br><span style="color:#22D3EE"><strong>Which man</strong></span> do you see? | My niece is <span style="color:#22D3EE"><strong>a nice girl</strong></span>.<br><span style="color:#22D3EE"><strong>Which man</strong></span> is that? |
-| **2** | **NF2 — Pronoun** | <span style="color:#22D3EE"><strong>She</strong></span> makes a cake. | You hate <span style="color:#22D3EE"><strong>her</strong></span>.<br>He thinks of <span style="color:#22D3EE"><strong>her</strong></span>. | It's <span style="color:#22D3EE"><strong>hers</strong></span>. |
-| **3** | **NF3 — Gerund** | <span style="color:#22D3EE"><strong>Swimming</strong></span> is good. | I like <span style="color:#22D3EE"><strong>swimming</strong></span>.<br>I exercise by <span style="color:#22D3EE"><strong>swimming</strong></span>. | My hobby is <span style="color:#22D3EE"><strong>swimming</strong></span>. |
-
-#### B. Nhận diện SOC qua câu hỏi
-
-> **Quy tắc nhận diện:** Xác định NF đang giữ vị trí nào trong câu. Phần chữ màu xanh là **NF / cụm NF** cần chú ý.
-
-| STT | Vai trò | Cách nhận diện | Ví dụ từ lesson |
-|---|---|---|---|
-| **1** | **Subject (S)** | NF đứng ở vị trí **chủ ngữ**; câu hỏi có thể hỏi trực tiếp vào chủ ngữ. | <span style="color:#22D3EE"><strong>Which teacher</strong></span> eats dinner?<br><span style="color:#22D3EE"><strong>Which woman</strong></span> looks at me? |
-| **2** | **Object (O)** | NF đứng sau **động từ**; khi hỏi tân ngữ, cụm hỏi được đưa lên đầu câu. | I like <span style="color:#22D3EE"><strong>which teacher</strong></span> → <span style="color:#22D3EE"><strong>Which teacher</strong></span> do I like? |
-| **3** | **Complement (C)** | NF đứng sau **To Be** để bổ nghĩa hoặc định danh Subject. | He is <span style="color:#22D3EE"><strong>whose son</strong></span> → <span style="color:#22D3EE"><strong>Whose son</strong></span> is he?<br>This is <span style="color:#22D3EE"><strong>what university</strong></span> → <span style="color:#22D3EE"><strong>What university</strong></span> is this? |
-| **4** | **Object of preposition** | NF đứng ngay sau **giới từ** (with, to, at...). Khi hỏi, cụm NF được đưa lên đầu câu; giới từ thường vẫn ở cuối câu hỏi trong mẫu này. | I go with <span style="color:#22D3EE"><strong>whose teacher</strong></span> → <span style="color:#22D3EE"><strong>Whose teacher</strong></span> do I go with? |
-
-**Ghi nhớ cốt lõi:** NF chỉ đảm nhiệm ba vai trò **S – O – C**. Một NF có thể là một danh từ/đại từ/danh động từ đơn lẻ (NF1–NF3), hoặc là danh từ được mở rộng (eNF1). Khi học eNF1, hãy nhìn cả cụm, không chỉ nhìn riêng danh từ chính.
-
-**Nguồn:** Lesson 01 — *Where? / Place*, mục *A. Noun Functions*; Lesson 02 — *3 Verb Functions*, mục *E–G: Noun Function và SOC*.
- 
-### 2.2 Four Verb Functions (VF)
-
-> **Cách nhận diện:** Chú ý động từ chính được tô xanh. VF4 được chia thành **VF4a** và **VF4b** để phân biệt hai cách sắp xếp DO và IO.
-
-| STT | VF | Công thức | Loại động từ | Ví dụ |
-|---|---|---|---|---|
-| **1** | **VF1** | S + Vi | Intransitive verb — không cần Direct Object | I <span style="color:#22D3EE"><strong>dance</strong></span>. |
-| **2** | **VF2** | S + Vt + DO | Transitive verb — có Direct Object | I <span style="color:#22D3EE"><strong>like</strong></span> music. |
-| **3** | **VF3** | S + Vlk + C | Linking verb — nối Subject với Complement | I <span style="color:#22D3EE"><strong>am</strong></span> a student.<br>She <span style="color:#22D3EE"><strong>looks</strong></span> happy. |
-| **4a** | **VF4a** | S + Vt + DO + to + IO | Ditransitive verb — DO đứng trước, IO theo sau giới từ **to** | I <span style="color:#22D3EE"><strong>send</strong></span> a letter to my father. |
-| **4b** | **VF4b** | S + Vt + IO + DO | Ditransitive verb — IO đứng trước DO, không dùng **to** | I <span style="color:#22D3EE"><strong>send</strong></span> my father a letter. |
-
-**Ghi nhớ VF4:**
-
-- **VF4a:** V + DO + **to** + IO → I send a letter to my father.
-- **VF4b:** V + IO + DO → I send my father a letter.
-- Khi **IO đứng trước DO** trong mẫu VF4b, không dùng `to`.
-
 ## 3. Mở rộng câu — Long Sentence (LS)
 
 **Long Sentence (LS)** được tạo bằng cách lấy một **Correct Sentence (CS)** làm câu lõi, sau đó bổ sung thông tin về **Manner (HOW), Place (WHERE), Time (WHEN), Reason (WHY)** và **Purpose (WHAT...FOR)**.
@@ -61,6 +9,19 @@
 | **Adverb**<br>(trạng từ) | hard, well, fast<br>cleverly, nicely, quickly | here, there, overseas<br>back, away, ahead | today, yesterday, tomorrow<br>now, again, soon | Không dùng adverb để trả lời WHY theo bảng trong giáo trình. | Không dùng adverb để trả lời WHAT...FOR theo bảng trong giáo trình. |
 | **Adverb Phrase**<br>(cụm trạng từ) | by car, on foot, in English<br>with my heart, within my abilities<br>without thinking, like him | at home, on the table, in the living room<br>by / in front of / behind / under<br>near / far from / next to / close to<br>among / between / along / around | at night, on Sunday, in June<br>every day, every other month<br>this week, next week, last week | due to the rain<br>owing to my parents<br>because of the heat<br>thanks to her | to learn English<br>in order to go overseas<br>for fun, for doing homework<br>not to see her<br>in order not to fail an exam |
 | **Adverb Clause**<br>(mệnh đề trạng từ) | Chưa học ở phần này — giáo trình ghi sẽ học ở Level 25. | where he works<br>wherever he goes | when he comes back<br>whenever he has free time<br>before I go to school<br>after I finish my work<br>once I know him | because it rained<br>since I had no money<br>for I forget his name<br>as I have a lot of money<br>now that I have a new car | in order that I may stay home<br>so that I shouldn't be late<br>that I can go overseas |
+
+### 3.2 LS2 — Nối hai mệnh đề
+
+| Công thức | Chức năng | Liên từ tiêu biểu | Ví dụ |
+|---|---|---|---|
+| Clause + and + Clause | Bổ sung | and | I study and he works. |
+| Clause + but + Clause | Tương phản | but, yet, however, nevertheless | I was tired, but I continued. |
+| Clause + because/since/as + Clause | Nêu lý do | because, since, as, now that | I stayed home because it rained. |
+| Clause + so that + Clause | Nêu mục đích | so that, in order that | I study so that I can improve. |
+| Clause + time conjunction + Clause | Trình tự/thời điểm | when, before, after, while, once, until | I study when I have time. |
+| Clause + condition conjunction + Clause | Điều kiện/nhượng bộ | if, unless, although, even though | I will go if I have time. |
+
+Một clause trong cách trình bày của giáo trình có dạng một Correct Sentence. Liên từ có thể nối words, phrases hoặc clauses.
 
 ## 4. Cấu trúc cần nhớ theo từng nhóm
 
@@ -142,19 +103,6 @@
 | Purpose clause (mẫu trong giáo trình) | that + S + modal + V | that I can go overseas |
 
 **Verb form cần nhớ:** sau to trong to + V và in order to + V dùng **to-infinitive**. Sau modal như can/could/may/might/should dùng **bare infinitive (V nguyên mẫu không to)**.
-
-### 3.2 LS2 — Nối hai mệnh đề
-
-| Công thức | Chức năng | Liên từ tiêu biểu | Ví dụ |
-|---|---|---|---|
-| Clause + and + Clause | Bổ sung | and | I study and he works. |
-| Clause + but + Clause | Tương phản | but, yet, however, nevertheless | I was tired, but I continued. |
-| Clause + because/since/as + Clause | Nêu lý do | because, since, as, now that | I stayed home because it rained. |
-| Clause + so that + Clause | Nêu mục đích | so that, in order that | I study so that I can improve. |
-| Clause + time conjunction + Clause | Trình tự/thời điểm | when, before, after, while, once, until | I study when I have time. |
-| Clause + condition conjunction + Clause | Điều kiện/nhượng bộ | if, unless, although, even though | I will go if I have time. |
-
-Một clause trong cách trình bày của giáo trình có dạng một Correct Sentence. Liên từ có thể nối words, phrases hoặc clauses.
 
 ## 5. Các cấu trúc động từ trọng tâm
 
