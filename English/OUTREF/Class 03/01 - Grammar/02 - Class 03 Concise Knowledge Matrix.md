@@ -32,12 +32,14 @@
 
 #### B. Nhận diện SOC qua câu hỏi
 
-| Vai trò | Cách nhận diện | Ví dụ từ lesson |
-|---|---|---|
-| **Subject (S)** | NF đứng ở vị trí chủ ngữ; câu hỏi có thể hỏi trực tiếp vào chủ ngữ | Which teacher eats dinner? / Which woman looks at me? |
-| **Object (O)** | NF đứng sau động từ hoặc sau giới từ; khi hỏi tân ngữ, cụm hỏi được đưa lên đầu câu | I like which teacher → Which teacher do I like? |
-| **Object of preposition** | NF theo sau giới từ | I go with whose teacher → Whose teacher do I go with? |
-| **Complement (C)** | NF đứng sau To Be để bổ nghĩa/định danh Subject | He is whose son → Whose son is he? / This is what university → What university is this? |
+> **Quy tắc nhận diện:** Xác định NF đang giữ vị trí nào trong câu. Phần chữ màu xanh là **NF / cụm NF** cần chú ý.
+
+| STT | Vai trò | Cách nhận diện | Ví dụ từ lesson |
+|---|---|---|---|
+| **1** | **Subject (S)** | NF đứng ở vị trí **chủ ngữ**; câu hỏi có thể hỏi trực tiếp vào chủ ngữ. | <span style="color:#22D3EE"><strong>Which teacher</strong></span> eats dinner?<br><span style="color:#22D3EE"><strong>Which woman</strong></span> looks at me? |
+| **2** | **Object (O)** | NF đứng sau **động từ**; khi hỏi tân ngữ, cụm hỏi được đưa lên đầu câu. | I like <span style="color:#22D3EE"><strong>which teacher</strong></span> → <span style="color:#22D3EE"><strong>Which teacher</strong></span> do I like? |
+| **3** | **Object of preposition** | NF đứng ngay sau **giới từ** (with, to, at...). Khi hỏi, cụm NF được đưa lên đầu câu; giới từ thường vẫn ở cuối câu hỏi trong mẫu này. | I go with <span style="color:#22D3EE"><strong>whose teacher</strong></span> → <span style="color:#22D3EE"><strong>Whose teacher</strong></span> do I go with? |
+| **4** | **Complement (C)** | NF đứng sau **To Be** để bổ nghĩa hoặc định danh Subject. | He is <span style="color:#22D3EE"><strong>whose son</strong></span> → <span style="color:#22D3EE"><strong>Whose son</strong></span> is he?<br>This is <span style="color:#22D3EE"><strong>what university</strong></span> → <span style="color:#22D3EE"><strong>What university</strong></span> is this? |
 
 **Ghi nhớ cốt lõi:** NF chỉ đảm nhiệm ba vai trò **S – O – C**. Một NF có thể là một danh từ/đại từ/danh động từ đơn lẻ (NF1–NF3), hoặc là danh từ được mở rộng (eNF1). Khi học eNF1, hãy nhìn cả cụm, không chỉ nhìn riêng danh từ chính.
 
