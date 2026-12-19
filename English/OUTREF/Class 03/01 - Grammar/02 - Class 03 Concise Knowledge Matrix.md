@@ -62,9 +62,9 @@
 | **Adverb Phrase**<br>(cụm trạng từ) | by car, on foot, in English<br>with my heart, within my abilities<br>without thinking, like him | at home, on the table, in the living room<br>by / in front of / behind / under<br>near / far from / next to / close to<br>among / between / along / around | at night, on Sunday, in June<br>every day, every other month<br>this week, next week, last week | due to the rain<br>owing to my parents<br>because of the heat<br>thanks to her | to learn English<br>in order to go overseas<br>for fun, for doing homework<br>not to see her<br>in order not to fail an exam |
 | **Adverb Clause**<br>(mệnh đề trạng từ) | Chưa học ở phần này — giáo trình ghi sẽ học ở Level 25. | where he works<br>wherever he goes | when he comes back<br>whenever he has free time<br>before I go to school<br>after I finish my work<br>once I know him | because it rained<br>since I had no money<br>for I forget his name<br>as I have a lot of money<br>now that I have a new car | in order that I may stay home<br>so that I shouldn't be late<br>that I can go overseas |
 
-### 3.2 Cấu trúc cần nhớ theo từng nhóm
+## 4. Cấu trúc cần nhớ theo từng nhóm
 
-#### A. HOW — Manner (cách thức)
+### A. HOW — Manner (cách thức)
 
 | Pattern | Cách dùng | Ví dụ |
 |---|---|---|
@@ -76,7 +76,7 @@
 | by not + V-ing | Phương pháp bằng cách không làm | by not going out |
 | without + V-ing | Không làm việc gì | without thinking |
 
-#### B. WHERE — Place (nơi chốn)
+### B. WHERE — Place (nơi chốn)
 
 | Nhóm | Prepositions / phrases |
 |---|---|
@@ -92,7 +92,7 @@
 - where he works
 - wherever he goes
 
-#### C. WHEN — Time (thời gian)
+### C. WHEN — Time (thời gian)
 
 | Preposition / pattern | Dùng với | Ví dụ |
 |---|---|---|
@@ -118,7 +118,7 @@
 
 **Ghi nhớ từ Lesson 04:** các cụm có every, last, this, next như every week, last night, this month, next week không thêm at/on/in ở trước theo mẫu được dạy trong lesson.
 
-#### D. WHY — Reason (lý do)
+### D. WHY — Reason (lý do)
 
 | Hình thức | Pattern | Ví dụ |
 |---|---|---|
@@ -129,7 +129,7 @@
 | Reason clause | because / since / as / for + S + V | because it rained; since I had no money |
 | Reason clause | now that + S + V | now that I have a new car |
 
-#### E. WHAT...FOR? — Purpose (mục đích)
+### E. WHAT...FOR? — Purpose (mục đích)
 
 | Hình thức | Pattern | Ví dụ |
 |---|---|---|
@@ -143,7 +143,7 @@
 
 **Verb form cần nhớ:** sau to trong to + V và in order to + V dùng **to-infinitive**. Sau modal như can/could/may/might/should dùng **bare infinitive (V nguyên mẫu không to)**.
 
-### 3.3 LS2 — Nối hai mệnh đề
+### 3.2 LS2 — Nối hai mệnh đề
 
 | Công thức | Chức năng | Liên từ tiêu biểu | Ví dụ |
 |---|---|---|---|
