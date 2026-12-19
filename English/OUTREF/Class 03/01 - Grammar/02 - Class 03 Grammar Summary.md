@@ -286,16 +286,32 @@
 | for/of + person | It is good for you to stay home.<br>It is kind of you to help me. | Ví dụ thuộc nhóm To + V, xem Section 1 — Bảng 2; for đánh giá hành động, of nhận xét người. |
 | Enough / Too | He is clever enough to learn quickly.<br>He is too lazy to learn new skills. | Ví dụ thuộc nhóm To + V, xem Section 1 — Bảng 2. |
 
-### 6.3 Degree và Frequency
+### 6.3 Adverbs of Degree & Frequency
 
-| Nhóm | Từ / Pattern | Vị trí / cách dùng |
+#### 6.3.1 Adverbs of Degree — Trạng từ chỉ mức độ
+
+| Từ | Cách dùng |
+|---|---|
+| very, fairly, pretty, rather, quite, too, really, extremely | Thường đứng trước adjective/adverb để bổ nghĩa mức độ. |
+
+#### 6.3.2 Adverbs of Frequency — Trạng từ chỉ tần suất
+
+| Từ | Vị trí / cách dùng |
+|---|---|
+| always, usually, often, frequently, sometimes, seldom, rarely, never | Thường đứng trước động từ thường; đứng sau To Be. |
+
+### 6.4 Result Structures — So...that & Such...that
+
+Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm gây ra. Mệnh đề bắt đầu bằng **that** nêu kết quả.
+
+| Cấu trúc | Công thức | Ví dụ |
 |---|---|---|
-| Adverbs of degree | very, fairly, pretty, rather, quite, too, really, extremely | Thường đứng trước adjective/adverb |
-| so...that | so + adjective/adverb + that + clause | so dùng với adjective/adverb theo Lesson 10 |
-| such...that | such + NF / noun phrase + that + clause | such dùng với NF / noun phrase theo Lesson 10 |
-| Adverbs of frequency | always, usually, often, frequently, sometimes, seldom, rarely, never | Trước động từ thường; sau To Be |
+| **so...that** | so + adjective/adverb + that + clause | She was **so tired that** she fell asleep. |
+| **such...that** | such + (a/an) + adjective + noun + that + clause | It was **such a difficult test that** many students failed. |
 
-### 6.4 Phrasal Verbs — phân nhóm theo cách dùng
+**Phân biệt:** **so** bổ nghĩa cho adjective/adverb; **such** đi với noun phrase. Với danh từ đếm được số ít, thường dùng **such a/an + adjective + noun**.
+
+### 6.5 Phrasal Verbs — phân nhóm theo cách dùng
 
 | Nhóm | Pattern / ví dụ | Nghĩa / ghi nhớ |
 |---|---|---|
