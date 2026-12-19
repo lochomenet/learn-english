@@ -1,6 +1,6 @@
 # CLASS 03 — CONCISE KNOWLEDGE MATRIX
 
-## 2. Khung tạo câu đúng — Noun Functions và Verb Functions
+## 1. Khung tạo câu đúng — Noun Functions và Verb Functions
 
 ### 2.1 Noun Functions (NF)
 
@@ -50,11 +50,11 @@
 - **VF4b:** V + IO + DO → I send my father a letter.
 - Khi **IO đứng trước DO** trong mẫu VF4b, không dùng `to`.
 
-## 3. Mở rộng câu — Long Sentence (LS)
+## 2. Mở rộng câu — Long Sentence (LS)
 
 **Long Sentence (LS)** được tạo bằng cách lấy một **Correct Sentence (CS)** làm câu lõi, sau đó bổ sung thông tin về **Manner (HOW), Place (WHERE), Time (WHEN), Reason (WHY)** và **Purpose (WHAT...FOR)**.
 
-### 3.1 LS1 — Mở rộng câu bằng Adverb, Adverb Phrase và Adverb Clause
+### 2.1 LS1 — Mở rộng câu bằng Adverb, Adverb Phrase và Adverb Clause
 
 | Hình thức | **HOW? — Manner** | **WHERE? — Place** | **WHEN? — Time** | **WHY? — Reason** | **WHAT...FOR? — Purpose** |
 |---|---|---|---|---|---|
@@ -62,7 +62,7 @@
 | **Adverb Phrase**<br>(cụm trạng từ) | by car, on foot, in English<br>with my heart, within my abilities<br>without thinking, like him | at home, on the table, in the living room<br>by / in front of / behind / under<br>near / far from / next to / close to<br>among / between / along / around | at night, on Sunday, in June<br>every day, every other month<br>this week, next week, last week | due to the rain<br>owing to my parents<br>because of the heat<br>thanks to her | to learn English<br>in order to go overseas<br>for fun, for doing homework<br>not to see her<br>in order not to fail an exam |
 | **Adverb Clause**<br>(mệnh đề trạng từ) | Chưa học ở phần này — giáo trình ghi sẽ học ở Level 25. | where he works<br>wherever he goes | when he comes back<br>whenever he has free time<br>before I go to school<br>after I finish my work<br>once I know him | because it rained<br>since I had no money<br>for I forget his name<br>as I have a lot of money<br>now that I have a new car | in order that I may stay home<br>so that I shouldn't be late<br>that I can go overseas |
 
-### 3.2 LS2 — Nối hai mệnh đề
+### 2.2 LS2 — Nối hai mệnh đề
 
 | Công thức | Chức năng | Liên từ tiêu biểu | Ví dụ |
 |---|---|---|---|
@@ -75,9 +75,9 @@
 
 Một clause trong cách trình bày của giáo trình có dạng một Correct Sentence. Liên từ có thể nối words, phrases hoặc clauses.
 
-## 4. Cấu trúc cần nhớ theo từng nhóm
+## 3. Cấu trúc cần nhớ theo từng nhóm
 
-### A. HOW — Manner (cách thức)
+### 3.1 HOW — Manner (cách thức)
 
 | Pattern | Cách dùng | Ví dụ |
 |---|---|---|
@@ -89,7 +89,7 @@ Một clause trong cách trình bày của giáo trình có dạng một Correct
 | by not + V-ing | Phương pháp bằng cách không làm | by not going out |
 | without + V-ing | Không làm việc gì | without thinking |
 
-### B. WHERE — Place (nơi chốn)
+### 3.2 WHERE — Place (nơi chốn)
 
 | Nhóm | Prepositions / phrases |
 |---|---|
@@ -105,7 +105,7 @@ Một clause trong cách trình bày của giáo trình có dạng một Correct
 - where he works
 - wherever he goes
 
-### C. WHEN — Time (thời gian)
+### 3.3 WHEN — Time (thời gian)
 
 | Preposition / pattern | Dùng với | Ví dụ |
 |---|---|---|
@@ -131,7 +131,7 @@ Một clause trong cách trình bày của giáo trình có dạng một Correct
 
 **Ghi nhớ từ Lesson 04:** các cụm có every, last, this, next như every week, last night, this month, next week không thêm at/on/in ở trước theo mẫu được dạy trong lesson.
 
-### D. WHY — Reason (lý do)
+### 3.4 WHY — Reason (lý do)
 
 | Hình thức | Pattern | Ví dụ |
 |---|---|---|
@@ -142,7 +142,7 @@ Một clause trong cách trình bày của giáo trình có dạng một Correct
 | Reason clause | because / since / as / for + S + V | because it rained; since I had no money |
 | Reason clause | now that + S + V | now that I have a new car |
 
-### E. WHAT...FOR? — Purpose (mục đích)
+### 3.5 WHAT...FOR? — Purpose (mục đích)
 
 | Hình thức | Pattern | Ví dụ |
 |---|---|---|
@@ -156,9 +156,9 @@ Một clause trong cách trình bày của giáo trình có dạng một Correct
 
 **Verb form cần nhớ:** sau to trong to + V và in order to + V dùng **to-infinitive**. Sau modal như can/could/may/might/should dùng **bare infinitive (V nguyên mẫu không to)**.
 
-## 5. Các cấu trúc động từ trọng tâm
+## 4. Các cấu trúc động từ trọng tâm
 
-### 5.1 To Be — Present và Past
+### 4.1 To Be — Present và Past
 
 | Chủ ngữ | Present | Past |
 |---|---|---|
@@ -175,7 +175,7 @@ Một clause trong cách trình bày của giáo trình có dạng một Correct
 
 **Khác với động từ thường:** câu hỏi với `to be` đảo `am/is/are/was/were` lên trước Subject; không thêm `do/does/did`.
 
-### 5.2 Adjective và Adjective + Preposition
+### 4.2 Adjective và Adjective + Preposition
 
 | Pattern | Ý nghĩa | Ví dụ |
 |---|---|---|
@@ -188,7 +188,7 @@ Một clause trong cách trình bày của giáo trình có dạng một Correct
 | S + be + adjective + enough + to + V | Đủ ... để ... | He's clever enough to learn. |
 | S + be + too + adjective + to + V | Quá ... đến mức không thể ... | He's too lazy to learn. |
 
-### 5.3 Degree và Frequency
+### 4.3 Degree và Frequency
 
 | Nhóm | Từ tiêu biểu | Vị trí / cách dùng trong lesson |
 |---|---|---|
@@ -197,7 +197,7 @@ Một clause trong cách trình bày của giáo trình có dạng một Correct
 | such...that | such + noun phrase + that + clause | `such` đi cùng noun phrase |
 | Adverbs of frequency | always, usually, often, frequently, sometimes, seldom, rarely, never | Trước động từ thường; sau To Be |
 
-### 5.4 Phrasal Verbs và verb form
+### 4.4 Phrasal Verbs và verb form
 
 | Nhóm trong Lesson 08 | Ví dụ | Điểm nhận diện |
 |---|---|---|
@@ -215,7 +215,7 @@ Một clause trong cách trình bày của giáo trình có dạng một Correct
 
 Không tự suy rộng khả năng tách cho mọi phrasal verb; học theo từng cụm cụ thể.
 
-### 5.5 Transitive / Intransitive / Linking / Ditransitive
+### 4.5 Transitive / Intransitive / Linking / Ditransitive
 
 | Loại | Cần gì sau động từ? | Mẫu ví dụ |
 |---|---|---|
@@ -224,7 +224,7 @@ Không tự suy rộng khả năng tách cho mọi phrasal verb; học theo từ
 | Linking | Complement | She looks happy. |
 | Ditransitive / VF4 | DO + IO | I sent a letter to her. |
 
-## 6. Thì và cách biến đổi câu
+## 5. Thì và cách biến đổi câu
 
 | Tense | Affirmative | Negative | Question | Time cues trong lessons |
 |---|---|---|---|---|
@@ -232,7 +232,7 @@ Không tự suy rộng khả năng tách cho mọi phrasal verb; học theo từ
 | Simple Past | S + V2/ed | S + did not + V | Did + S + V? | yesterday, last week, ago |
 | Simple Future | S + will + V | S + will not + V | Will + S + V? | tomorrow, next week |
 
-### 6.1 Past Simple — quy tắc -ed
+### 5.1 Past Simple — quy tắc -ed
 
 | Trường hợp | Quy tắc | Ví dụ |
 |---|---|---|
@@ -243,7 +243,7 @@ Không tự suy rộng khả năng tách cho mọi phrasal verb; học theo từ
 | Hai âm tiết, nhấn âm cuối theo mẫu lesson | Gấp đôi phụ âm + ed | admit → admitted |
 | Hai âm tiết, nhấn âm đầu theo mẫu lesson | + ed | visit → visited |
 
-### 6.2 Pronunciation of -ed
+### 5.2 Pronunciation of -ed
 
 | Phát âm | Khi nào | Ví dụ trong lesson |
 |---|---|---|
@@ -251,7 +251,7 @@ Không tự suy rộng khả năng tách cho mọi phrasal verb; học theo từ
 | /d/ | Sau âm hữu thanh | robbed, cleaned, loved |
 | /ɪd/ | Sau /t/ hoặc /d/ | wanted, visited, needed |
 
-### 6.3 Simple Future — will
+### 5.3 Simple Future — will
 
 | Hình thức | Công thức | Ví dụ |
 |---|---|---|
@@ -264,9 +264,9 @@ Không tự suy rộng khả năng tách cho mọi phrasal verb; học theo từ
 > Theo Lesson 16, sau các liên từ chỉ thời gian như `when`, `before`, `after`, `while`, `as soon as`, `once`, `until`, `if`, `unless`, dùng **Present Simple** trong mệnh đề thời gian/điều kiện thay vì will theo mẫu được dạy.  
 > Ví dụ: `I will call you when I arrive.`
 
-## 7. Mô tả người, vật và hoạt động
+## 6. Mô tả người, vật và hoạt động
 
-### 7.1 Descriptive Formula — Lesson 10 và 12
+### 6.1 Descriptive Formula — Lesson 10 và 12
 
 | Thành phần | Cách mở rộng | Ví dụ |
 |---|---|---|
@@ -282,7 +282,7 @@ Không tự suy rộng khả năng tách cho mọi phrasal verb; học theo từ
 **Khung ghi nhớ:**  
 `How is + person/thing?` → `Subject + degree adverb + adjective(s) + 2–3 supporting actions/details.`
 
-### 7.2 Job / School — Lesson 14
+### 6.2 Job / School — Lesson 14
 
 | Chủ đề | Mẫu câu / từ khóa |
 |---|---|
@@ -293,9 +293,9 @@ Không tự suy rộng khả năng tách cho mọi phrasal verb; học theo từ
 | Work | work with; make a living; have to work; represent the director |
 | Responsibilities | greet customers; serve them; solve complaints; submit homework |
 
-## 8. Prepositions và Conjunctions
+## 7. Prepositions và Conjunctions
 
-### 8.1 Preposition — đứng trước object
+### 7.1 Preposition — đứng trước object
 
 | Ý nghĩa | Nhóm ví dụ |
 |---|---|
@@ -305,7 +305,7 @@ Không tự suy rộng khả năng tách cho mọi phrasal verb; học theo từ
 | Reason | due to, because of, thanks to, owing to |
 | Adjective combinations | interested in, worried about, proud of, afraid of, similar to |
 
-### 8.2 Conjunction — nối ý
+### 7.2 Conjunction — nối ý
 
 | Ý nghĩa | Conjunctions tiêu biểu |
 |---|---|
@@ -317,7 +317,7 @@ Không tự suy rộng khả năng tách cho mọi phrasal verb; học theo từ
 | Thời gian | when, before, after, while, whenever, as soon as, once, until, till |
 | Điều kiện | if, unless, as long as |
 
-## 9. Giao tiếp và kể chuyện
+## 8. Giao tiếp và kể chuyện
 
 | Bài / nhiệm vụ | Mục tiêu | Cách triển khai |
 |---|---|---|
@@ -329,7 +329,7 @@ Không tự suy rộng khả năng tách cho mọi phrasal verb; học theo từ
 | Lesson 16 — Future | Nói kế hoạch tương lai | will + V; nối nhiều hành động và lý do |
 | Lesson 18 — Dialog | Duy trì hội thoại dài | What do/did/will you do? → next → then → after that → finally |
 
-### 9.1 WH-Question map
+### 8.1 WH-Question map
 
 | Question word | Nội dung cần hỏi | Ví dụ |
 |---|---|---|
@@ -350,7 +350,7 @@ Không tự suy rộng khả năng tách cho mọi phrasal verb; học theo từ
 | Why | Lý do | Why did you stay home? |
 | What...for | Mục đích | What do you study English for? |
 
-## 10. Tài liệu tham chiếu
+## 9. Tài liệu tham chiếu
 
 | Tài liệu | Dùng để tra cứu |
 |---|---|
@@ -362,7 +362,7 @@ Không tự suy rộng khả năng tách cho mọi phrasal verb; học theo từ
 
 Lesson 19–20 là danh sách tham chiếu từ vựng. Không gán thêm nghĩa hoặc ví dụ cho mục từ nếu tài liệu nguồn không cung cấp.
 
-## 11. Lộ trình áp dụng một câu hoàn chỉnh
+## 10. Lộ trình áp dụng một câu hoàn chỉnh
 
 | Bước | Câu hỏi tự kiểm tra | Việc cần làm |
 |---:|---|---|
@@ -389,7 +389,7 @@ Lesson 19–20 là danh sách tham chiếu từ vựng. Không gán thêm nghĩa
 >
 > Đây là ví dụ minh họa do AI tạo, không phải câu trích từ giáo trình.
 
-## 1. Bản đồ toàn khóa
+## Appendix — Bản đồ toàn khóa
 
 | Giai đoạn | Lessons | Trọng tâm | Kết quả cần làm được |
 |---|---:|---|---|
