@@ -313,24 +313,68 @@
 
 ## 9. WH-Question Patterns
 
-| Question word | Nội dung cần hỏi | Ví dụ |
-|---|---|---|
-| What | Sự vật / sự việc | What do you observe? |
-| Who / Whom | Người; chủ ngữ hoặc tân ngữ | Who teaches you? / Whom did you meet? |
-| Which + N | Lựa chọn xác định | Which school do you attend? |
-| What kind/sort of + N | Loại | What kind of book do you read? |
-| Whose + N | Sở hữu | Whose book is this? |
-| How many + N | Danh từ đếm được số nhiều | How many books do you read? |
-| How much + N | Danh từ không đếm được / lượng | How much water do you need? |
-| How | Cách thức / trạng thái | How do you travel? |
-| How long | Độ dài / thời lượng | How long do you study? |
-| How often | Tần suất | How often do you practise? |
-| How soon | Khoảng thời gian đến khi việc xảy ra | How soon will you return? |
-| How + adjective | Đo kích thước / mức độ | How tall is he? |
-| Where | Nơi chốn | Where do you work? |
-| When / What time | Thời gian / giờ | When do you get up? |
-| Why | Lý do | Why did you stay home? |
-| What...for | Mục đích | What do you study English for? |
+### Bảng 1 — WH và cách đặt câu hỏi
+
+| WH | Thành phần được hỏi | Công thức | VD |
+|---|---|---|---|
+| Who | Subject (S) | Who + V chia theo thì + ...? | Who teaches you French? |
+| Who | Direct Object (DO) | Who + trợ động từ + S + V ...? | Who did you please? |
+| Who | Object of Preposition | Who + trợ động từ + S + V ... + giới từ? | Who would you like to drink beer with? |
+| Who | Complement (C) | Who + To Be + S? | Who is he? |
+| Whom | Object of Preposition | Whom + trợ động từ + S + V ... + giới từ? | Whom did he talk about? |
+| What | Direct Object (DO) | What + trợ động từ + S + V ...? | What did you buy? |
+| What | Complement (C) | What + To Be + S? | What are they? |
+| What + N | Subject (S) | What + N + V chia theo thì + ...? | What architect called you up? |
+| What + N | Direct Object (DO) | What + N + trợ động từ + S + V ...? | What shirt did you buy? |
+| What + N | Object of Preposition | What + N + trợ động từ + S + V ... + giới từ? | What room does he intend to sleep in? |
+| What + N | Complement (C) | What + N + To Be + S? | What university is this? |
+| What kind/sort of + N | Direct Object (DO) | What kind/sort of + N + trợ động từ + S + V ...? | What kind of beer did you drink last night? |
+| Which + N | Subject (S) | Which + N + V chia theo thì + ...? | Which man drinks beer with you today? |
+| Which + N | Direct Object (DO) | Which + N + trợ động từ + S + V ...? | Which nurse does he admire? |
+| Which + N | Object of Preposition | Which + N + trợ động từ + S + V ... + giới từ? | Which house does she want to live in? |
+| Whose + N | Subject (S) | Whose + N + V chia theo thì + ...? | Whose children go to school by bus? |
+| Whose + N | Direct Object (DO) | Whose + N + trợ động từ + S + V ...? | Whose brother did you marry? |
+| Whose + N | Object of Preposition | Whose + N + trợ động từ + S + V ... + giới từ? | Whose teacher do I go with? |
+| Whose + N | Complement (C) | Whose + N + To Be + S? | Whose son is he? |
+| How many + N | Subject (S) | How many + N + V chia theo thì + ...? | How many boys dug a well? |
+| How many + N | Direct Object (DO) | How many + N + trợ động từ + S + V ...? | How many girls do they tease? |
+| How many + N | Object of Preposition | How many + N + trợ động từ + S + V ... + giới từ? | How many pilots did he speak to? |
+| How much + N | Direct Object (DO) | How much + N + trợ động từ + S + V ...? | How much beer did you drink? |
+| How | Complement (C) | How + To Be + S? | How are you? |
+| How | Adverb | How + trợ động từ + S + V ...? | How does she go shopping? |
+| How + adjective | Complement (C) | How + adjective + To Be + S? | How tall is that actor? |
+| How long | Adverb | How long + trợ động từ + S + V ...? | How long does it take you to get there? |
+| How often | Adverb | How often + trợ động từ + S + V ...? | How often does your nephew go dancing? |
+| How soon | Adverb | How soon + trợ động từ + S + V ...? | How soon do you send that letter for me? |
+| Where | Adverb | Where + trợ động từ + S + V ...? | Where does the doctor work? |
+| When | Adverb | When + trợ động từ + S + V ...? | When did the mason build that house? |
+| What time | Adverb | What time + trợ động từ + S + V ...? | What time do you usually get up? |
+| Why | Adverb | Why + trợ động từ + S + V ...? | Why does he always tell a lie? |
+| What ... for | Adverb — Purpose | What + trợ động từ + S + V ... + for? | What do the children often go there for? |
+
+### Bảng 2 — WH Matrix
+
+| WH | Subject | Direct Object | Object of Preposition | Complement | Adverb |
+|---|:---:|:---:|:---:|:---:|:---:|
+| Who | ✓ | ✓ | ✓ | ✓ | ✕ |
+| Whom | ✕ | ✕ | ✓ | ✕ | ✕ |
+| What | ✕ | ✓ | ✕ | ✓ | ✕ |
+| What + N | ✓ | ✓ | ✓ | ✓ | ✕ |
+| What kind/sort of + N | ✕ | ✓ | ✕ | ✕ | ✕ |
+| Which + N | ✓ | ✓ | ✓ | ✕ | ✕ |
+| Whose + N | ✓ | ✓ | ✓ | ✓ | ✕ |
+| How many + N | ✓ | ✓ | ✓ | ✕ | ✕ |
+| How much + N | ✕ | ✓ | ✕ | ✕ | ✕ |
+| How | ✕ | ✕ | ✕ | ✓ | ✓ |
+| How + adjective | ✕ | ✕ | ✕ | ✓ | ✕ |
+| How long | ✕ | ✕ | ✕ | ✕ | ✓ |
+| How often | ✕ | ✕ | ✕ | ✕ | ✓ |
+| How soon | ✕ | ✕ | ✕ | ✕ | ✓ |
+| Where | ✕ | ✕ | ✕ | ✕ | ✓ |
+| When | ✕ | ✕ | ✕ | ✕ | ✓ |
+| What time | ✕ | ✕ | ✕ | ✕ | ✓ |
+| Why | ✕ | ✕ | ✕ | ✕ | ✓ |
+| What ... for | ✕ | ✕ | ✕ | ✕ | ✓ |
 
 ## 10. Application Patterns
 
