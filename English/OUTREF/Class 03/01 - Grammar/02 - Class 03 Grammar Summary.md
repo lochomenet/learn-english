@@ -8,11 +8,11 @@
 | 2 | [Noun Functions (NF)](#2-noun-functions-nf) |
 | 3 | [Verb Functions (VF)](#3-verb-functions-vf) |
 | 4 | [Sentence Expansion — Long Sentence (LS)](#4-sentence-expansion--long-sentence-ls) |
-| 5 | [Adverb Patterns — HOW, WHERE, WHEN, WHY, PURPOSE](#5-adverb-patterns--how-where-when-why-purpose) |
-| 6 | [WH-Question Patterns](#6-wh-question-patterns) |
-| 7 | [Các cấu trúc động từ trọng tâm](#7-các-cấu-trúc-động-từ-trọng-tâm) |
-| 8 | [Tenses và Verb Changes](#8-tenses-và-verb-changes) |
-| 9 | [Prepositions và Conjunctions](#9-prepositions-và-conjunctions) |
+| 4 | [Adverb Patterns — HOW, WHERE, WHEN, WHY, PURPOSE](#4-adverb-patterns--how-where-when-why-purpose) |
+| 5 | [WH-Question Patterns](#5-wh-question-patterns) |
+| 6 | [Các cấu trúc động từ trọng tâm](#6-các-cấu-trúc-động-từ-trọng-tâm) |
+| 7 | [Tenses và Verb Changes](#7-tenses-và-verb-changes) |
+| 8 | [Prepositions và Conjunctions](#8-prepositions-và-conjunctions) |
 | 10 | [Application Patterns](#10-application-patterns) |
 
 ---
@@ -131,7 +131,7 @@
 | Clause + condition conjunction + Clause | Điều kiện/nhượng bộ | if, unless, although, even though | I will go if I have time. |
 | **Ghi nhớ** | **Clause** | Một clause trong cách trình bày của giáo trình có dạng một Correct Sentence (CS). | Liên từ có thể nối **words, phrases hoặc clauses**. |
 
-## 5. Adverb Patterns — HOW, WHERE, WHEN, WHY, PURPOSE
+## 4. Adverb Patterns — HOW, WHERE, WHEN, WHY, PURPOSE
 
 ### 5.1 HOW — Manner (cách thức)
 
@@ -196,7 +196,7 @@
 | Purpose clause | so that / in order that + S + modal + V | I left early so that I shouldn't be late.<br>I cancelled my trip in order that I may stay home. |
 | Purpose clause (mẫu trong giáo trình) | that + S + modal + V | I study English so that I can go overseas. |
 
-## 6. WH-Question Patterns
+## 5. WH-Question Patterns
 
 ### Bảng 1 — WH và cách đặt câu hỏi
 
@@ -261,7 +261,7 @@
 | Why | ✕ | ✕ | ✕ | ✕ | ✓ |
 | What ... for | ✕ | ✕ | ✕ | ✕ | ✓ |
 
-## 7. Các cấu trúc động từ trọng tâm
+## 6. Các cấu trúc động từ trọng tâm
 
 ### 6.1 To Be — Present và Past
 
@@ -311,7 +311,7 @@
 | **Tách được — separable** | Verb + particle + noun / Verb + noun + particle / Verb + pronoun + particle | I check over my homework.<br>I check my homework over.<br>I check it over. |
 | **Không tự suy rộng** | Khả năng tách tùy từng phrasal verb | Học theo từng cụm cụ thể trong lesson. |
 
-## 8. Tenses và Verb Changes
+## 7. Tenses và Verb Changes
 
 ### 7.1 Tense overview
 
@@ -350,7 +350,7 @@
 | Interro-negative | Won't + S + V? | Won't you see him tomorrow? |
 | **Future + time / condition clauses — Lesson 16** | Sau when, before, after, while, whenever, as soon as, once, until/till, as long as, if, unless: dùng **Present Simple** trong mệnh đề thời gian/điều kiện theo mẫu lesson. | I will call you when I arrive. |
 
-## 9. Prepositions và Conjunctions
+## 8. Prepositions và Conjunctions
 
 ### 8.1 Prepositions — giới từ đi với object
 
