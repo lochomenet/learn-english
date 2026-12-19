@@ -265,12 +265,6 @@
 
 ### 6.1 To Be — Present và Past
 
-| Chủ ngữ | Present | Past |
-|---|---|---|
-| I | am | was |
-| You / We / They | are | were |
-| He / She / It | is | was |
-
 | Dạng câu | Công thức | Ví dụ / ghi nhớ |
 |---|---|---|
 | Affirmative | S + am/is/are/was/were + ... | She is happy. |
