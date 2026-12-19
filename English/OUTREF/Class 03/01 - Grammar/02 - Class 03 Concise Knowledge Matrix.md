@@ -63,82 +63,56 @@
 - **VF4b:** V + IO + DO → I send my father a letter.
 - Khi **IO đứng trước DO** trong mẫu VF4b, không dùng `to`.
 
-## 3. Mở rộng câu — Long Sentence
+## 3. Mở rộng câu — Long Sentence (LS)
 
-### 3.1 LS1 — Thêm thông tin cho một Correct Sentence
+**Long Sentence (LS)** được tạo bằng cách lấy một **Correct Sentence (CS)** làm câu lõi, sau đó bổ sung thông tin về **Manner (HOW), Place (WHERE), Time (WHEN), Reason (WHY)** và **Purpose (WHAT...FOR)**.
 
-| Thành phần | Câu hỏi | Ý nghĩa | Ví dụ ngắn |
-|---|---|---|---|
-| Core sentence | Who/What + Verb? | Ai làm gì? | I study English. |
-| HOW | How? | Cách thức / phương tiện | by bus; with a pen; by practising |
-| WHERE | Where? | Nơi chốn / hướng | at school; in the office |
-| WHEN | When? / What time? | Thời gian | every day; at 8 AM |
-| WHY | Why? | Lý do | because I need it; due to the rain |
-| WHAT...FOR | What...for? | Mục đích | to learn English; so that I can work abroad |
+### 3.1 LS1 — Mở rộng câu bằng Adverb, Adverb Phrase và Adverb Clause
 
-**Khung ghi nhớ:**
+| Hình thức | **HOW? — Manner** | **WHERE? — Place** | **WHEN? — Time** | **WHY? — Reason** | **WHAT...FOR? — Purpose** |
+|---|---|---|---|---|---|
+| **Adverb**<br>(trạng từ) | hard, well, fast<br>cleverly, nicely, quickly | here, there, overseas<br>back, away, ahead | today, yesterday, tomorrow<br>now, again, soon | Không dùng adverb để trả lời WHY theo bảng trong giáo trình. | Không dùng adverb để trả lời WHAT...FOR theo bảng trong giáo trình. |
+| **Adverb Phrase**<br>(cụm trạng từ) | by car, on foot, in English<br>with my heart, within my abilities<br>without thinking, like him | at home, on the table, in the living room<br>by / in front of / behind / under<br>near / far from / next to / close to<br>among / between / along / around | at night, on Sunday, in June<br>every day, every other month<br>this week, next week, last week | due to the rain<br>owing to my parents<br>because of the heat<br>thanks to her | to learn English<br>in order to go overseas<br>for fun, for doing homework<br>not to see her<br>in order not to fail an exam |
+| **Adverb Clause**<br>(mệnh đề trạng từ) | Chưa học ở phần này — giáo trình ghi sẽ học ở Level 25. | where he works<br>wherever he goes | when he comes back<br>whenever he has free time<br>before I go to school<br>after I finish my work<br>once I know him | because it rained<br>since I had no money<br>for I forget his name<br>as I have a lot of money<br>now that I have a new car | in order that I may stay home<br>so that I shouldn't be late<br>that I can go overseas |
 
-`CORE SENTENCE + HOW + WHERE + WHEN + WHY / WHAT FOR`
+> **Phân biệt ba hình thức**
+> - **Adverb:** một trạng từ đơn — today, here, quickly.
+> - **Adverb Phrase:** một cụm từ làm trạng ngữ — at home, by car, due to the rain.
+> - **Adverb Clause:** một mệnh đề có Subject + Verb, thường được mở đầu bằng conjunction — when I have time, because it rained.
 
-Lesson 05 và 06 đưa WHY hoặc WHAT FOR vào vị trí riêng của câu dài. Thứ tự trên là khung ôn tập để gom các thành phần, không phải quy tắc cứng áp dụng cho mọi câu.
+**Ghi nhớ theo giáo trình:** HOW, WHERE và WHEN có thể được mở rộng bằng adverb, adverb phrase hoặc adverb clause. WHY và WHAT...FOR được trình bày bằng phrase hoặc clause, không dùng adverb đơn trong bảng này. Adverb clauses of manner được để dành cho Level 25.
 
-### 3.2 LS2 — Nối hai mệnh đề
+### 3.2 Cấu trúc cần nhớ theo từng nhóm
 
-| Công thức | Chức năng | Liên từ tiêu biểu | Ví dụ |
-|---|---|---|---|
-| Clause + and + Clause | Bổ sung | and | I study and he works. |
-| Clause + but + Clause | Tương phản | but, yet, however, nevertheless | I was tired, but I continued. |
-| Clause + because/since/as + Clause | Nêu lý do | because, since, as, now that | I stayed home because it rained. |
-| Clause + so that + Clause | Nêu mục đích | so that, in order that | I study so that I can improve. |
-| Clause + time conjunction + Clause | Trình tự/thời điểm | when, before, after, while, once, until | I study when I have time. |
-| Clause + condition conjunction + Clause | Điều kiện/nhượng bộ | if, unless, although, even though | I will go if I have time. |
+#### A. HOW — Manner (cách thức)
 
-Một clause trong cách trình bày của giáo trình có dạng một Correct Sentence. Liên từ có thể nối words, phrases hoặc clauses.
-
-## 4. Năm nhóm câu hỏi mở rộng thông tin
-
-| Question | Trả lời bằng | Dạng ngắn | Dạng mở rộng |
-|---|---|---|---|
-| **HOW? — Manner** | Adverb / verb / prepositional phrase | fluently; carefully | by practising; with a pen; I drive. |
-| **WHERE? — Place** | Adverb / place phrase / clause | here; there | at the office; where he works |
-| **WHEN? — Time** | Time adverb / time phrase / clause | today; tomorrow | at 8 AM; on Monday; when I finish |
-| **WHY? — Reason** | Reason phrase / reason clause / another verb | — | due to the rain; because it rained; I had a meeting. |
-| **WHAT...FOR? — Purpose** | Purpose phrase / purpose clause | — | to learn English; so that I can communicate |
-
-### 4.1 Cách nhận diện ba hình thức trả lời
-
-| Hình thức | Cấu trúc khái quát | Ví dụ |
+| Pattern | Cách dùng | Ví dụ |
 |---|---|---|
-| Adverb | Một trạng từ | today; here; carefully |
-| Adverb Phrase | Cụm từ, thường có preposition + object | at the office; due to the rain; by bus |
-| Adverb Clause | Conjunction + Subject + Verb | because it rained; when I have time |
-
-> [!important] Phân biệt theo nguồn học
-> WHY và WHAT...FOR trong các lesson chủ yếu được triển khai bằng phrase hoặc clause; không ép mỗi nhóm phải có một trạng từ đơn tương ứng.
-
-### 4.2 HOW — Manner
-
-| Cấu trúc | Dùng để | Ví dụ |
-|---|---|---|
-| by + phương tiện | Phương tiện di chuyển | by car, by bus |
-| on foot | Đi bộ | on foot |
-| with + dụng cụ | Công cụ sử dụng | with chopsticks |
+| Adverb | Diễn tả cách hành động | work hard; speak clearly |
+| by + phương tiện | Phương tiện di chuyển | by car; by bus |
+| on foot | Đi bộ | go to school on foot |
+| with + dụng cụ / cách thức | Công cụ hoặc cách thực hiện | with a pen; with my heart |
 | by + V-ing | Phương pháp thực hiện | by studying hard |
 | by not + V-ing | Phương pháp bằng cách không làm | by not going out |
-| Verb trực tiếp | Nói thẳng cách thực hiện | I drive. / I walk. |
+| without + V-ing | Không làm việc gì | without thinking |
 
-### 4.3 WHERE — Place
+#### B. WHERE — Place (nơi chốn)
 
-| Nhóm giới từ | Ví dụ |
+| Nhóm | Prepositions / phrases |
 |---|---|
-| Vị trí phía trước / sau | in front of, behind |
+| Phía trước / phía sau | in front of, behind |
 | Trên / dưới | on, above, over, under, beneath |
 | Bên trong / bên ngoài | in, inside, outside |
 | Gần / cạnh | near, close to, next to, beside |
 | Giữa / xung quanh | between, among, around |
 | Hướng / nguồn / đường đi | to, from, along |
 
-### 4.4 WHEN — Time
+**Adverb clauses of place:** where + S + V; wherever + S + V.
+
+- where he works
+- wherever he goes
+
+#### C. WHEN — Time (thời gian)
 
 | Preposition / pattern | Dùng với | Ví dụ |
 |---|---|---|
@@ -154,30 +128,53 @@ Một clause trong cách trình bày của giáo trình có dạng một Correct
 | during | Trong suốt một giai đoạn | during the summer |
 | from...to... | Khoảng từ–đến | from Monday to Wednesday |
 
-**Ghi nhớ từ Lesson 04:** các cụm có `every`, `last`, `this`, `next` như `every week`, `last night`, `this month`, `next week` không thêm `at/on/in` ở trước theo mẫu được dạy trong lesson.
+**Adverb clauses of time:** when, whenever, before, after, once + clause.
 
-### 4.5 WHY — Reason
+- when he comes back
+- whenever he has free time
+- before I go to school
+- after I finish my work
+- once I know him
+
+**Ghi nhớ từ Lesson 04:** các cụm có every, last, this, next như every week, last night, this month, next week không thêm at/on/in ở trước theo mẫu được dạy trong lesson.
+
+#### D. WHY — Reason (lý do)
 
 | Hình thức | Pattern | Ví dụ |
 |---|---|---|
 | Reason phrase | due to + noun / noun phrase | due to the rain |
-| Reason phrase | because of + noun / noun phrase | because of the weather |
-| Reason phrase | thanks to / owing to + noun phrase | thanks to her help |
-| Reason clause | because / since / as + S + V | because she was busy |
-| Another verb / CS | Trả lời trực tiếp bằng một mệnh đề | I had to work. |
+| Reason phrase | because of + noun / noun phrase | because of the heat |
+| Reason phrase | owing to + noun / noun phrase | owing to my parents |
+| Reason phrase | thanks to + noun / noun phrase | thanks to her |
+| Reason clause | because / since / as / for + S + V | because it rained; since I had no money |
+| Reason clause | now that + S + V | now that I have a new car |
 
-### 4.6 WHAT...FOR — Purpose
+#### E. WHAT...FOR? — Purpose (mục đích)
 
 | Hình thức | Pattern | Ví dụ |
 |---|---|---|
 | Purpose phrase | to + V | to learn English |
-| Purpose phrase | in order to + V | in order to improve |
-| Negative purpose | not to + V | not to miss the plane |
-| Negative purpose | in order not to + V | in order not to be late |
-| Purpose clause | so that / in order that + S + modal + V | so that I can learn |
-| Purpose clause (mẫu trong giáo trình) | that + S + modal + V | that I can learn |
+| Purpose phrase | in order to + V | in order to go overseas |
+| Purpose phrase | for + noun / V-ing | for fun; for doing homework |
+| Negative purpose | not to + V | not to see her |
+| Negative purpose | in order not to + V | in order not to fail an exam |
+| Purpose clause | so that / in order that + S + modal + V | so that I shouldn't be late; in order that I may stay home |
+| Purpose clause (mẫu trong giáo trình) | that + S + modal + V | that I can go overseas |
 
-**Verb form cần nhớ:** sau `to` trong `to + V` và `in order to + V` dùng **to-infinitive**. Sau modal như `can/could/may/might/should` dùng **bare infinitive (V nguyên mẫu không to)**.
+**Verb form cần nhớ:** sau to trong to + V và in order to + V dùng **to-infinitive**. Sau modal như can/could/may/might/should dùng **bare infinitive (V nguyên mẫu không to)**.
+
+### 3.3 LS2 — Nối hai mệnh đề
+
+| Công thức | Chức năng | Liên từ tiêu biểu | Ví dụ |
+|---|---|---|---|
+| Clause + and + Clause | Bổ sung | and | I study and he works. |
+| Clause + but + Clause | Tương phản | but, yet, however, nevertheless | I was tired, but I continued. |
+| Clause + because/since/as + Clause | Nêu lý do | because, since, as, now that | I stayed home because it rained. |
+| Clause + so that + Clause | Nêu mục đích | so that, in order that | I study so that I can improve. |
+| Clause + time conjunction + Clause | Trình tự/thời điểm | when, before, after, while, once, until | I study when I have time. |
+| Clause + condition conjunction + Clause | Điều kiện/nhượng bộ | if, unless, although, even though | I will go if I have time. |
+
+Một clause trong cách trình bày của giáo trình có dạng một Correct Sentence. Liên từ có thể nối words, phrases hoặc clauses.
 
 ## 5. Các cấu trúc động từ trọng tâm
 
