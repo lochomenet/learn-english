@@ -1,20 +1,21 @@
----
-title: "English Learning — Workspace Overview"
-type: moc
-status: active
-tags: [english, learning, admin]
----
-# English Learning — Workspace Overview
+# Learn English — Repository Overview
 
-This file contains workspace and learning-administration context. It is intentionally outside the `English/` knowledge folder so it is not included when importing English materials into NotebookLM.
+This repository stores English-language learning materials.
 
-## Resources
-- [English knowledge folder](./English/)
-- [[OUTREF Learning Hub]]
-- [[OUTREF course information]]
-- [[ENGLISH_STUDY_RULES]]
+## Knowledge base
+- [English learning materials](./English/)
+- [NotebookLM index](./English/00%20-%20NOTEBOOKLM%20INDEX.md)
 
-## Learning focus
-- Build practical English communication for everyday situations and work.
-- Practice listening, speaking, grammar, and vocabulary systematically.
-- Use English materials in the `English/` folder as the source of study content.
+## Scope
+The repository is dedicated to reusable English-learning content:
+- Course lessons and lesson notes
+- Grammar references and explanations
+- Vocabulary lists
+- Exercises and homework practice
+- Oxford 3000 vocabulary
+- Phrasal verbs and irregular verbs
+
+Personal schedules, enrollment records, private course administration, and Obsidian-vault operating instructions do not belong in this repository.
+
+## Using the materials
+Use the `English/` folder as the primary source for study and NotebookLM. Keep its index updated whenever learning materials are added, removed, or renamed.
