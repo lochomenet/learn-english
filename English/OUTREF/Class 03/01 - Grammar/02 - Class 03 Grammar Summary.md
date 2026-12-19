@@ -137,10 +137,10 @@
 
 | Nhóm cấu trúc | Pattern | Cách dùng | Ví dụ |
 |---|---|---|---|
-| Adverb | adverb | Diễn tả cách hành động | work hard; speak clearly |
-| Phương tiện | by + noun | Phương tiện di chuyển | by car; by bus |
-| Cách thức | on foot | Đi bộ | go to school on foot |
-| Công cụ / cách thức | with + noun | Công cụ hoặc cách thực hiện | with a pen; with my heart |
+| Adverb | adverb | Diễn tả cách hành động | I work hard.<br>I speak clearly. |
+| Phương tiện | by + noun | Phương tiện di chuyển | I go to work by car.<br>She travels by bus. |
+| Cách thức | on foot | Đi bộ | I go to school on foot. |
+| Công cụ / cách thức | with + noun | Công cụ hoặc cách thực hiện | I write with a pen.<br>She sings with all her heart. |
 | Ví dụ HOW | Preposition + action | Phương pháp / không thực hiện hành động; quy tắc V-ing xem Section 1 — Bảng 1. | I learn English by studying hard.<br>I save money by not going out.<br>He answered without thinking. |
 
 ### 5.2 WHERE — Place (nơi chốn)
@@ -279,10 +279,10 @@
 
 | Hình thức | Công thức | Ví dụ |
 |---|---|---|
-| Affirmative | S + will + V | I'll see. |
-| Negative | S + will not (won't) + V | I won't see. |
-| Interrogative | Will + S + V? | Will you see? |
-| Interro-negative | Won't + S + V? | Won't you see? |
+| Affirmative | S + will + V | I will see him tomorrow. |
+| Negative | S + will not (won't) + V | I won't see him tomorrow. |
+| Interrogative | Will + S + V? | Will you see him tomorrow? |
+| Interro-negative | Won't + S + V? | Won't you see him tomorrow? |
 | **Future + time / condition clauses — Lesson 16** | Sau when, before, after, while, whenever, as soon as, once, until/till, as long as, if, unless: dùng **Present Simple** trong mệnh đề thời gian/điều kiện theo mẫu lesson. | I will call you when I arrive. |
 
 ## 8. Prepositions và Conjunctions
@@ -346,7 +346,7 @@
 | AND | Thêm ý cùng chiều | My teacher is kind and patient. |
 | BUT | Thêm ý tương phản | He is intelligent but lazy. |
 | so...that | Nêu kết quả | The food was so delicious that everybody ate a lot. |
-| **Question / frame** | **How is + person/thing?** | **Subject + degree adverb + adjective(s) + 2–3 supporting actions/details.** |
+| **Question / frame** | **How is + person/thing?** | **How is your teacher? — My teacher is very careful, clever but too strict.** |
 
 ### 10.2 Job / School — Lesson 14
 
