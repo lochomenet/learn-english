@@ -24,7 +24,7 @@
 | STT | NF | **Subject (S)** | **Object (O)** | **Complement (C)** |
 |---|---|---|---|---|
 | **1a** | **NF1 — Noun** | A student goes to school. | I meet a student.<br>I dance with a student. | John is a student. |
-| **1b** | **eNF1 — Adj + N / từ bổ nghĩa + N** | A nice girl follows me.<br>Which man works? | I see a nice girl.<br>I agree with a nice girl.<br>Which man do you see? | My niece is a nice girl.<br>Which man is that? |
+| **1b** | **eNF1 —<br>Adj + N<br>từ bổ nghĩa + N** | A nice girl follows me.<br>Which man works? | I see a nice girl.<br>I agree with a nice girl.<br>Which man do you see? | My niece is a nice girl.<br>Which man is that? |
 | **2** | **NF2 — Pronoun** | She makes a cake. | You hate her.<br>He thinks of her. | It's hers. |
 | **3** | **NF3 — Gerund** | Swimming is good. | I like swimming.<br>I exercise by swimming. | My hobby is swimming. |
 
