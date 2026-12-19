@@ -8,13 +8,15 @@
 | 2 | [Noun Functions (NF)](#2-noun-functions-nf) |
 | 3 | [Verb Functions (VF)](#3-verb-functions-vf) |
 | 4 | [Sentence Expansion — Long Sentence (LS)](#4-sentence-expansion--long-sentence-ls) |
-| 4 | [Adverb Patterns — HOW, WHERE, WHEN, WHY, PURPOSE](#4-adverb-patterns--how-where-when-why-purpose) |
 | 5 | [WH-Question Patterns](#5-wh-question-patterns) |
-| 6 | [Các cấu trúc động từ trọng tâm](#6-các-cấu-trúc-động-từ-trọng-tâm) |
-| 7 | [Tenses và Verb Changes](#7-tenses-và-verb-changes) |
-| 8 | [Prepositions và Conjunctions](#8-prepositions-và-conjunctions) |
-| 10 | [Application Patterns](#10-application-patterns) |
-
+| 6 | [To Be — Cấu trúc và cách dùng](#6-to-be--cấu-trúc-và-cách-dùng) |
+| 7 | [Adjectives (ADJ) — Tính từ](#7-adjectives-adj--tính-từ) |
+| 8 | [Adverbs (ADV) — Trạng từ](#8-adverbs-adv--trạng-từ) |
+| 9 | [Result Structures — So...that & Such...that](#9-result-structures--sothat--suchthat) |
+| 10 | [Phrasal Verbs](#10-phrasal-verbs) |
+| 11 | [Tenses và Verb Changes](#11-tenses-và-verb-changes) |
+| 12 | [Prepositions và Conjunctions](#12-prepositions-và-conjunctions) |
+| 13 | [Application Patterns](#13-application-patterns) |
 ---
 
 ## 1. Verb Forms
@@ -131,70 +133,7 @@
 | Clause + condition conjunction + Clause | Điều kiện/nhượng bộ | if, unless, although, even though | I will go if I have time. |
 | **Ghi nhớ** | **Clause** | Một clause trong cách trình bày của giáo trình có dạng một Correct Sentence (CS). | Liên từ có thể nối **words, phrases hoặc clauses**. |
 
-## 4. Adverb Patterns — HOW, WHERE, WHEN, WHY, PURPOSE
 
-### 5.1 HOW — Manner (cách thức)
-
-| Nhóm cấu trúc | Pattern | Cách dùng | Ví dụ |
-|---|---|---|---|
-| Adverb | adverb | Diễn tả cách hành động | I work hard.<br>I speak clearly. |
-| Phương tiện | by + noun | Phương tiện di chuyển | I go to work by car.<br>She travels by bus. |
-| Cách thức | on foot | Đi bộ | I go to school on foot. |
-| Công cụ / cách thức | with + noun | Công cụ hoặc cách thực hiện | I write with a pen.<br>She sings with all her heart. |
-| Phương pháp / không làm | by + V-ing / without + V-ing | Dùng **by + V-ing** để nói cách thực hiện một việc; dùng **without + V-ing** để nói làm việc gì mà không thực hiện hành động khác. Sau giới từ, động từ dùng dạng V-ing. | I learn English by studying hard.<br>I save money by not going out.<br>He answered without thinking. |
-
-### 5.2 WHERE — Place (nơi chốn)
-
-| Nhóm | Prepositions / patterns | Ví dụ |
-|---|---|---|
-| Phía trước / phía sau | in front of, behind | I waited in front of the school.<br>He stood behind me. |
-| Trên / dưới | on, above, over, under, beneath | The book is on the table.<br>The cat is under the chair. |
-| Bên trong / bên ngoài | in, inside, outside | The students are in the room.<br>We waited outside the school. |
-| Gần / cạnh | near, close to, next to, beside | She sat next to me.<br>We live near the museum. |
-| Giữa / xung quanh | between, among, around | The café is between two buildings.<br>We travelled around the city. |
-| Hướng / nguồn / đường đi | to, from, along | I go to school every morning.<br>She walked from home.<br>We walked along the street. |
-| Adverb clause of place | where + S + V; wherever + S + V | I know where he works.<br>She follows him wherever he goes. |
-
-### 5.3 WHEN — Time (thời gian)
-
-| Preposition / pattern | Dùng với | Ví dụ / ghi nhớ |
-|---|---|---|
-| at | Giờ, mốc thời điểm | I get up at 6 AM.<br>We have lunch at noon.<br>The street is quiet at midnight. |
-| on | Ngày, thứ, ngày cụ thể | I have a meeting on Monday.<br>We celebrate on my birthday. |
-| in | Tháng, năm, mùa, buổi | My birthday is in June.<br>She was born in 1995.<br>I exercise in the morning. |
-| since | Mốc bắt đầu | I have lived here since 1997. |
-| for | Khoảng thời gian | I have studied English for three days. |
-| before / after | Trước / sau một mốc | We decorate the house before Christmas.<br>I go home after 5 PM. |
-| by | Hạn chót | I will finish the project by June. |
-| until / till | Đến thời điểm | I will stay here until Monday. |
-| within | Trong giới hạn thời gian | I will reply within three days. |
-| during | Trong suốt một giai đoạn | We visit our grandparents during the summer. |
-| from...to... | Khoảng từ–đến | I will be away from Monday to Wednesday. |
-| Adverb clause of time | when, whenever, before, after, once + clause | I will call him when he comes back.<br>I visit her whenever she has free time.<br>I eat breakfast before I go to school.<br>I relax after I finish my work.<br>I will tell you once I know him. |
-| **Ghi nhớ — Lesson 04** | Cụm có **every, last, this, next** | I practise English every week.<br>I studied last night.<br>I have several tests this month.<br>We will travel next week.<br>**Ghi nhớ:** Không thêm at/on/in trước các cụm có every, last, this, next theo mẫu Lesson 04. |
-
-### 5.4 WHY — Reason (lý do)
-
-| Hình thức | Pattern | Ví dụ |
-|---|---|---|
-| Reason phrase | due to + noun / noun phrase | The game was cancelled due to the rain. |
-| Reason phrase | because of + noun / noun phrase | We stayed inside because of the heat. |
-| Reason phrase | owing to + noun / noun phrase | I succeeded owing to my parents' support. |
-| Reason phrase | thanks to + noun / noun phrase | I passed the exam thanks to her. |
-| Reason clause | because / since / as / for + S + V | I stayed home because it rained.<br>She walked because she had no money. |
-| Reason clause | now that + S + V | Now that I have a new car, I can drive to work. |
-
-### 5.5 WHAT...FOR? — Purpose (mục đích)
-
-| Hình thức | Pattern | Ví dụ / ghi nhớ |
-|---|---|---|
-| Purpose example | I study English to learn new words. | Cấu trúc To + V xem Section 1 — Bảng 2. |
-| Purpose example | They study English in order to go overseas. | Cấu trúc To + V xem Section 1 — Bảng 2. |
-| Purpose examples | We play chess for fun.<br>I use this room for doing homework. | Quy tắc dạng động từ xem Section 1 — Bảng 1. |
-| Negative purpose | I took another route not to see her.<br>I got up early not to miss the plane. | Cấu trúc To + V xem Section 1 — Bảng 2. |
-| Negative purpose | I studied hard in order not to fail an exam. | Cấu trúc To + V xem Section 1 — Bảng 2. |
-| Purpose clause | so that / in order that + S + modal + V | I left early so that I shouldn't be late.<br>I cancelled my trip in order that I may stay home. |
-| Purpose clause (mẫu trong giáo trình) | that + S + modal + V | I study English so that I can go overseas. |
 
 ## 5. WH-Question Patterns
 
@@ -261,7 +200,7 @@
 | Why | ✕ | ✕ | ✕ | ✕ | ✓ |
 | What ... for | ✕ | ✕ | ✕ | ✕ | ✓ |
 
-## 6. Các cấu trúc động từ trọng tâm
+## 6. To Be — Cấu trúc và cách dùng
 
 ### 6.1 To Be — Present và Past
 
@@ -273,7 +212,11 @@
 | Interro-negative | Be + not + S...? / Be contraction | Isn't she happy? |
 | **Ghi nhớ** | Đảo **am/is/are/was/were** lên trước Subject khi đặt câu hỏi với To Be. | **Không thêm do/does/did** trong câu hỏi với To Be. |
 
-### 6.2 Adjective và Adjective + Preposition
+
+
+## 7. Adjectives (ADJ) — Tính từ
+
+### 7.1 Adjective và Adjective + Preposition
 
 | Nhóm | Dấu hiệu / ví dụ | Ghi chú |
 |---|---|---|
@@ -286,21 +229,86 @@
 | for/of + person | It is good for you to stay home.<br>It is kind of you to help me. | Ví dụ thuộc nhóm To + V, xem Section 1 — Bảng 2; for đánh giá hành động, of nhận xét người. |
 | Enough / Too | He is clever enough to learn quickly.<br>He is too lazy to learn new skills. | Ví dụ thuộc nhóm To + V, xem Section 1 — Bảng 2. |
 
-### 6.3 Adverbs of Degree & Frequency
+## 8. Adverbs (ADV) — Trạng từ
 
-#### 6.3.1 Adverbs of Degree — Trạng từ chỉ mức độ
+### 8.1 HOW — Manner (cách thức)
+
+| Nhóm cấu trúc | Pattern | Cách dùng | Ví dụ |
+|---|---|---|---|
+| Adverb | adverb | Diễn tả cách hành động | I work hard.<br>I speak clearly. |
+| Phương tiện | by + noun | Phương tiện di chuyển | I go to work by car.<br>She travels by bus. |
+| Cách thức | on foot | Đi bộ | I go to school on foot. |
+| Công cụ / cách thức | with + noun | Công cụ hoặc cách thực hiện | I write with a pen.<br>She sings with all her heart. |
+| Phương pháp / không làm | by + V-ing / without + V-ing | Dùng **by + V-ing** để nói cách thực hiện một việc; dùng **without + V-ing** để nói làm việc gì mà không thực hiện hành động khác. Sau giới từ, động từ dùng dạng V-ing. | I learn English by studying hard.<br>I save money by not going out.<br>He answered without thinking. |
+
+### 8.2 WHERE — Place (nơi chốn)
+
+| Nhóm | Prepositions / patterns | Ví dụ |
+|---|---|---|
+| Phía trước / phía sau | in front of, behind | I waited in front of the school.<br>He stood behind me. |
+| Trên / dưới | on, above, over, under, beneath | The book is on the table.<br>The cat is under the chair. |
+| Bên trong / bên ngoài | in, inside, outside | The students are in the room.<br>We waited outside the school. |
+| Gần / cạnh | near, close to, next to, beside | She sat next to me.<br>We live near the museum. |
+| Giữa / xung quanh | between, among, around | The café is between two buildings.<br>We travelled around the city. |
+| Hướng / nguồn / đường đi | to, from, along | I go to school every morning.<br>She walked from home.<br>We walked along the street. |
+| Adverb clause of place | where + S + V; wherever + S + V | I know where he works.<br>She follows him wherever he goes. |
+
+### 8.3 WHEN — Time (thời gian)
+
+| Preposition / pattern | Dùng với | Ví dụ / ghi nhớ |
+|---|---|---|
+| at | Giờ, mốc thời điểm | I get up at 6 AM.<br>We have lunch at noon.<br>The street is quiet at midnight. |
+| on | Ngày, thứ, ngày cụ thể | I have a meeting on Monday.<br>We celebrate on my birthday. |
+| in | Tháng, năm, mùa, buổi | My birthday is in June.<br>She was born in 1995.<br>I exercise in the morning. |
+| since | Mốc bắt đầu | I have lived here since 1997. |
+| for | Khoảng thời gian | I have studied English for three days. |
+| before / after | Trước / sau một mốc | We decorate the house before Christmas.<br>I go home after 5 PM. |
+| by | Hạn chót | I will finish the project by June. |
+| until / till | Đến thời điểm | I will stay here until Monday. |
+| within | Trong giới hạn thời gian | I will reply within three days. |
+| during | Trong suốt một giai đoạn | We visit our grandparents during the summer. |
+| from...to... | Khoảng từ–đến | I will be away from Monday to Wednesday. |
+| Adverb clause of time | when, whenever, before, after, once + clause | I will call him when he comes back.<br>I visit her whenever she has free time.<br>I eat breakfast before I go to school.<br>I relax after I finish my work.<br>I will tell you once I know him. |
+| **Ghi nhớ — Lesson 04** | Cụm có **every, last, this, next** | I practise English every week.<br>I studied last night.<br>I have several tests this month.<br>We will travel next week.<br>**Ghi nhớ:** Không thêm at/on/in trước các cụm có every, last, this, next theo mẫu Lesson 04. |
+
+### 8.4 WHY — Reason (lý do)
+
+| Hình thức | Pattern | Ví dụ |
+|---|---|---|
+| Reason phrase | due to + noun / noun phrase | The game was cancelled due to the rain. |
+| Reason phrase | because of + noun / noun phrase | We stayed inside because of the heat. |
+| Reason phrase | owing to + noun / noun phrase | I succeeded owing to my parents' support. |
+| Reason phrase | thanks to + noun / noun phrase | I passed the exam thanks to her. |
+| Reason clause | because / since / as / for + S + V | I stayed home because it rained.<br>She walked because she had no money. |
+| Reason clause | now that + S + V | Now that I have a new car, I can drive to work. |
+
+### 8.5 WHAT...FOR? — Purpose (mục đích)
+
+| Hình thức | Pattern | Ví dụ / ghi nhớ |
+|---|---|---|
+| Purpose example | I study English to learn new words. | Cấu trúc To + V xem Section 1 — Bảng 2. |
+| Purpose example | They study English in order to go overseas. | Cấu trúc To + V xem Section 1 — Bảng 2. |
+| Purpose examples | We play chess for fun.<br>I use this room for doing homework. | Quy tắc dạng động từ xem Section 1 — Bảng 1. |
+| Negative purpose | I took another route not to see her.<br>I got up early not to miss the plane. | Cấu trúc To + V xem Section 1 — Bảng 2. |
+| Negative purpose | I studied hard in order not to fail an exam. | Cấu trúc To + V xem Section 1 — Bảng 2. |
+| Purpose clause | so that / in order that + S + modal + V | I left early so that I shouldn't be late.<br>I cancelled my trip in order that I may stay home. |
+| Purpose clause (mẫu trong giáo trình) | that + S + modal + V | I study English so that I can go overseas. |
+
+### 8.6 Adverbs of Degree & Frequency
+
+#### 8.6.1 Adverbs of Degree — Trạng từ chỉ mức độ
 
 | Từ | Cách dùng |
 |---|---|
 | very, fairly, pretty, rather, quite, too, really, extremely | Thường đứng trước adjective/adverb để bổ nghĩa mức độ. |
 
-#### 6.3.2 Adverbs of Frequency — Trạng từ chỉ tần suất
+#### 8.6.2 Adverbs of Frequency — Trạng từ chỉ tần suất
 
 | Từ | Vị trí / cách dùng |
 |---|---|
 | always, usually, often, frequently, sometimes, seldom, rarely, never | Thường đứng trước động từ thường; đứng sau To Be. |
 
-### 6.4 Result Structures — So...that & Such...that
+## 9 Result Structures — So...that & Such...that
 
 Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm gây ra. Mệnh đề bắt đầu bằng **that** nêu kết quả.
 
@@ -311,7 +319,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 
 **Phân biệt:** **so** bổ nghĩa cho adjective/adverb; **such** đi với noun phrase. Với danh từ đếm được số ít, thường dùng **such a/an + adjective + noun**.
 
-### 6.5 Phrasal Verbs — phân nhóm theo cách dùng
+## 10 Phrasal Verbs — phân nhóm theo cách dùng
 
 | Nhóm | Pattern / ví dụ | Nghĩa / ghi nhớ |
 |---|---|---|
@@ -321,9 +329,9 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | **Tách được — separable** | Verb + particle + noun / Verb + noun + particle / Verb + pronoun + particle | I check over my homework.<br>I check my homework over.<br>I check it over. |
 | **Không tự suy rộng** | Khả năng tách tùy từng phrasal verb | Học theo từng cụm cụ thể trong lesson. |
 
-## 7. Tenses và Verb Changes
+## 11. Tenses và Verb Changes
 
-### 7.1 Tense overview
+### 11.1 Tense overview
 
 | Tense | Affirmative | Negative | Question | Time cues |
 |---|---|---|---|---|
@@ -331,7 +339,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | Simple Past | S + V2/ed | S + did not + V | Did + S + V? | yesterday, last week, ago |
 | Simple Future | S + will + V | S + will not (won't) + V | Will + S + V? | tomorrow, next week |
 
-### 7.2 Past Simple — quy tắc viết -ed
+### 11.2 Past Simple — quy tắc viết -ed
 
 | Trường hợp | Quy tắc | Ví dụ |
 |---|---|---|
@@ -342,7 +350,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | Hai âm tiết, nhấn âm cuối theo mẫu lesson | Gấp đôi phụ âm + ed | She admitted her mistake. |
 | Hai âm tiết, nhấn âm đầu theo mẫu lesson | + ed | I visited my aunt last week. |
 
-### 7.3 Pronunciation of -ed
+### 11.3 Pronunciation of -ed
 
 | Phát âm | Khi nào | Ví dụ trong lesson |
 |---|---|---|
@@ -350,7 +358,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | /d/ | Sau âm hữu thanh | Someone robbed the shop.<br>I cleaned my room.<br>She loved the film. |
 | /ɪd/ | Sau /t/ hoặc /d/ | I wanted a new book.<br>We visited our grandparents.<br>She needed some help. |
 
-### 7.4 Simple Future — will
+### 11.4 Simple Future — will
 
 | Hình thức | Công thức | Ví dụ |
 |---|---|---|
@@ -360,9 +368,9 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | Interro-negative | Won't + S + V? | Won't you see him tomorrow? |
 | **Future + time / condition clauses — Lesson 16** | Sau when, before, after, while, whenever, as soon as, once, until/till, as long as, if, unless: dùng **Present Simple** trong mệnh đề thời gian/điều kiện theo mẫu lesson. | I will call you when I arrive. |
 
-## 8. Prepositions và Conjunctions
+## 12. Prepositions và Conjunctions
 
-### 8.1 Prepositions — giới từ đi với object
+### 12.1 Prepositions — giới từ đi với object
 
 | Ý nghĩa | Prepositions / phrases | Object theo sau |
 |---|---|---|
@@ -373,7 +381,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | Adjective combinations | interested in, worried about, proud of, afraid of, similar to, tired of, capable of | noun / pronoun; ví dụ hành động xem Section 1 — Bảng 1 |
 | **Cấu trúc cần nhớ** | Preposition giới thiệu object | Object có thể là noun, pronoun, noun phrase hoặc Gerund (xem Section 1 — Bảng 1). |
 
-### 8.2 Conjunctions — liên từ nối ý
+### 12.2 Conjunctions — liên từ nối ý
 
 | Ý nghĩa | Conjunctions tiêu biểu | Cấu trúc |
 |---|---|---|
@@ -386,9 +394,9 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | Điều kiện | if, unless, as long as | conjunction + S + V |
 | **Ghi nhớ** | Conjunction có thể nối **2 words, 2 phrases hoặc 2 clauses**. | Một clause có hình thức một Correct Sentence (CS) theo cách trình bày trong lesson. |
 
-## 10. Application Patterns
+## 13. Application Patterns
 
-### 10.1 Descriptive Formula — Lesson 10 và 12
+### 13.1 Descriptive Formula — Lesson 10 và 12
 
 | Thành phần | Cách mở rộng | Ví dụ |
 |---|---|---|
@@ -402,7 +410,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | so...that | Nêu kết quả | The food was so delicious that everybody ate a lot. |
 | **Question / frame** | **How is + person/thing?** | **How is your teacher? — My teacher is very careful, clever but too strict.** |
 
-### 10.2 Job / School — Lesson 14
+### 13.2 Job / School — Lesson 14
 
 | Chủ đề | Mẫu câu / từ khóa |
 |---|---|
@@ -412,3 +420,4 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | Progress | I graduated last year.<br>She succeeded in the exam.<br>He fell behind his classmates.<br>I caught up with my classmates. |
 | Work | I work with an international team.<br>He makes a living as a teacher.<br>I have to work tomorrow.<br>She represents the director at the meeting. |
 | Responsibilities | I greet customers every morning.<br>We serve them politely.<br>She solves customer complaints.<br>I submit my homework on time. |
+
