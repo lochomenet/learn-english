@@ -389,13 +389,11 @@ Lesson 19–20 là danh sách tham chiếu từ vựng. Không gán thêm nghĩa
 >
 > Đây là ví dụ minh họa do AI tạo, không phải câu trích từ giáo trình.
 
-## Appendix — Bản đồ toàn khóa
-
-### Bản đồ toàn khóa
+## 1. Bản đồ toàn khóa
 
 | Giai đoạn | Lessons | Trọng tâm | Kết quả cần làm được |
 |---|---:|---|---|
-| Xây khung câu | 01–02 | Noun Functions, Correct Sentence, VF1–VF3, WH-questions | Nhận diện thành phần và tạo câu đúng |
+| Xây khung câu | 01–02 | Noun Functions, Correct Sentence, VF1–VF4, WH-questions | Nhận diện thành phần và tạo câu đúng |
 | Thêm thông tin | 03–06 | How, Where, When, Why, What...for | Trả lời cách thức, nơi chốn, thời gian, lý do, mục đích |
 | Mở rộng cấu trúc | 07–11 | To Be, phrasal verbs, questions, adjectives, adjective + preposition | Đặt câu hỏi, diễn tả trạng thái và kết hợp từ |
 | Ghép ý và mô tả | 12–14 | Descriptive Formula, LS1–LS2, daily activities, job/school | Mô tả người và trình bày hoạt động có trình tự |
