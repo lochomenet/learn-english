@@ -1,11 +1,16 @@
 # Learn English
 
-English reference materials are grouped under **[English/](./English/)**.
+A focused repository of English-language learning materials.
 
-The `English/` folder is intended to contain only language-learning content: lessons, grammar, vocabulary, exercises, Oxford 3000, phrasal verbs, and irregular verbs. Use this folder as the source for NotebookLM.
+## Knowledge base
+- [English learning materials](./English/)
+- [NotebookLM index](./English/00%20-%20NOTEBOOKLM%20INDEX.md)
+- [Repository overview](./English%20Learning%20Overview.md)
 
-Administrative and personal study notes remain at the repository root:
-- [OUTREF Learning Hub](./OUTREF%20Learning%20Hub.md)
-- [OUTREF course information](./OUTREF%20course%20information.md)
-- [English learning overview](./English%20Learning%20Overview.md)
-- [English study rules](./ENGLISH_STUDY_RULES.md)
+## Scope
+This repository is for reusable English-learning content: lessons, grammar, vocabulary, exercises, homework practice, Oxford 3000, phrasal verbs, and irregular verbs.
+
+Personal schedules, enrollment records, private course administration, and Obsidian-vault operating instructions are excluded. The `English/` folder is the primary knowledge source for NotebookLM.
+
+## Maintenance
+When adding, removing, or renaming learning materials, update the NotebookLM index and internal links.
