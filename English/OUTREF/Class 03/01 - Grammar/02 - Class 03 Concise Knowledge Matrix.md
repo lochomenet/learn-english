@@ -19,21 +19,52 @@
 
 ### 2.1 Noun Functions (NF)
 
-| Dạng | Thành phần | Ví dụ | Vai trò có thể đảm nhiệm |
-|---|---|---|---|
-| NF1 | Noun — danh từ | a student, the director | Subject / Object / Complement |
-| NF2 | Pronoun — đại từ | she, him, them, mine | Subject / Object / Complement |
-| NF3 | Gerund — danh động từ | swimming, studying | Subject / Object / Complement |
-| eNF1 | Noun được mở rộng bằng từ bổ nghĩa | a good student, which university, many cars | Subject / Object / Complement |
+> **Cách học:** Nhìn NF qua ba vị trí **Subject (S) – Object (O) – Complement (C)** như bảng trong Lesson 01. Lesson 02 giúp nhận diện thêm các **eNF1** có từ bổ nghĩa hoặc từ hỏi đứng trước danh từ. Giữ ví dụ theo lesson để dễ đối chiếu với bài học gốc.
 
-**Ba vị trí chính (SOC):**
+#### A. Bốn dạng Noun Functions
 
-| Vị trí | Câu hỏi nhận diện | Ví dụ |
+| Dạng | Thành phần theo lesson | Ví dụ trực quan |
 |---|---|---|
-| Subject (S) | Ai/cái gì thực hiện hoặc được nói đến? | **A student** goes to school. |
-| Object (O) | Ai/cái gì nhận tác động hoặc theo sau giới từ? | I meet **a student**. |
-| Complement (C) | Thành phần bổ nghĩa/định danh cho Subject? | John is **a student**. |
+| **NF1** | A Noun — một danh từ | a university, a law office, a teacher |
+| **NF2** | A Pronoun — một đại từ | they, them, his, her |
+| **NF3** | A Gerund — một danh động từ (V-ing) | working, swimming |
+| **eNF1** | A Noun with Adjectives — danh từ đi kèm tính từ/từ bổ nghĩa | a big university, a good student, a handsome teacher, my shop, many law offices |
 
+**Các cụm hỏi đứng trước danh từ cũng được xếp vào eNF1 trong Lesson 02:**
+
+| Cụm eNF1 | Ví dụ / cách trả lời trong lesson |
+|---|---|
+| Which university? | HCM university. |
+| Which language school? | OUTEREF School |
+| Which law office? | Saigon law office |
+| Which teacher? | The handsome teacher |
+| What zoo? | (The) Saigon zoo |
+| Whose shop? | My (your, his, her, our, their) shop |
+| How many cars? | Several (many, a few, some) cars |
+| How much beer? | A lot of (a little) beer. |
+
+#### B. NF đảm nhiệm ba vai trò trong câu (SOC)
+
+| NF | **Subject (S)** | **Object (O)** | **Complement (C)** |
+|---|---|---|---|
+| **NF1 — Noun** | A student goes to school. | I meet a student. / I dance with a student. | John is a student. |
+| **NF2 — Pronoun** | She makes a cake. | You hate her. / He thinks of her. | It's hers. |
+| **NF3 — Gerund** | Swimming is good. | I like swimming. / I exercise by swimming. | My hobby is swimming. |
+| **eNF1 — Adj + N / từ bổ nghĩa + N** | A nice girl follows me. / Which man works? | I see a nice girl. / I agree with a nice girl. / Which man do you see? | My niece is a nice girl. / Which man is that? |
+
+#### C. Nhận diện SOC qua câu hỏi
+
+| Vai trò | Cách nhận diện | Ví dụ từ lesson |
+|---|---|---|
+| **Subject (S)** | NF đứng ở vị trí chủ ngữ; câu hỏi có thể hỏi trực tiếp vào chủ ngữ | Which teacher eats dinner? / Which woman looks at me? |
+| **Object (O)** | NF đứng sau động từ hoặc sau giới từ; khi hỏi tân ngữ, cụm hỏi được đưa lên đầu câu | I like which teacher → Which teacher do I like? |
+| **Object of preposition** | NF theo sau giới từ | I go with whose teacher → Whose teacher do I go with? |
+| **Complement (C)** | NF đứng sau To Be để bổ nghĩa/định danh Subject | He is whose son → Whose son is he? / This is what university → What university is this? |
+
+**Ghi nhớ cốt lõi:** NF chỉ đảm nhiệm ba vai trò **S – O – C**. Một NF có thể là một danh từ/đại từ/danh động từ đơn lẻ (NF1–NF3), hoặc là danh từ được mở rộng (eNF1). Khi học eNF1, hãy nhìn cả cụm, không chỉ nhìn riêng danh từ chính.
+
+**Nguồn:** Lesson 01 — *Where? / Place*, mục *A. Noun Functions*; Lesson 02 — *3 Verb Functions*, mục *E–G: Noun Function và SOC*.
+ 
 ### 2.2 Four Verb Functions (VF)
 
 | VF | Công thức | Loại động từ | Ví dụ |
