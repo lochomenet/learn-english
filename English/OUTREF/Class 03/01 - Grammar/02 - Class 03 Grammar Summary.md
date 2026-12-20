@@ -16,7 +16,7 @@
 | 10 | [Phrasal Verbs](#10-phrasal-verbs) |
 | 11 | [Tenses và Verb Changes](#11-tenses-và-verb-changes) |
 | 12 | [Prepositions và Conjunctions](#12-prepositions-và-conjunctions) |
-| 14 | [Quick Reference & Application Patterns](#14-quick-reference--application-patterns) |
+| 14 | [Quick Reference Index](#14-quick-reference-index) |
 | 15 | [Grammar Terminology — Bảng thuật ngữ](#15-grammar-terminology--bảng-thuật-ngữ) |
 
 
@@ -383,38 +383,15 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | 7 | Điều kiện | if, unless, as long as | conjunction + S + V |
 | 8 | **Ghi nhớ** | Conjunction có thể nối **2 words, 2 phrases hoặc 2 clauses**. | Một clause có hình thức một Correct Sentence (CS) theo cách trình bày trong lesson. |
 
-## 14. Quick Reference & Application Patterns
+## 14. Quick Reference Index
 
-### 14.1 To Be
+Bảng ghi chú ngắn để gợi nhớ mục đích của từng chủ đề đã học; không lặp lại nội dung bài học chi tiết.
 
 | STT | Topic | Mục đích ghi nhớ | Class | Lesson |
 |---:|---|---|---|---|
-| 1 | To Be | Dùng để mô tả trạng thái, đặc điểm, danh tính hoặc vị trí của chủ ngữ; đồng thời làm động từ chính để tạo câu khẳng định, phủ định và nghi vấn. | Class 03 | [Lesson 07 — To Be](../00%20-%20lesson/07%20-%20Lesson%2007%20-%20To%20Be.md)
-
-### 14.2 Descriptive Formula — Lesson 10 và 12
-
-| STT | Thành phần | Cách mở rộng | Ví dụ |
-|---:|---|---|---|
-| 1 | Subject | Người/vật được mô tả | My teacher is patient. |
-| 2 | Adjective | Đặc điểm chính | My teacher is patient. |
-| 3 | Degree adverb | Tăng/giảm mức độ | My teacher is very patient. |
-| 4 | More adjectives | Thêm 2–3 tính từ | My teacher is patient, careful and kind. |
-| 5 | Verbs / details | Nêu hành động chứng minh đặc điểm | She explains clearly and helps students. |
-| 6 | AND | Thêm ý cùng chiều | My teacher is kind and patient. |
-| 7 | BUT | Thêm ý tương phản | He is intelligent but lazy. |
-| 8 | so...that | Nêu kết quả | The food was so delicious that everybody ate a lot. |
-| 9 | **Question / frame** | **How is + person/thing?** | **How is your teacher? — My teacher is very careful, clever but too strict.** |
-
-### 14.3 Job / School — Lesson 14
-
-| STT | Chủ đề | Mẫu câu / từ khóa |
-|---:|---|---|
-| 1 | Occupation | What's your occupation? — I'm a student.<br>What's your occupation? — I'm an artist. |
-| 2 | Major | What do you major in? — I major in architecture. |
-| 3 | Study | I attend an English course.<br>I took an exam yesterday.<br>I passed the exam.<br>I failed the exam. |
-| 4 | Progress | I graduated last year.<br>She succeeded in the exam.<br>He fell behind his classmates.<br>I caught up with my classmates. |
-| 5 | Work | I work with an international team.<br>He makes a living as a teacher.<br>I have to work tomorrow.<br>She represents the director at the meeting. |
-| 6 | Responsibilities | I greet customers every morning.<br>We serve them politely.<br>She solves customer complaints.<br>I submit my homework on time. |
+| 1 | To Be | Dùng để mô tả trạng thái, đặc điểm, danh tính hoặc vị trí của chủ ngữ; đồng thời tạo câu khẳng định, phủ định và nghi vấn. | Class 03 | [Lesson 07 — To Be](../00%20-%20lesson/07%20-%20Lesson%2007%20-%20To%20Be.md) |
+| 2 | Descriptive Formula | Ghi nhớ cách phát triển câu mô tả người/vật bằng tính từ, trạng từ chỉ mức độ, chi tiết hành động và liên từ. | Class 03 | [Lesson 10 — Adjectives](../00%20-%20lesson/10%20-%20Lesson%2010%20-%20Adjectives.md); [Lesson 12 — Descriptive Formula](../00%20-%20lesson/12%20-%20Lesson%2012%20-%20Descriptive%20Formula.md) |
+| 3 | Job / School | Ghi nhớ cách giới thiệu nghề nghiệp, ngành học, quá trình học tập, công việc và trách nhiệm. | Class 03 | [Lesson 14 — Talking About Your Job or School](../00%20-%20lesson/14%20-%20Lesson%2014%20-%20Talking%20About%20Your%20Job%20or%20School.md) |
 
 ## 15. Grammar Terminology — Bảng thuật ngữ
 
