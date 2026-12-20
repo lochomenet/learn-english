@@ -18,6 +18,7 @@
 | 12 | [Tenses và Verb Changes](#12-tenses-và-verb-changes) |
 | 13 | [Prepositions và Conjunctions](#13-prepositions-và-conjunctions) |
 | 14 | [Application Patterns](#14-application-patterns) |
+| 15 | [Grammar Terminology — Bảng thuật ngữ](#15-grammar-terminology--bảng-thuật-ngữ) |
 
 ---
 
@@ -418,3 +419,45 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | Progress | I graduated last year.<br>She succeeded in the exam.<br>He fell behind his classmates.<br>I caught up with my classmates. |
 | Work | I work with an international team.<br>He makes a living as a teacher.<br>I have to work tomorrow.<br>She represents the director at the meeting. |
 | Responsibilities | I greet customers every morning.<br>We serve them politely.<br>She solves customer complaints.<br>I submit my homework on time. |
+
+## 15. Grammar Terminology — Bảng thuật ngữ
+
+Bảng tổng hợp các thuật ngữ và ký hiệu được sử dụng trong Class 03. Cột **Nhóm kiến thức** giúp tra cứu thuật ngữ theo chủ đề; cột **Viết tắt / Ký hiệu** ghi dạng rút gọn nếu có.
+
+| STT | Title — Thuật ngữ | Short — Viết tắt / Ký hiệu | Description — Giải thích | Nhóm kiến thức |
+|---:|---|---|---|---|
+| 1 | Noun Functions | NF | Các chức năng của danh từ/cụm danh từ, đại từ và Gerund trong câu. | Noun Functions |
+| 2 | Expanded Noun Phrase | eNF1 | Cụm danh từ mở rộng theo mẫu Adj + N trong tài liệu. | Noun Functions |
+| 3 | Gerund | — | Danh động từ: dạng V-ing được dùng với chức năng như danh từ. | Noun Functions / Verb Forms |
+| 4 | Subject | S | Chủ ngữ; thành phần được nói đến trong câu. | Sentence Structure |
+| 5 | Object | O | Tân ngữ; thành phần chịu tác động hoặc bổ sung ý nghĩa cho động từ/giới từ. | Sentence Structure |
+| 6 | Complement | C | Bổ ngữ; thành phần bổ sung thông tin hoặc định danh cho Subject hay Object. | Sentence Structure |
+| 7 | Direct Object | DO | Tân ngữ trực tiếp của động từ. | Verb Functions |
+| 8 | Indirect Object | IO | Tân ngữ gián tiếp, thường chỉ người/vật nhận hoặc được hưởng hành động. | Verb Functions |
+| 9 | Verb Functions | VF | Các chức năng/cấu trúc hoạt động của động từ trong câu. | Verb Functions |
+| 10 | Intransitive Verb | Vi | Nội động từ; không cần Direct Object. | Verb Functions |
+| 11 | Transitive Verb | Vt | Ngoại động từ; có Direct Object. | Verb Functions |
+| 12 | Linking Verb | Vlk | Động từ nối Subject với Complement. | Verb Functions |
+| 13 | Ditransitive Verb | — | Động từ có hai tân ngữ: Direct Object và Indirect Object. | Verb Functions |
+| 14 | Modal Verb | — | Động từ khuyết thiếu như can, could, may, might, should, will; theo sau là V bare trong các mẫu đã học. | Verb Forms |
+| 15 | Auxiliary Verb | — | Trợ động từ, hỗ trợ tạo câu hỏi, phủ định hoặc cấu trúc thì. | Verb Forms |
+| 16 | Correct Sentence | CS | Câu hoàn chỉnh; thuật ngữ được dùng làm câu lõi trong phần mở rộng câu. | Sentence Structure |
+| 17 | Long Sentence | LS | Câu được mở rộng bằng các thành phần/cấu trúc bổ sung. | Sentence Structure |
+| 18 | Adverb | — | Trạng từ; bổ nghĩa cho động từ, tính từ, trạng từ khác hoặc diễn tả thông tin như cách thức, nơi chốn, thời gian. | Adverbs |
+| 19 | Adverb of Manner | — | Trạng từ chỉ cách thức hành động diễn ra; trả lời HOW. | Adverbs |
+| 20 | Adverb of Place | — | Trạng từ chỉ nơi chốn; trả lời WHERE. | Adverbs |
+| 21 | Adverb of Time | — | Trạng từ chỉ thời gian; trả lời WHEN. | Adverbs |
+| 22 | Adverb of Degree | — | Trạng từ chỉ mức độ, ví dụ very, quite, too, extremely. | Adverbs |
+| 23 | Adverb of Frequency | — | Trạng từ chỉ tần suất, ví dụ always, usually, often, sometimes, never. | Adverbs |
+| 24 | Affirmative | — | Dạng câu khẳng định. | Sentence Forms |
+| 25 | Negative | — | Dạng câu phủ định. | Sentence Forms |
+| 26 | Interrogative | — | Dạng câu nghi vấn. | Sentence Forms |
+| 27 | Interro-negative | — | Dạng câu hỏi phủ định. | Sentence Forms |
+| 28 | Preposition | — | Giới từ; đứng trước Object để thể hiện quan hệ như nơi chốn, thời gian, cách thức hoặc lý do. | Prepositions |
+| 29 | Conjunction | — | Liên từ; dùng để nối từ, cụm từ hoặc mệnh đề. | Conjunctions |
+| 30 | Object of Preposition | — | Thành phần đứng sau giới từ; có thể là danh từ, đại từ, cụm danh từ hoặc Gerund theo nội dung bài. | Prepositions |
+| 31 | Phrasal Verb | — | Cụm động từ gồm động từ kết hợp với particle và/hoặc thành phần đi kèm. | Phrasal Verbs |
+| 32 | Particle | — | Tiểu từ đi cùng động từ để tạo thành phrasal verb. | Phrasal Verbs |
+| 33 | Separable | — | Có thể tách động từ và particle bằng tân ngữ trong những phrasal verb cho phép. | Phrasal Verbs |
+| 34 | Inseparable | — | Không tách động từ và particle; cần học theo cấu trúc của từng cụm. | Phrasal Verbs |
+
