@@ -93,11 +93,9 @@
 
 ### 4.1 LS1 — Mở rộng câu bằng Adverb, Adverb Phrase và Adverb Clause
 
-Bảng dưới đây được chuẩn hóa lại theo nội dung trên ảnh giáo trình OUTEREF 23 — Lesson 17, trang 3. Các ví dụ được giữ ở dạng từ/cụm từ hoặc mệnh đề như trên tài liệu; không tự chuyển thành câu hoàn chỉnh.
-
 | Hình thức | **HOW? — MANNER** | **WHERE? — PLACE** | **WHEN? — TIME** | **WHY? — CAUSE / REASON** | **WHAT...FOR? — PURPOSE** |
 |---|---|---|---|---|---|
-| **Adverbs of manner / place / time** | Hard<br>Well<br>Fast<br>Cleverly<br>Nicely<br>Quickly | Here<br>There<br>Overseas<br>Back<br>Away<br>Ahead | Today<br>Yesterday<br>Tomorrow<br>Now<br>Again<br>Soon | We cannot use adverbs to answer “WHY”. | We cannot use adverbs to answer “WHAT...FOR”. |
+| **Adverbs of manner / place / time** | Hard<br>Well<br>Fast<br>Cleverly<br>Nicely<br>Quickly | Here<br>There<br>Overseas<br>Back<br>Away<br>Ahead | Today<br>Yesterday<br>Tomorrow<br>Now<br>Again<br>Soon | --- | --- |
 | **Adverb phrases** | By car<br>On foot<br>In English<br>With my heart<br>Within my abilities<br>Without thinking<br>Like him | At home<br>On the table<br>In the living room<br>By<br>In front of<br>Behind<br>Under<br>Near<br>Far from<br>Next to<br>Close to<br>Among<br>Between<br>Along<br>Around | At night<br>On Sunday<br>In June<br>Every day<br>Every other month<br>This week<br>Next week<br>Last week | Due to the rain<br>Owing to my parents<br>Because of the heat<br>Thanks to her | To learn English<br>In order to go overseas<br>For fun<br>For doing homework<br>Not to see her<br>In order not to fail an exam |
 | **Adverb clauses** | We will learn it in Level 25. | Where he works<br>Wherever he goes | When he comes back<br>Whenever he has free time<br>Before I go to school<br>After I finish my work<br>Once I know him | Because it rained<br>Since I had no money<br>For I forget his name<br>As I have a lot of money<br>Now that I have a new car | In order that I may stay home<br>So that I shouldn’t be late<br>That I can go overseas |
 
