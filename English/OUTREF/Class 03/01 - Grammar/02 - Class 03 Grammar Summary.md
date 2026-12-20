@@ -8,15 +8,16 @@
 | 2 | [Noun Functions (NF)](#2-noun-functions-nf) |
 | 3 | [Verb Functions (VF)](#3-verb-functions-vf) |
 | 4 | [Sentence Expansion — Long Sentence (LS)](#4-sentence-expansion--long-sentence-ls) |
-| 5 | [WH-Question Patterns](#5-wh-question-patterns) |
-| 6 | [To Be — Cấu trúc và cách dùng](#6-to-be--cấu-trúc-và-cách-dùng) |
-| 7 | [Adjectives (ADJ) — Tính từ](#7-adjectives-adj--tính-từ) |
-| 8 | [Adverbs (ADV) — Trạng từ](#8-adverbs-adv--trạng-từ) |
-| 9 | [Result Structures — So...that & Such...that](#9-result-structures--sothat--suchthat) |
-| 10 | [Phrasal Verbs](#10-phrasal-verbs) |
-| 11 | [Tenses và Verb Changes](#11-tenses-và-verb-changes) |
-| 12 | [Prepositions và Conjunctions](#12-prepositions-và-conjunctions) |
-| 13 | [Application Patterns](#13-application-patterns) |
+| 5 | [Adverb Patterns — HOW, WHERE, WHEN, WHY, PURPOSE](#5-adverb-patterns--how-where-when-why-purpose) |
+| 6 | [WH-Question Patterns](#6-wh-question-patterns) |
+| 7 | [To Be — Cấu trúc và cách dùng](#7-to-be--cấu-trúc-và-cách-dùng) |
+| 8 | [Adjectives (ADJ) — Tính từ](#8-adjectives-adj--tính-từ) |
+| 9 | [Adverbs (ADV) — Trạng từ](#9-adverbs-adv--trạng-từ) |
+| 10 | [Result Structures — So...that & Such...that](#10-result-structures--sothat--suchthat) |
+| 11 | [Phrasal Verbs](#11-phrasal-verbs) |
+| 12 | [Tenses và Verb Changes](#12-tenses-và-verb-changes) |
+| 13 | [Prepositions và Conjunctions](#13-prepositions-và-conjunctions) |
+| 14 | [Application Patterns](#14-application-patterns) |
 ---
 
 ## 1. Verb Forms
@@ -136,9 +137,9 @@
 
 
 
-### 4.3 Adverb Patterns — HOW, WHERE, WHEN, WHY, PURPOSE
+## 6. Adverb Patterns — HOW, WHERE, WHEN, WHY, PURPOSE
 
-### 4.3.1 HOW — Manner (cách thức)
+### 6.1 HOW — Manner (cách thức)
 
 | Nhóm cấu trúc | Pattern | Cách dùng | Ví dụ |
 |---|---|---|---|
@@ -148,7 +149,7 @@
 | Công cụ / cách thức | with + noun | Công cụ hoặc cách thực hiện | I write with a pen.<br>She sings with all her heart. |
 | Phương pháp / không làm | by + V-ing / without + V-ing | Dùng **by + V-ing** để nói cách thực hiện một việc; dùng **without + V-ing** để nói làm việc gì mà không thực hiện hành động khác. Sau giới từ, động từ dùng dạng V-ing. | I learn English by studying hard.<br>I save money by not going out.<br>He answered without thinking. |
 
-### 4.3.2 WHERE — Place (nơi chốn)
+### 6.2 WHERE — Place (nơi chốn)
 
 | Nhóm | Prepositions / patterns | Ví dụ |
 |---|---|---|
@@ -160,7 +161,7 @@
 | Hướng / nguồn / đường đi | to, from, along | I go to school every morning.<br>She walked from home.<br>We walked along the street. |
 | Adverb clause of place | where + S + V; wherever + S + V | I know where he works.<br>She follows him wherever he goes. |
 
-### 4.3.3 WHEN — Time (thời gian)
+### 6.3 WHEN — Time (thời gian)
 
 | Preposition / pattern | Dùng với | Ví dụ / ghi nhớ |
 |---|---|---|
@@ -178,7 +179,7 @@
 | Adverb clause of time | when, whenever, before, after, once + clause | I will call him when he comes back.<br>I visit her whenever she has free time.<br>I eat breakfast before I go to school.<br>I relax after I finish my work.<br>I will tell you once I know him. |
 | **Ghi nhớ — Lesson 04** | Cụm có **every, last, this, next** | I practise English every week.<br>I studied last night.<br>I have several tests this month.<br>We will travel next week.<br>**Ghi nhớ:** Không thêm at/on/in trước các cụm có every, last, this, next theo mẫu Lesson 04. |
 
-### 4.3.4 WHY — Reason (lý do)
+### 6.4 WHY — Reason (lý do)
 
 | Hình thức | Pattern | Ví dụ |
 |---|---|---|
@@ -189,7 +190,7 @@
 | Reason clause | because / since / as / for + S + V | I stayed home because it rained.<br>She walked because she had no money. |
 | Reason clause | now that + S + V | Now that I have a new car, I can drive to work. |
 
-### 4.3.5 WHAT...FOR? — Purpose (mục đích)
+### 6.5 WHAT...FOR? — Purpose (mục đích)
 
 | Hình thức | Pattern | Ví dụ / ghi nhớ |
 |---|---|---|
@@ -201,7 +202,7 @@
 | Purpose clause | so that / in order that + S + modal + V | I left early so that I shouldn't be late.<br>I cancelled my trip in order that I may stay home. |
 | Purpose clause (mẫu trong giáo trình) | that + S + modal + V | I study English so that I can go overseas. |
 
-## 5. WH-Question Patterns
+## 6. WH-Question Patterns
 
 ### Bảng 1 — WH và cách đặt câu hỏi
 
@@ -266,9 +267,9 @@
 | Why | ✕ | ✕ | ✕ | ✕ | ✓ |
 | What ... for | ✕ | ✕ | ✕ | ✕ | ✓ |
 
-## 6. To Be — Cấu trúc và cách dùng
+## 7. To Be — Cấu trúc và cách dùng
 
-### 6.1 To Be — Present và Past
+### 7.1 To Be — Present và Past
 
 | Dạng câu | Công thức | Ví dụ / ghi nhớ |
 |---|---|---|
@@ -280,9 +281,9 @@
 
 
 
-## 7. Adjectives (ADJ) — Tính từ
+## 8. Adjectives (ADJ) — Tính từ
 
-### 7.1 Adjective và Adjective + Preposition
+### 8.1 Adjective và Adjective + Preposition
 
 | Nhóm | Dấu hiệu / ví dụ | Ghi chú |
 |---|---|---|
@@ -295,20 +296,20 @@
 | for/of + person | It is good for you to stay home.<br>It is kind of you to help me. | Ví dụ thuộc nhóm To + V, xem Section 1 — Bảng 2; for đánh giá hành động, of nhận xét người. |
 | Enough / Too | He is clever enough to learn quickly.<br>He is too lazy to learn new skills. | Ví dụ thuộc nhóm To + V, xem Section 1 — Bảng 2. |
 
-## 8. Adverbs (ADV) — Trạng từ
+## 9. Adverbs (ADV) — Trạng từ
 
-### 8.1 Adverbs of Degree — Trạng từ chỉ mức độ
+### 9.1 Adverbs of Degree — Trạng từ chỉ mức độ
 
 | Từ | Cách dùng |
 |---|---|
 | very, fairly, pretty, rather, quite, too, really, extremely | Thường đứng trước adjective/adverb để bổ nghĩa mức độ. |
 
-### 8.2 Adverbs of Frequency — Trạng từ chỉ tần suất
+### 9.2 Adverbs of Frequency — Trạng từ chỉ tần suất
 
 | Từ | Vị trí / cách dùng |
 |---|---|
 | always, usually, often, frequently, sometimes, seldom, rarely, never | Thường đứng trước động từ thường; đứng sau To Be. |
-## 9. Result Structures — So...that & Such...that
+## 10. Result Structures — So...that & Such...that
 
 Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm gây ra. Mệnh đề bắt đầu bằng **that** nêu kết quả.
 
@@ -319,7 +320,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 
 **Phân biệt:** **so** bổ nghĩa cho adjective/adverb; **such** đi với noun phrase. Với danh từ đếm được số ít, thường dùng **such a/an + adjective + noun**.
 
-## 10. Phrasal Verbs — phân nhóm theo cách dùng
+## 11. Phrasal Verbs — phân nhóm theo cách dùng
 
 | Nhóm | Pattern / ví dụ | Nghĩa / ghi nhớ |
 |---|---|---|
@@ -329,9 +330,9 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | **Tách được — separable** | Verb + particle + noun / Verb + noun + particle / Verb + pronoun + particle | I check over my homework.<br>I check my homework over.<br>I check it over. |
 | **Không tự suy rộng** | Khả năng tách tùy từng phrasal verb | Học theo từng cụm cụ thể trong lesson. |
 
-## 11. Tenses và Verb Changes
+## 12. Tenses và Verb Changes
 
-### 11.1 Tense overview
+### 12.1 Tense overview
 
 | Tense | Affirmative | Negative | Question | Time cues |
 |---|---|---|---|---|
@@ -339,7 +340,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | Simple Past | S + V2/ed | S + did not + V | Did + S + V? | yesterday, last week, ago |
 | Simple Future | S + will + V | S + will not (won't) + V | Will + S + V? | tomorrow, next week |
 
-### 11.2 Past Simple — quy tắc viết -ed
+### 12.2 Past Simple — quy tắc viết -ed
 
 | Trường hợp | Quy tắc | Ví dụ |
 |---|---|---|
@@ -350,7 +351,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | Hai âm tiết, nhấn âm cuối theo mẫu lesson | Gấp đôi phụ âm + ed | She admitted her mistake. |
 | Hai âm tiết, nhấn âm đầu theo mẫu lesson | + ed | I visited my aunt last week. |
 
-### 11.3 Pronunciation of -ed
+### 12.3 Pronunciation of -ed
 
 | Phát âm | Khi nào | Ví dụ trong lesson |
 |---|---|---|
@@ -358,7 +359,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | /d/ | Sau âm hữu thanh | Someone robbed the shop.<br>I cleaned my room.<br>She loved the film. |
 | /ɪd/ | Sau /t/ hoặc /d/ | I wanted a new book.<br>We visited our grandparents.<br>She needed some help. |
 
-### 11.4 Simple Future — will
+### 12.4 Simple Future — will
 
 | Hình thức | Công thức | Ví dụ |
 |---|---|---|
@@ -368,9 +369,9 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | Interro-negative | Won't + S + V? | Won't you see him tomorrow? |
 | **Future + time / condition clauses — Lesson 16** | Sau when, before, after, while, whenever, as soon as, once, until/till, as long as, if, unless: dùng **Present Simple** trong mệnh đề thời gian/điều kiện theo mẫu lesson. | I will call you when I arrive. |
 
-## 12. Prepositions và Conjunctions
+## 13. Prepositions và Conjunctions
 
-### 12.1 Prepositions — giới từ đi với object
+### 13.1 Prepositions — giới từ đi với object
 
 | Ý nghĩa | Prepositions / phrases | Object theo sau |
 |---|---|---|
@@ -381,7 +382,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | Adjective combinations | interested in, worried about, proud of, afraid of, similar to, tired of, capable of | noun / pronoun; ví dụ hành động xem Section 1 — Bảng 1 |
 | **Cấu trúc cần nhớ** | Preposition giới thiệu object | Object có thể là noun, pronoun, noun phrase hoặc Gerund (xem Section 1 — Bảng 1). |
 
-### 12.2 Conjunctions — liên từ nối ý
+### 13.2 Conjunctions — liên từ nối ý
 
 | Ý nghĩa | Conjunctions tiêu biểu | Cấu trúc |
 |---|---|---|
@@ -394,9 +395,9 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | Điều kiện | if, unless, as long as | conjunction + S + V |
 | **Ghi nhớ** | Conjunction có thể nối **2 words, 2 phrases hoặc 2 clauses**. | Một clause có hình thức một Correct Sentence (CS) theo cách trình bày trong lesson. |
 
-## 13. Application Patterns
+## 14. Application Patterns
 
-### 13.1 Descriptive Formula — Lesson 10 và 12
+### 14.1 Descriptive Formula — Lesson 10 và 12
 
 | Thành phần | Cách mở rộng | Ví dụ |
 |---|---|---|
@@ -410,7 +411,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | so...that | Nêu kết quả | The food was so delicious that everybody ate a lot. |
 | **Question / frame** | **How is + person/thing?** | **How is your teacher? — My teacher is very careful, clever but too strict.** |
 
-### 13.2 Job / School — Lesson 14
+### 14.2 Job / School — Lesson 14
 
 | Chủ đề | Mẫu câu / từ khóa |
 |---|---|
