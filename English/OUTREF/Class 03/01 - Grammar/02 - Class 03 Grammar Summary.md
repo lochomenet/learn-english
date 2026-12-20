@@ -16,8 +16,8 @@
 | 10 | [Phrasal Verbs](#10-phrasal-verbs) |
 | 11 | [Tenses và Verb Changes](#11-tenses-và-verb-changes) |
 | 12 | [Prepositions và Conjunctions](#12-prepositions-và-conjunctions) |
-| 13 | [Application Patterns](#13-application-patterns) |
-| 14 | [Quick Reference Index](#14-quick-reference-index) |
+| 13 | [Quick Reference & Application Patterns](#14-quick-reference--application-patterns) |
+| 14 | [Quick Reference & Application Patterns](#14-quick-reference--application-patterns) |
 | 15 | [Grammar Terminology — Bảng thuật ngữ](#15-grammar-terminology--bảng-thuật-ngữ) |
 
 
@@ -384,9 +384,15 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | 7 | Điều kiện | if, unless, as long as | conjunction + S + V |
 | 8 | **Ghi nhớ** | Conjunction có thể nối **2 words, 2 phrases hoặc 2 clauses**. | Một clause có hình thức một Correct Sentence (CS) theo cách trình bày trong lesson. |
 
-## 13. Application Patterns
+## 14. Quick Reference & Application Patterns
 
-### 13.1 Descriptive Formula — Lesson 10 và 12
+### 14.1 To Be
+
+| STT | Topic | Mục đích ghi nhớ | Class | Lesson |
+|---:|---|---|---|---|
+| 1 | To Be | Dùng để mô tả trạng thái, đặc điểm, danh tính hoặc vị trí của chủ ngữ; đồng thời làm động từ chính để tạo câu khẳng định, phủ định và nghi vấn. | Class 03 | [Lesson 07 — To Be](../00%20-%20lesson/07%20-%20Lesson%2007%20-%20To%20Be.md)
+
+### 14.2 Descriptive Formula — Lesson 10 và 12
 
 | STT | Thành phần | Cách mở rộng | Ví dụ |
 |---:|---|---|---|
@@ -411,11 +417,16 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | 5 | Work | I work with an international team.<br>He makes a living as a teacher.<br>I have to work tomorrow.<br>She represents the director at the meeting. |
 | 6 | Responsibilities | I greet customers every morning.<br>We serve them politely.<br>She solves customer complaints.<br>I submit my homework on time. |
 
-## 14. Quick Reference Index
+### 14.3 Job / School — Lesson 14
 
-| STT | Topic | Mục đích ghi nhớ | Class | Lesson |
-|---:|---|---|---|---|
-| 1 | To Be | Dùng để mô tả trạng thái, đặc điểm, danh tính hoặc vị trí của chủ ngữ; đồng thời làm động từ chính để tạo câu khẳng định, phủ định và nghi vấn. | Class 03 | [Lesson 07 — To Be](../00%20-%20lesson/07%20-%20Lesson%2007%20-%20To%20Be.md) |
+| STT | Chủ đề | Mẫu câu / từ khóa |
+|---:|---|---|
+| 1 | Occupation | What's your occupation? — I'm a student.<br>What's your occupation? — I'm an artist. |
+| 2 | Major | What do you major in? — I major in architecture. |
+| 3 | Study | I attend an English course.<br>I took an exam yesterday.<br>I passed the exam.<br>I failed the exam. |
+| 4 | Progress | I graduated last year.<br>She succeeded in the exam.<br>He fell behind his classmates.<br>I caught up with my classmates. |
+| 5 | Work | I work with an international team.<br>He makes a living as a teacher.<br>I have to work tomorrow.<br>She represents the director at the meeting. |
+| 6 | Responsibilities | I greet customers every morning.<br>We serve them politely.<br>She solves customer complaints.<br>I submit my homework on time. |
 
 ## 15. Grammar Terminology — Bảng thuật ngữ
 
