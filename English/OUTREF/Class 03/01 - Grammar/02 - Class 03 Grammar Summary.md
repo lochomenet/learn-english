@@ -321,7 +321,7 @@ Các từ được sắp xếp từ tần suất cao xuống thấp. Thứ tự 
 | 5 | Mục đích | so that, in order that, that (mẫu trong giáo trình) | conjunction + S + modal + V |
 | 6 | Thời gian | when, before, after, while, whenever, as soon as, once, until, till | conjunction + S + V |
 | 7 | Điều kiện | if, unless, as long as | conjunction + S + V |
-| 8 | **Ghi nhớ** | Conjunction có thể nối **2 words, 2 phrases hoặc 2 clauses**. | Một clause có hình thức một Correct Sentence (CS) theo cách trình bày trong lesson. |
+| 8 | **Cấu trúc nối** | conjunction | word + conjunction + word<br>phrase + conjunction + phrase<br>clause + conjunction + clause |
 
 ## 12. Quick Reference Index
 
