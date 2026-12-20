@@ -17,8 +17,8 @@
 | 11 | [Tenses và Verb Changes](#11-tenses-và-verb-changes) |
 | 12 | [Prepositions và Conjunctions](#12-prepositions-và-conjunctions) |
 | 13 | [Application Patterns](#13-application-patterns) |
-| 14 | [Grammar Terminology — Bảng thuật ngữ](#14-grammar-terminology--bảng-thuật-ngữ) |
-| 15 | [To Be — Quick Reference Index](#15-to-be--quick-reference-index) |
+| 14 | [To Be — Quick Reference Index](#15-to-be--quick-reference-index) |
+| 15 | [Grammar Terminology — Bảng thuật ngữ](#14-grammar-terminology--bảng-thuật-ngữ) |
 
 
 ---
@@ -411,7 +411,13 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | 5 | Work | I work with an international team.<br>He makes a living as a teacher.<br>I have to work tomorrow.<br>She represents the director at the meeting. |
 | 6 | Responsibilities | I greet customers every morning.<br>We serve them politely.<br>She solves customer complaints.<br>I submit my homework on time. |
 
-## 14. Grammar Terminology — Bảng thuật ngữ
+## 14. Quick Reference Index
+
+| STT | Topic | Mục đích ghi nhớ | Class | Lesson |
+|---:|---|---|---|---|
+| 1 | To Be | Dùng để mô tả trạng thái, đặc điểm, danh tính hoặc vị trí của chủ ngữ; đồng thời làm động từ chính để tạo câu khẳng định, phủ định và nghi vấn. | Class 03 | [Lesson 07 — To Be](../00%20-%20lesson/07%20-%20Lesson%2007%20-%20To%20Be.md) |
+
+## 15. Grammar Terminology — Bảng thuật ngữ
 
 Bảng tổng hợp các thuật ngữ và ký hiệu được sử dụng trong Class 03. Cột **Nhóm kiến thức** giúp tra cứu thuật ngữ theo chủ đề; cột **Viết tắt / Ký hiệu** ghi dạng rút gọn nếu có.
 
@@ -451,9 +457,3 @@ Bảng tổng hợp các thuật ngữ và ký hiệu được sử dụng trong
 | 32 | Particle | — | Tiểu từ đi cùng động từ để tạo thành phrasal verb. | Phrasal Verbs |
 | 33 | Separable | — | Có thể tách động từ và particle bằng tân ngữ trong những phrasal verb cho phép. | Phrasal Verbs |
 | 34 | Inseparable | — | Không tách động từ và particle; cần học theo cấu trúc của từng cụm. | Phrasal Verbs |
-
-## 15. Quick Reference Index
-
-| STT | Topic | Mục đích ghi nhớ | Class | Lesson |
-|---:|---|---|---|---|
-| 1 | To Be | Dùng để mô tả trạng thái, đặc điểm, danh tính hoặc vị trí của chủ ngữ; đồng thời làm động từ chính để tạo câu khẳng định, phủ định và nghi vấn. | Class 03 | [Lesson 07 — To Be](../00%20-%20lesson/07%20-%20Lesson%2007%20-%20To%20Be.md) |
