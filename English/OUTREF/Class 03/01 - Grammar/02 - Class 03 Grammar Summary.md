@@ -452,18 +452,8 @@ Bảng tổng hợp các thuật ngữ và ký hiệu được sử dụng trong
 | 33 | Separable | — | Có thể tách động từ và particle bằng tân ngữ trong những phrasal verb cho phép. | Phrasal Verbs |
 | 34 | Inseparable | — | Không tách động từ và particle; cần học theo cấu trúc của từng cụm. | Phrasal Verbs |
 
-## 15. To Be — Quick Reference Index
+## 15. Quick Reference Index
 
-Bảng này chỉ dùng để gợi nhớ nhanh các nội dung về **To Be**, không thay thế phần bài học chi tiết.
-
-| STT | Topic | Giải thích ngắn gọn | Class | Lesson |
+| STT | Topic | Mục đích ghi nhớ | Class | Lesson |
 |---:|---|---|---|---|
-| 1 | To Be — Present | Dạng hiện tại: am / is / are. | Class 03 | Chưa xác định |
-| 2 | To Be — Past | Dạng quá khứ: was / were. | Class 03 | Chưa xác định |
-| 3 | Affirmative | Câu khẳng định: Subject + To Be + ... | Class 03 | Chưa xác định |
-| 4 | Negative | Câu phủ định: Subject + To Be + not + ... | Class 03 | Chưa xác định |
-| 5 | Interrogative | Câu hỏi: đưa To Be lên trước Subject. | Class 03 | Chưa xác định |
-| 6 | Interro-negative | Câu hỏi phủ định: Isn't / Aren't / Wasn't / Weren't + Subject...? | Class 03 | Chưa xác định |
-| 7 | To Be — Question Formation | Khi đặt câu hỏi, đảo am / is / are / was / were lên trước Subject. | Class 03 | Chưa xác định |
-| 8 | Do-support | Không dùng do / does / did để tạo câu hỏi với To Be. | Class 03 | Chưa xác định |
-
+| 1 | To Be | Dùng để mô tả trạng thái, đặc điểm, danh tính hoặc vị trí của chủ ngữ; đồng thời làm động từ chính để tạo câu khẳng định, phủ định và nghi vấn. | Class 03 | [Lesson 07 — To Be](../00%20-%20lesson/07%20-%20Lesson%2007%20-%20To%20Be.md) |
