@@ -321,7 +321,7 @@ Các từ được sắp xếp từ tần suất cao xuống thấp. Thứ tự 
 | 5 | Mục đích | so that, in order that, that (mẫu trong giáo trình) | conjunction + S + modal + V |
 | 6 | Thời gian | when, before, after, while, whenever, as soon as, once, until, till | conjunction + S + V |
 | 7 | Điều kiện | if, unless, as long as | conjunction + S + V |
-| 8 | **Conjunction — Liên từ** | Từ dùng để nối các từ, cụm từ hoặc mệnh đề trong câu. | **Word + conjunction + word:** tea **and** coffee.<br>**Phrase + conjunction + phrase:** in the morning **and** at night.<br>**Clause + conjunction + clause:** I was tired, **but** I continued working. |
+| 8 | **Conjunction — Liên từ** | Từ dùng để nối các từ, cụm từ hoặc mệnh đề trong câu. | **Word + conjunction + word:** tea **and** coffee; bread **and** butter.<br>**Phrase + conjunction + phrase:** in the morning **and** at night; at school **and** after class.<br>**Clause + conjunction + clause:** I was tired, **but** I continued working. She cooked dinner, **and** he washed the dishes. |
 
 ## 12. Quick Reference Index
 
