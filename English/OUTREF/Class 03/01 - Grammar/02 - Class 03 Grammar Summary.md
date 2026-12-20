@@ -204,16 +204,35 @@
 
 ### 7.1 Adverbs of Degree — Trạng từ chỉ mức độ
 
-| STT | Từ | Cách dùng |
-|---:|---|---|
-| 1 | very, fairly, pretty, rather, quite, too, really, extremely | Thường đứng trước adjective/adverb để bổ nghĩa mức độ. |
+Các từ được sắp xếp theo mức độ nhấn mạnh giảm dần. **Too** mang nghĩa “quá mức”, thường diễn tả mức độ vượt giới hạn phù hợp nên không hoàn toàn cùng thang đo với các từ còn lại.
+
+| STT | Từ | Mức độ | Nghĩa tiếng Việt | Ví dụ |
+|---:|---|---|---|---|
+| 1 | extremely | Rất cao | cực kỳ, vô cùng | The exam was **extremely** difficult. |
+| 2 | really | Rất cao | thực sự, rất | She is **really** talented. |
+| 3 | very | Cao | rất | This book is **very** useful. |
+| 4 | too | Quá mức | quá, quá mức cần thiết | The coffee is **too** hot to drink. |
+| 5 | quite | Khá cao | khá, tương đối | The movie was **quite** interesting. |
+| 6 | rather | Khá / tương đối | khá, hơi (thường nhấn mạnh hơn mức mong đợi) | The room is **rather** small. |
+| 7 | pretty | Khá | khá, tương đối (thân mật) | The test was **pretty** easy. |
+| 8 | fairly | Vừa phải | khá, tương đối (mức độ vừa phải) | The weather is **fairly** warm today. |
 
 ### 7.2 Adverbs of Frequency — Trạng từ chỉ tần suất
 
-| STT | Từ | Vị trí / cách dùng |
-|---:|---|---|
-| 1 | always, usually, often, frequently, sometimes, seldom, rarely, never | Thường đứng trước động từ thường; đứng sau To Be. |
+Các từ được sắp xếp từ tần suất cao xuống thấp. Thứ tự và mức độ chỉ mang tính tương đối theo cách dùng thông thường.
 
+| STT | Từ | Tần suất tương đối | Nghĩa tiếng Việt | Ví dụ |
+|---:|---|---|---|---|
+| 1 | always | 100% | luôn luôn | I **always** drink water in the morning. |
+| 2 | usually | Rất thường xuyên | thường thường, thường lệ | She **usually** walks to work. |
+| 3 | frequently | Thường xuyên | thường xuyên | He **frequently** visits his grandparents. |
+| 4 | often | Thường xuyên | thường, hay | We **often** have dinner together. |
+| 5 | sometimes | Không thường xuyên | đôi khi, thỉnh thoảng | I **sometimes** work from home. |
+| 6 | seldom | Hiếm | hiếm khi | She **seldom** eats fast food. |
+| 7 | rarely | Rất hiếm | hiếm khi, rất ít khi | They **rarely** go to the cinema. |
+| 8 | never | 0% | không bao giờ | He **never** smokes. |
+
+**Vị trí trong câu:** Trạng từ chỉ tần suất thường đứng trước động từ thường và đứng sau động từ **To Be**. Ví dụ: *She is always kind.*
 ## 8. Adverb Patterns — HOW, WHERE, WHEN, WHY, PURPOSE
 
 ### 8.1 HOW — Manner (cách thức)
