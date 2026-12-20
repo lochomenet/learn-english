@@ -17,8 +17,8 @@
 | 11 | [Tenses và Verb Changes](#11-tenses-và-verb-changes) |
 | 12 | [Prepositions và Conjunctions](#12-prepositions-và-conjunctions) |
 | 13 | [Application Patterns](#13-application-patterns) |
-| 14 | [To Be — Quick Reference Index](#15-to-be--quick-reference-index) |
-| 15 | [Grammar Terminology — Bảng thuật ngữ](#14-grammar-terminology--bảng-thuật-ngữ) |
+| 14 | [Quick Reference Index](#14-quick-reference-index) |
+| 15 | [Grammar Terminology — Bảng thuật ngữ](#15-grammar-terminology--bảng-thuật-ngữ) |
 
 
 ---
