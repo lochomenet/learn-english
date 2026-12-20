@@ -23,7 +23,7 @@
 
 ## 1. Noun Functions (NF)
 
-### 2.1 NF đảm nhiệm ba vai trò trong câu (SOC)
+### 1.1 NF đảm nhiệm ba vai trò trong câu (SOC)
 
 | STT | NF | **Subject (S)** | **Object (O)** | **Complement (C)** |
 |---|---|---|---|---|
@@ -33,7 +33,7 @@
 | **3** | **NF3 — Gerund (V-ing)** | <span style="color:#22D3EE"><strong>Swimming</strong></span> is good. | I like <span style="color:#22D3EE"><strong>swimming</strong></span>.<br>I exercise by <span style="color:#22D3EE"><strong>swimming</strong></span>. | My hobby is <span style="color:#22D3EE"><strong>swimming</strong></span>. |
 | **Ghi nhớ** | **NF** | NF có thể là danh từ/cụm danh từ, đại từ hoặc danh động từ. | Nhận diện NF theo vai trò trong câu. | **Nhìn toàn bộ cụm eNF1**, không chỉ danh từ chính. |
 
-### 2.2 Nhận diện SOC qua câu hỏi
+### 1.2 Nhận diện SOC qua câu hỏi
 
 | Vai trò | Cách nhận diện | Ví dụ từ lesson |
 |---|---|---|
@@ -202,7 +202,7 @@
 
 ## 6. Adjectives (ADJ) — Tính từ
 
-### 8.1 Adjective và Adjective + Preposition
+### 6.1 Adjective và Adjective + Preposition
 
 | Nhóm | Dấu hiệu / ví dụ | Ghi chú |
 |---|---|---|
@@ -217,13 +217,13 @@
 
 ## 7. Adverbs (ADV) — Trạng từ
 
-### 9.1 Adverbs of Degree — Trạng từ chỉ mức độ
+### 7.1 Adverbs of Degree — Trạng từ chỉ mức độ
 
 | Từ | Cách dùng |
 |---|---|
 | very, fairly, pretty, rather, quite, too, really, extremely | Thường đứng trước adjective/adverb để bổ nghĩa mức độ. |
 
-### 9.2 Adverbs of Frequency — Trạng từ chỉ tần suất
+### 7.2 Adverbs of Frequency — Trạng từ chỉ tần suất
 
 | Từ | Vị trí / cách dùng |
 |---|---|
@@ -231,7 +231,7 @@
 
 ## 8. Adverb Patterns — HOW, WHERE, WHEN, WHY, PURPOSE
 
-### 5.1 HOW — Manner (cách thức)
+### 8.1 HOW — Manner (cách thức)
 
 | Nhóm cấu trúc | Pattern | Cách dùng | Ví dụ |
 |---|---|---|---|
@@ -241,7 +241,7 @@
 | Công cụ / cách thức | with + noun | Công cụ hoặc cách thực hiện | I write with a pen.<br>She sings with all her heart. |
 | Phương pháp / không làm | by + V-ing / without + V-ing | Dùng **by + V-ing** để nói cách thực hiện một việc; dùng **without + V-ing** để nói làm việc gì mà không thực hiện hành động khác. Sau giới từ, động từ dùng dạng V-ing. | I learn English by studying hard.<br>I save money by not going out.<br>He answered without thinking. |
 
-### 5.2 WHERE — Place (nơi chốn)
+### 8.2 WHERE — Place (nơi chốn)
 
 | Nhóm | Prepositions / patterns | Ví dụ |
 |---|---|---|
@@ -253,7 +253,7 @@
 | Hướng / nguồn / đường đi | to, from, along | I go to school every morning.<br>She walked from home.<br>We walked along the street. |
 | Adverb clause of place | where + S + V; wherever + S + V | I know where he works.<br>She follows him wherever he goes. |
 
-### 5.3 WHEN — Time (thời gian)
+### 8.3 WHEN — Time (thời gian)
 
 | Preposition / pattern | Dùng với | Ví dụ / ghi nhớ |
 |---|---|---|
@@ -271,7 +271,7 @@
 | Adverb clause of time | when, whenever, before, after, once + clause | I will call him when he comes back.<br>I visit her whenever she has free time.<br>I eat breakfast before I go to school.<br>I relax after I finish my work.<br>I will tell you once I know him. |
 | **Ghi nhớ — Lesson 04** | Cụm có **every, last, this, next** | I practise English every week.<br>I studied last night.<br>I have several tests this month.<br>We will travel next week.<br>**Ghi nhớ:** Không thêm at/on/in trước các cụm có every, last, this, next theo mẫu Lesson 04. |
 
-### 5.4 WHY — Reason (lý do)
+### 8.4 WHY — Reason (lý do)
 
 | Hình thức | Pattern | Ví dụ |
 |---|---|---|
@@ -282,7 +282,7 @@
 | Reason clause | because / since / as / for + S + V | I stayed home because it rained.<br>She walked because she had no money. |
 | Reason clause | now that + S + V | Now that I have a new car, I can drive to work. |
 
-### 5.5 WHAT...FOR? — Purpose (mục đích)
+### 8.5 WHAT...FOR? — Purpose (mục đích)
 
 | Hình thức | Pattern | Ví dụ / ghi nhớ |
 |---|---|---|
@@ -307,7 +307,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 
 ## 10. To Be — Cấu trúc và cách dùng
 
-### 7.1 To Be — Present và Past
+### 10.1 To Be — Present và Past
 
 | Dạng câu | Công thức | Ví dụ / ghi nhớ |
 |---|---|---|
