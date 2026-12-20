@@ -293,11 +293,9 @@ Các từ được sắp xếp từ tần suất cao xuống thấp. Thứ tự 
 
 | STT | Cấu trúc | Ý nghĩa và cách dùng | Công thức | Ví dụ |
 |---:|---|---|---|---|
-| 1 | **so...that** | Nhấn mạnh mức độ của **tính từ hoặc trạng từ**, dẫn đến một kết quả cụ thể. **That + clause** nêu kết quả. | so + adjective/adverb + that + clause | She was **so tired that** she fell asleep. (Cô ấy mệt đến mức ngủ thiếp đi.)<br>She ran **so quickly that** nobody could catch her. (Cô ấy chạy nhanh đến mức không ai đuổi kịp.) |
-| 2 | **such...that** | Nhấn mạnh đặc điểm của **cả cụm danh từ**, dẫn đến một kết quả cụ thể. **That + clause** nêu kết quả. | such + (a/an) + adjective + noun + that + clause | It was **such a difficult test that** many students failed. (Đó là bài kiểm tra khó đến mức nhiều học sinh không làm đạt.) |
-| 3 | **such...that** — danh từ số nhiều / không đếm được | Dùng **such** trước danh từ số nhiều hoặc không đếm được; không dùng **a/an**. | such + adjective + plural / uncountable noun + that + clause | They were **such difficult questions that** nobody could answer them all. (Đó là những câu hỏi khó đến mức không ai có thể trả lời hết.)<br>It was **such bad weather that** we stayed home. (Thời tiết tệ đến mức chúng tôi phải ở nhà.) |
-
-**Ghi nhớ:** **So** đi trực tiếp với adjective/adverb; **such** đi với noun phrase. Với danh từ đếm được số ít, dùng **such + a/an + adjective + noun**. Với danh từ số nhiều hoặc không đếm được, không dùng **a/an**.
+| 1 | **so...that** | **So** đi trực tiếp với **adjective/adverb** để nhấn mạnh mức độ, dẫn đến kết quả cụ thể. **That + clause** nêu kết quả. | so + adjective/adverb + that + clause | She was **so tired that** she fell asleep. (Cô ấy mệt đến mức ngủ thiếp đi.)<br>She ran **so quickly that** nobody could catch her. (Cô ấy chạy nhanh đến mức không ai đuổi kịp.) |
+| 2 | **such...that** — danh từ đếm được số ít | **Such** đi với **noun phrase**. Với danh từ đếm được số ít, dùng **such + a/an + adjective + noun**. **That + clause** nêu kết quả. | such + a/an + adjective + singular countable noun + that + clause | It was **such a difficult test that** many students failed. (Đó là bài kiểm tra khó đến mức nhiều học sinh không làm đạt.) |
+| 3 | **such...that** — danh từ số nhiều / không đếm được | **Such** đi với **noun phrase**. Với danh từ số nhiều hoặc không đếm được, không dùng **a/an**. | such + adjective + plural / uncountable noun + that + clause | They were **such difficult questions that** nobody could answer them all. (Đó là những câu hỏi khó đến mức không ai có thể trả lời hết.)<br>It was **such bad weather that** we stayed home. (Thời tiết tệ đến mức chúng tôi phải ở nhà.) |
 
 ## 10. Prepositions và Conjunctions
 
