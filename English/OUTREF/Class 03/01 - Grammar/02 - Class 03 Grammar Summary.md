@@ -13,6 +13,22 @@
 | 7 | [Adverbs (ADV) — Trạng từ](#7-adverbs-adv--trạng-từ) |
 | 8 | [Adverb Patterns — HOW, WHERE, WHEN, WHY, PURPOSE](#8-adverb-patterns--how-where-when-why-purpose) |
 | 9 | [Result Structures — So...that & Such...that](#9-result-structures--sothat--suchthat) |
+| 10 | [Phrasal Verbs](#10-phrasal-verbs) |
+| 11 | [Tenses và Verb Changes](#11-tenses-và-verb-changes) |
+| 12 | [Prepositions và Conjunctions](#12-prepositions-và-conjunctions) |
+| 13 | [Application Patterns](#13-application-patterns) |
+| 14 | [Grammar Terminology — Bảng thuật ngữ](#14-grammar-terminology--bảng-thuật-ngữ) |
+
+---:|---|
+| 1 | [Noun Functions (NF)](#1-noun-functions-nf) |
+| 2 | [Verb Forms — Chọn dạng động từ](#2-verb-forms) |
+| 3 | [Verb Functions (VF)](#3-verb-functions-vf) |
+| 4 | [Long Sentence (LS)](#4-long-sentence-ls) |
+| 5 | [WH-Question Patterns](#5-wh-question-patterns) |
+| 6 | [Adjectives (ADJ) — Tính từ](#6-adjectives-adj--tính-từ) |
+| 7 | [Adverbs (ADV) — Trạng từ](#7-adverbs-adv--trạng-từ) |
+| 8 | [Adverb Patterns — HOW, WHERE, WHEN, WHY, PURPOSE](#8-adverb-patterns--how-where-when-why-purpose) |
+| 9 | [Result Structures — So...that & Such...that](#9-result-structures--sothat--suchthat) |
 | 10 | [To Be — Cấu trúc và cách dùng](#10-to-be--cấu-trúc-và-cách-dùng) |
 | 11 | [Phrasal Verbs](#11-phrasal-verbs) |
 | 12 | [Tenses và Verb Changes](#12-tenses-và-verb-changes) |
@@ -309,19 +325,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 
 **Phân biệt:** **so** bổ nghĩa cho adjective/adverb; **such** đi với noun phrase. Với danh từ đếm được số ít, thường dùng **such a/an + adjective + noun**.
 
-## 10. To Be — Cấu trúc và cách dùng
-
-### 10.1 To Be — Present và Past
-
-| STT | Dạng câu | Công thức | Ví dụ / ghi nhớ |
-|---:|---|---|---|
-| 1 | Affirmative | S + am/is/are/was/were + ... | She is happy. |
-| 2 | Negative | S + be + not + ... | She is not happy. |
-| 3 | Interrogative | Be + S + ...? | Is she happy? |
-| 4 | Interro-negative | Be + not + S...? / Be contraction | Isn't she happy? |
-| 5 | **Ghi nhớ** | Đảo **am/is/are/was/were** lên trước Subject khi đặt câu hỏi với To Be. | **Không thêm do/does/did** trong câu hỏi với To Be. |
-
-## 11. Phrasal Verbs
+## 10. Phrasal Verbs
 
 | STT | Nhóm | Pattern / ví dụ | Nghĩa / ghi nhớ |
 |---:|---|---|---|
@@ -331,9 +335,9 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | 4 | **Tách được — separable** | Verb + particle + noun / Verb + noun + particle / Verb + pronoun + particle | I check over my homework.<br>I check my homework over.<br>I check it over. |
 | 5 | **Không tự suy rộng** | Khả năng tách tùy từng phrasal verb | Học theo từng cụm cụ thể trong lesson. |
 
-## 12. Tenses và Verb Changes
+## 11. Tenses và Verb Changes
 
-### 12.1 Tense overview
+### 11.1 Tense overview
 
 | STT | Tense | Affirmative | Negative | Question | Time cues |
 |---:|---|---|---|---|---|
@@ -341,7 +345,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | 2 | Simple Past | S + V2/ed | S + did not + V | Did + S + V? | yesterday, last week, ago |
 | 3 | Simple Future | S + will + V | S + will not (won't) + V | Will + S + V? | tomorrow, next week |
 
-### 12.2 Past Simple — quy tắc viết -ed
+### 11.2 Past Simple — quy tắc viết -ed
 
 | STT | Trường hợp | Quy tắc | Ví dụ |
 |---:|---|---|---|
@@ -352,7 +356,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | 5 | Hai âm tiết, nhấn âm cuối theo mẫu lesson | Gấp đôi phụ âm + ed | She admitted her mistake. |
 | 6 | Hai âm tiết, nhấn âm đầu theo mẫu lesson | + ed | I visited my aunt last week. |
 
-### 12.3 Pronunciation of -ed
+### 11.3 Pronunciation of -ed
 
 | STT | Phát âm | Khi nào | Ví dụ trong lesson |
 |---:|---|---|---|
@@ -360,7 +364,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | 2 | /d/ | Sau âm hữu thanh | Someone robbed the shop.<br>I cleaned my room.<br>She loved the film. |
 | 3 | /ɪd/ | Sau /t/ hoặc /d/ | I wanted a new book.<br>We visited our grandparents.<br>She needed some help. |
 
-### 12.4 Simple Future — will
+### 11.4 Simple Future — will
 
 | STT | Hình thức | Công thức | Ví dụ |
 |---:|---|---|---|
@@ -370,9 +374,9 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | 4 | Interro-negative | Won't + S + V? | Won't you see him tomorrow? |
 | 5 | **Future + time / condition clauses — Lesson 16** | Sau when, before, after, while, whenever, as soon as, once, until/till, as long as, if, unless: dùng **Present Simple** trong mệnh đề thời gian/điều kiện theo mẫu lesson. | I will call you when I arrive. |
 
-## 13. Prepositions và Conjunctions
+## 12. Prepositions và Conjunctions
 
-### 13.1 Prepositions — giới từ đi với object
+### 12.1 Prepositions — giới từ đi với object
 
 | STT | Ý nghĩa | Prepositions / phrases | Object theo sau |
 |---:|---|---|---|
@@ -383,7 +387,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | 5 | Adjective combinations | interested in, worried about, proud of, afraid of, similar to, tired of, capable of | noun / pronoun; ví dụ hành động xem Section 2 — V-ing |
 | 6 | **Cấu trúc cần nhớ** | Preposition giới thiệu object | Object có thể là noun, pronoun, noun phrase hoặc Gerund (xem Section 2 — V-ing). |
 
-### 13.2 Conjunctions — liên từ nối ý
+### 12.2 Conjunctions — liên từ nối ý
 
 | STT | Ý nghĩa | Conjunctions tiêu biểu | Cấu trúc |
 |---:|---|---|---|
@@ -396,9 +400,9 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | 7 | Điều kiện | if, unless, as long as | conjunction + S + V |
 | 8 | **Ghi nhớ** | Conjunction có thể nối **2 words, 2 phrases hoặc 2 clauses**. | Một clause có hình thức một Correct Sentence (CS) theo cách trình bày trong lesson. |
 
-## 14. Application Patterns
+## 13. Application Patterns
 
-### 14.1 Descriptive Formula — Lesson 10 và 12
+### 13.1 Descriptive Formula — Lesson 10 và 12
 
 | STT | Thành phần | Cách mở rộng | Ví dụ |
 |---:|---|---|---|
@@ -412,7 +416,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | 8 | so...that | Nêu kết quả | The food was so delicious that everybody ate a lot. |
 | 9 | **Question / frame** | **How is + person/thing?** | **How is your teacher? — My teacher is very careful, clever but too strict.** |
 
-### 14.2 Job / School — Lesson 14
+### 13.2 Job / School — Lesson 14
 
 | STT | Chủ đề | Mẫu câu / từ khóa |
 |---:|---|---|
@@ -423,7 +427,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | 5 | Work | I work with an international team.<br>He makes a living as a teacher.<br>I have to work tomorrow.<br>She represents the director at the meeting. |
 | 6 | Responsibilities | I greet customers every morning.<br>We serve them politely.<br>She solves customer complaints.<br>I submit my homework on time. |
 
-## 15. Grammar Terminology — Bảng thuật ngữ
+## 14. Grammar Terminology — Bảng thuật ngữ
 
 Bảng tổng hợp các thuật ngữ và ký hiệu được sử dụng trong Class 03. Cột **Nhóm kiến thức** giúp tra cứu thuật ngữ theo chủ đề; cột **Viết tắt / Ký hiệu** ghi dạng rút gọn nếu có.
 
