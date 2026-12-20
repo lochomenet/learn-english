@@ -16,7 +16,6 @@
 | 10 | [Phrasal Verbs](#10-phrasal-verbs) |
 | 11 | [Tenses và Verb Changes](#11-tenses-và-verb-changes) |
 | 12 | [Prepositions và Conjunctions](#12-prepositions-và-conjunctions) |
-| 13 | [Quick Reference & Application Patterns](#14-quick-reference--application-patterns) |
 | 14 | [Quick Reference & Application Patterns](#14-quick-reference--application-patterns) |
 | 15 | [Grammar Terminology — Bảng thuật ngữ](#15-grammar-terminology--bảng-thuật-ngữ) |
 
@@ -405,17 +404,6 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | 7 | BUT | Thêm ý tương phản | He is intelligent but lazy. |
 | 8 | so...that | Nêu kết quả | The food was so delicious that everybody ate a lot. |
 | 9 | **Question / frame** | **How is + person/thing?** | **How is your teacher? — My teacher is very careful, clever but too strict.** |
-
-### 14.3 Job / School — Lesson 14
-
-| STT | Chủ đề | Mẫu câu / từ khóa |
-|---:|---|---|
-| 1 | Occupation | What's your occupation? — I'm a student.<br>What's your occupation? — I'm an artist. |
-| 2 | Major | What do you major in? — I major in architecture. |
-| 3 | Study | I attend an English course.<br>I took an exam yesterday.<br>I passed the exam.<br>I failed the exam. |
-| 4 | Progress | I graduated last year.<br>She succeeded in the exam.<br>He fell behind his classmates.<br>I caught up with my classmates. |
-| 5 | Work | I work with an international team.<br>He makes a living as a teacher.<br>I have to work tomorrow.<br>She represents the director at the meeting. |
-| 6 | Responsibilities | I greet customers every morning.<br>We serve them politely.<br>She solves customer complaints.<br>I submit my homework on time. |
 
 ### 14.3 Job / School — Lesson 14
 
