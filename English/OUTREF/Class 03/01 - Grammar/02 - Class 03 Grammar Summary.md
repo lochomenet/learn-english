@@ -26,7 +26,7 @@
 | STT | NF | **Subject (S)** | **Object (O)** | **Complement (C)** |
 |---|---|---|---|---|
 | **1a** | **NF1 — Noun** | <span style="color:#22D3EE"><strong>A student</strong></span> goes to school. | I meet <span style="color:#22D3EE"><strong>a student</strong></span>.<br>I dance with <span style="color:#22D3EE"><strong>a student</strong></span>. | John is <span style="color:#22D3EE"><strong>a student</strong></span>. |
-| **1b** | **eNF1 — Adj + N**<br>(từ bổ nghĩa + N) | <span style="color:#22D3EE"><strong>A nice girl</strong></span> follows me.<br><span style="color:#22D3EE"><strong>Which man</strong></span> works? | I see <span style="color:#22D3EE"><strong>a nice girl</strong></span>.<br>I agree with <span style="color:#22D3EE"><strong>a nice girl</strong></span>.<br><span style="color:#22D3EE"><strong>Which man</strong></span> do you see? | My niece is <span style="color:#22D3EE"><strong>a nice girl</strong></span>.<br><span style="color:#22D3EE"><strong>Which man</strong></span> is that? |
+| **1b** | **eNF1 — Modifier + N**<br>(từ bổ nghĩa + N) | <span style="color:#22D3EE"><strong>A nice girl</strong></span> follows me.<br><span style="color:#22D3EE"><strong>Which man</strong></span> works? | I see <span style="color:#22D3EE"><strong>a nice girl</strong></span>.<br>I agree with <span style="color:#22D3EE"><strong>a nice girl</strong></span>.<br><span style="color:#22D3EE"><strong>Which man</strong></span> do you see? | My niece is <span style="color:#22D3EE"><strong>a nice girl</strong></span>.<br><span style="color:#22D3EE"><strong>Which man</strong></span> is that? |
 | **2** | **NF2 — Pronoun** | <span style="color:#22D3EE"><strong>She</strong></span> makes a cake. | You hate <span style="color:#22D3EE"><strong>her</strong></span>.<br>He thinks of <span style="color:#22D3EE"><strong>her</strong></span>. | It's <span style="color:#22D3EE"><strong>hers</strong></span>. |
 | **3** | **NF3 — Gerund (V-ing)** | <span style="color:#22D3EE"><strong>Swimming</strong></span> is good. | I like <span style="color:#22D3EE"><strong>swimming</strong></span>.<br>I exercise by <span style="color:#22D3EE"><strong>swimming</strong></span>. | My hobby is <span style="color:#22D3EE"><strong>swimming</strong></span>. |
 
@@ -75,15 +75,9 @@
 
 | STT | Nhóm | Công thức | Ví dụ | Ghi nhớ |
 |---:|---|---|---|---|
-| 1 | **Modal — khả năng** | can + V | I can **swim**. | Không thêm to hoặc -ing. |
-| 2 | **Modal — khả năng trong quá khứ** | could + V | She could **dance** when she was young. | Động từ theo sau ở dạng nguyên mẫu. |
-| 3 | **Modal — khả năng / dự đoán** | may / might + V | You may **stay** here.<br>He might **go** home early. | Không thêm to. |
-| 4 | **Modal — lời khuyên** | should + V | You should **study** every day. | Không thêm -s/-ed vào động từ chính. |
-| 5 | **Modal — tương lai** | will + V | I will **work** tomorrow. | Không thêm to. |
-| 6 | **Câu hỏi hiện tại** | Do / Does + S + V? | Does he **work**? | Động từ chính trở về nguyên mẫu. |
-| 7 | **Câu hỏi quá khứ** | Did + S + V? | Did you **study**? | Sau did dùng V nguyên mẫu. |
-| 8 | **Phủ định hiện tại** | S + do / does + not + V | He does not **work**. | Không dùng works sau does not. |
-| 9 | **Phủ định quá khứ** | S + did + not + V | I did not **study**. | Không dùng studied sau did not. |
+| 1 | **Modal Verbs** | Modal + V | I can **swim**.<br>She could **dance**.<br>You should **study**.<br>I will **work**. | Sau modal dùng V nguyên mẫu. Các modal đã học: **can, could, may, might, should, will**. |
+| 2 | **Questions — Câu hỏi** | Do / Does / Did + S + V? | Does he **work**?<br>Did you **study**? | Sau trợ động từ dùng V nguyên mẫu. |
+| 3 | **Negatives — Câu phủ định** | S + do / does / did + not + V | He does not **work**.<br>I did not **study**. | Không thêm -s/-ed vào động từ chính. |
 
 ## 3. Verb Functions (VF)
 
@@ -354,7 +348,7 @@ Bảng tổng hợp các thuật ngữ và ký hiệu được sử dụng trong
 | STT | Term — Thuật ngữ | Abbreviation / Symbol — Viết tắt / Ký hiệu | Definition — Định nghĩa | Topic Category — Nhóm kiến thức |
 |---:|---|---|---|---|
 | 1 | Noun Functions | NF | Các chức năng của danh từ/cụm danh từ, đại từ và Gerund trong câu. | Noun Functions |
-| 2 | Expanded Noun Phrase | eNF1 | Cụm danh từ mở rộng theo mẫu Adj + N trong tài liệu. | Noun Functions |
+| 2 | Expanded Noun Phrase | eNF1 | Cụm danh từ mở rộng theo mẫu Modifier + N (từ bổ nghĩa + danh từ). | Noun Functions |
 | 3 | Gerund | — | Danh động từ: dạng V-ing được dùng với chức năng như danh từ. | Noun Functions / Verb Forms |
 | 4 | Subject | S | Chủ ngữ; thành phần được nói đến trong câu. | Sentence Structure |
 | 5 | Object | O | Tân ngữ; thành phần chịu tác động hoặc bổ sung ý nghĩa cho động từ/giới từ. | Sentence Structure |
