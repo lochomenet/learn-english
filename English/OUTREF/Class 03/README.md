@@ -29,6 +29,7 @@ Lesson 17 - https://raw.githubusercontent.com/lochomenet/learn-english/main/Engl
 Lesson 18 - https://raw.githubusercontent.com/lochomenet/learn-english/main/English/OUTREF/Class%2003/00%20-%20lesson/18%20-%20Lesson%2018%20-%20Dialog%20Practice%20and%20Final%20Exam.md
 19 - The Noun List - https://raw.githubusercontent.com/lochomenet/learn-english/main/English/OUTREF/Class%2003/00%20-%20lesson/19%20-%20The%20Noun%20List.md
 20 - List 1 - The Transitive Verbs - https://raw.githubusercontent.com/lochomenet/learn-english/main/English/OUTREF/Class%2003/00%20-%20lesson/20%20-%20List%201%20-%20The%20Transitive%20Verbs.md
+21 - Lesson 21 - List 2 - The Intransitive Verbs - https://raw.githubusercontent.com/lochomenet/learn-english/main/English/OUTREF/Class%2003/00%20-%20lesson/21%20-%20Lesson%2021%20-%20List%202%20-%20The%20Intransitive%20Verbs.md
 
 ## Grammar
 
@@ -61,11 +62,11 @@ Memorize - IN ON AT - https://raw.githubusercontent.com/lochomenet/learn-english
 
 ## Inventory
 
-- Lessons and Opening Day: 21
+- Lessons and Opening Day: 22
 - Grammar: 3
 - Vocabulary: 16
 - Memorization: 1
 - Homework: 0
-- Total indexed source files: 41
+- Total indexed source files: 42
 
 Keep this index synchronized whenever a source file is added, renamed, moved or deleted.
