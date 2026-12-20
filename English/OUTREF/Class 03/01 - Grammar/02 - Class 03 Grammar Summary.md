@@ -13,8 +13,6 @@
 | 7 | [Adverbs (ADV) — Trạng từ](#7-adverbs-adv--trạng-từ) |
 | 8 | [Adverb Patterns — HOW, WHERE, WHEN, WHY, PURPOSE](#8-adverb-patterns--how-where-when-why-purpose) |
 | 9 | [Result Structures — So...that & Such...that](#9-result-structures--sothat--suchthat) |
-| 10 | [Phrasal Verbs](#10-phrasal-verbs) |
-| 11 | [Tenses và Verb Changes](#11-tenses-và-verb-changes) |
 | 10 | [Prepositions và Conjunctions](#10-prepositions-và-conjunctions) |
 | 12 | [Quick Reference Index](#12-quick-reference-index) |
 | 13 | [Grammar Terminology — Bảng thuật ngữ](#13-grammar-terminology--bảng-thuật-ngữ) |
