@@ -312,16 +312,17 @@ Các từ được sắp xếp từ tần suất cao xuống thấp. Thứ tự 
 
 ### 10.2 Conjunctions — Liên từ
 
-| STT | Ý nghĩa | Conjunctions tiêu biểu | Cấu trúc |
-|---:|---|---|---|
-| 1 | Bổ sung | and | clause + and + clause |
-| 2 | Kết quả | so | clause + so + clause |
-| 3 | Tương phản | but, yet, although, though, even though, however, nevertheless | clause + conjunction + clause |
-| 4 | Lý do | because, since, as, now that, inasmuch as | conjunction + S + V |
-| 5 | Mục đích | so that, in order that, that (mẫu trong giáo trình) | conjunction + S + modal + V |
-| 6 | Thời gian | when, before, after, while, whenever, as soon as, once, until, till | conjunction + S + V |
-| 7 | Điều kiện | if, unless, as long as | conjunction + S + V |
-| 8 | **Conjunction — Liên từ** | Từ dùng để nối các từ, cụm từ hoặc mệnh đề trong câu. | **Word + conjunction + word:** tea **and** coffee; bread **and** butter.<br>**Phrase + conjunction + phrase:** in the morning **and** at night; at school **and** after class.<br>**Clause + conjunction + clause:** I was tired, **but** I continued working. She cooked dinner, **and** he washed the dishes. |
+| STT | Ý nghĩa | Conjunctions tiêu biểu | Cấu trúc | Ví dụ bổ sung |
+|---:|---|---|---|---|
+| 1 | Bổ sung | and | clause + and + clause | She cooked dinner, **and** he washed the dishes. |
+| 2 | Kết quả | so | clause + so + clause | It was raining, **so** we stayed inside. |
+| 3 | Tương phản | but, yet, although, though, even though, however, nevertheless | clause + conjunction + clause | I was tired, **but** I finished the work.<br>It was late, **yet** nobody left.<br>**Although** it rained, we played outside.<br>**Though** he was busy, he helped me.<br>**Even though** she felt sick, she went to work.<br>It was raining; **however**, we continued playing.<br>The task was difficult; **nevertheless**, they completed it. |
+| 4 | Lý do | because, since, as, now that, inasmuch as | conjunction + S + V | I stayed home **because** I felt sick.<br>**Since** the shop was closed, we went elsewhere.<br>**As** it was getting late, we called a taxi.<br>**Now that** you are here, we can begin.<br>**Inasmuch as** the road was closed, we took another route. |
+| 5 | Mục đích | so that, in order that, that (mẫu trong giáo trình) | conjunction + S + modal + V | I speak slowly **so that** everyone can understand me.<br>She saved money **in order that** she could buy a laptop.<br>He worked extra hours **that** he might support his family. |
+| 6 | Thời gian | when, before, after, while, whenever, as soon as, once, until, till | conjunction + S + V | Call me **when** you arrive.<br>Wash your hands **before** you eat.<br>We went home **after** the movie ended.<br>She listened **while** he was speaking.<br>I smile **whenever** I see them.<br>Call me **as soon as** you arrive.<br>Tell me **once** you finish.<br>Wait here **until** I return.<br>Stay here **till** I come back. |
+| 7 | Điều kiện | if, unless, as long as | conjunction + S + V | **If** it rains, we will stay home.<br>**Unless** you hurry, you will miss the bus.<br>You can borrow my car **as long as** you drive carefully. |
+| 8 | **Conjunction — Liên từ** | Từ dùng để nối các từ, cụm từ hoặc mệnh đề trong câu. | **Word + conjunction + word**<br>**Phrase + conjunction + phrase**<br>**Clause + conjunction + clause** | **Word:** tea **and** coffee; bread **and** butter.<br>**Phrase:** in the morning **and** at night; at school **and** after class.<br>**Clause:** I was tired, **but** I continued working. She cooked dinner, **and** he washed the dishes. |
+
 
 ## 12. Quick Reference Index
 
