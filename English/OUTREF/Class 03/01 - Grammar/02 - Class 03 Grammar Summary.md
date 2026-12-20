@@ -46,7 +46,7 @@
 
 ## 2. Verb Forms — Chọn dạng động từ
 
-### Bảng 1 — V-ing
+### V-ing
 
 | Nhóm | Công thức | Ví dụ | Ghi nhớ |
 |---|---|---|---|
@@ -61,7 +61,7 @@
 | **Sau cụm động từ** | put off + V-ing | I put off **studying** until tomorrow. | Học nguyên cụm. |
 | **Sau cụm động từ** | do without + V-ing | We can do without **working** overtime today. | Học nguyên cụm. |
 
-### Bảng 2 — To + V
+### To + V
 
 | Nhóm | Công thức | Ví dụ | Ghi nhớ |
 |---|---|---|---|
@@ -89,19 +89,6 @@
 | **Câu hỏi quá khứ** | Did + S + V? | Did you **study**? | Sau did dùng V nguyên mẫu. |
 | **Phủ định hiện tại** | S + do / does + not + V | He does not **work**. | Không dùng works sau does not. |
 | **Phủ định quá khứ** | S + did + not + V | I did not **study**. | Không dùng studied sau did not. |
-
-### Bảng 4 — Other (các trường hợp khác)
-
-| Trường hợp | Công thức / dạng | Ví dụ | Lưu ý |
-|---|---|---|---|
-| **Simple Present** | S + V(s/es) | He **works**. | Ngôi thứ ba số ít thường thêm -s/-es. Xem thêm Section 12. |
-| **Simple Past** | S + V2/ed | He **worked**. | Dùng dạng quá khứ. Xem thêm Section 12. |
-| **Present Continuous** | be + V-ing | She is **working**. | V-ing thuộc thì tiếp diễn, không phải Gerund. |
-| **Gerund** | V-ing làm danh từ | **Swimming** is fun. | Cùng hình thức V-ing nhưng chức năng khác với thì tiếp diễn. |
-| **Sau giới từ + danh từ** | Preposition + noun / noun phrase | He goes to work by **car**.<br>She left home without **money**. | Không dùng V-ing vì thành phần theo sau là danh từ. |
-| **To là giới từ** | to + noun / pronoun / noun phrase | I sent a letter to **my father**. | Không phải To-infinitive; phân biệt với to + V ở Bảng 2. |
-
----
 
 ## 3. Verb Functions (VF)
 
@@ -210,11 +197,11 @@
 | Adjective sau To Be | He is handsome. | Adjective làm Complement cho Subject. |
 | Adjective trước noun | He is a handsome man. | Bổ nghĩa cho noun. |
 | Adjective + preposition | I am interested in this lesson.<br>She is proud of her family.<br>He is worried about the exam.<br>I am afraid of snakes. | Học adjective cùng giới từ đi kèm. |
-| Adjective + preposition | I am tired of swimming.<br>She is capable of singing. | Ví dụ thuộc nhóm V-ing, xem Section 2 — Bảng 1. |
-| Khả năng | She is able to dance. | Ví dụ thuộc nhóm To + V, xem Section 2 — Bảng 2. |
-| Đánh giá hành động | It is easy to answer. | Ví dụ thuộc nhóm To + V, xem Section 2 — Bảng 2. |
-| for/of + person | It is good for you to stay home.<br>It is kind of you to help me. | Ví dụ thuộc nhóm To + V, xem Section 2 — Bảng 2; for đánh giá hành động, of nhận xét người. |
-| Enough / Too | He is clever enough to learn quickly.<br>He is too lazy to learn new skills. | Ví dụ thuộc nhóm To + V, xem Section 2 — Bảng 2. |
+| Adjective + preposition | I am tired of swimming.<br>She is capable of singing. | Ví dụ thuộc nhóm V-ing, xem Section 2 — V-ing. |
+| Khả năng | She is able to dance. | Ví dụ thuộc nhóm To + V, xem Section 2 — To + V. |
+| Đánh giá hành động | It is easy to answer. | Ví dụ thuộc nhóm To + V, xem Section 2 — To + V. |
+| for/of + person | It is good for you to stay home.<br>It is kind of you to help me. | Ví dụ thuộc nhóm To + V, xem Section 2 — To + V; for đánh giá hành động, of nhận xét người. |
+| Enough / Too | He is clever enough to learn quickly.<br>He is too lazy to learn new skills. | Ví dụ thuộc nhóm To + V, xem Section 2 — To + V. |
 
 ## 7. Adverbs (ADV) — Trạng từ
 
@@ -287,11 +274,11 @@
 
 | Hình thức | Pattern | Ví dụ / ghi nhớ |
 |---|---|---|
-| Purpose example | I study English to learn new words. | Cấu trúc To + V xem Section 2 — Bảng 2. |
-| Purpose example | They study English in order to go overseas. | Cấu trúc To + V xem Section 2 — Bảng 2. |
-| Purpose examples | We play chess for fun.<br>I use this room for doing homework. | Quy tắc dạng động từ xem Section 2 — Bảng 1. |
-| Negative purpose | I took another route not to see her.<br>I got up early not to miss the plane. | Cấu trúc To + V xem Section 2 — Bảng 2. |
-| Negative purpose | I studied hard in order not to fail an exam. | Cấu trúc To + V xem Section 2 — Bảng 2. |
+| Purpose example | I study English to learn new words. | Cấu trúc To + V xem Section 2 — To + V. |
+| Purpose example | They study English in order to go overseas. | Cấu trúc To + V xem Section 2 — To + V. |
+| Purpose examples | We play chess for fun.<br>I use this room for doing homework. | Quy tắc dạng động từ xem Section 2 — V-ing. |
+| Negative purpose | I took another route not to see her.<br>I got up early not to miss the plane. | Cấu trúc To + V xem Section 2 — To + V. |
+| Negative purpose | I studied hard in order not to fail an exam. | Cấu trúc To + V xem Section 2 — To + V. |
 | Purpose clause | so that / in order that + S + modal + V | I left early so that I shouldn't be late.<br>I cancelled my trip in order that I may stay home. |
 | Purpose clause (mẫu trong giáo trình) | that + S + modal + V | I study English so that I can go overseas. |
 
@@ -375,10 +362,10 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 |---|---|---|
 | Place | in, on, at, under, behind, between, among, next to, in front of | noun / pronoun / noun phrase |
 | Time | at, on, in, since, before, after, by, for, until, within, during | noun / time phrase |
-| Manner / means | by, on, with, without | noun / pronoun; cấu trúc với hành động xem Section 2 — Bảng 1 |
+| Manner / means | by, on, with, without | noun / pronoun; cấu trúc với hành động xem Section 2 — V-ing |
 | Reason | due to, because of, thanks to, owing to | noun / noun phrase |
-| Adjective combinations | interested in, worried about, proud of, afraid of, similar to, tired of, capable of | noun / pronoun; ví dụ hành động xem Section 2 — Bảng 1 |
-| **Cấu trúc cần nhớ** | Preposition giới thiệu object | Object có thể là noun, pronoun, noun phrase hoặc Gerund (xem Section 2 — Bảng 1). |
+| Adjective combinations | interested in, worried about, proud of, afraid of, similar to, tired of, capable of | noun / pronoun; ví dụ hành động xem Section 2 — V-ing |
+| **Cấu trúc cần nhớ** | Preposition giới thiệu object | Object có thể là noun, pronoun, noun phrase hoặc Gerund (xem Section 2 — V-ing). |
 
 ### 13.2 Conjunctions — liên từ nối ý
 
