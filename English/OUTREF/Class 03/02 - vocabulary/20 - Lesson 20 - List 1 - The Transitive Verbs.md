@@ -24,6 +24,27 @@ tags: [english, outref, class-03, vocabulary, lesson-20, transitive-verbs]
 - [[#LESSON 04-2000|LESSON 04-2000]]
 - [[#LESSON 02-3000|LESSON 02-3000]]
 
+## BỔ SUNG TỪ LESSON 08 — PHRASAL VERBS
+
+> Các mục dưới đây được bổ sung từ List 1 — Transitive Verbs (Lesson 08, trang 30). Chỉ thêm các cụm chưa có mục từ/cụm từ tương ứng trong danh sách Lesson 20; không thêm các mục đã có cùng động từ/cụm từ như `call up` nếu đã có động từ gốc hay mục liên quan.
+
+| Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
+|---|---|---|---|---|---|---|
+| to come across | /tə kʌm əˈkrɔːs/ | v. phr. | tình cờ gặp; bắt gặp | I came across an old friend yesterday. | /aɪ keɪm əˈkrɔːs ən oʊld frend ˈjestərdeɪ/ | Hôm qua tôi tình cờ gặp một người bạn cũ. |
+| to feel like (+ gerund) | /tə fiːl laɪk/ | v. phr. | cảm thấy muốn; thích làm gì | I feel like going for a walk. | /aɪ fiːl laɪk ˈɡoʊɪŋ fər ə wɔːk/ | Tôi cảm thấy muốn đi dạo. |
+| to find out | /tə faɪnd aʊt/ | v. phr. | tìm ra; khám phá | We need to find out the truth. | /wi niːd tə faɪnd aʊt ðə truːθ/ | Chúng ta cần tìm ra sự thật. |
+| to give away | /tə ɡɪv əˈweɪ/ | v. phr. | cho đi; tặng; phân phát | She gave away her old clothes. | /ʃi ɡeɪv əˈweɪ hər oʊld kloʊðz/ | Cô ấy đem tặng quần áo cũ. |
+| to go for | /tə ɡoʊ fɔːr/ | v. phr. | thích; chọn | I will go for the blue shirt. | /aɪ wɪl ɡoʊ fɔːr ðə bluː ʃɝːt/ | Tôi sẽ chọn chiếc áo sơ mi màu xanh. |
+| to go on (+ gerund) | /tə ɡoʊ ɑːn/ | v. phr. | tiếp tục làm gì | He went on talking. | /hi went ɑːn ˈtɔːkɪŋ/ | Anh ấy tiếp tục nói. |
+| to hand in | /tə hænd ɪn/ | v. phr. | nộp | Please hand in your homework tomorrow. | /pliːz hænd ɪn jʊr ˈhoʊmˌwɝːk təˈmɑːroʊ/ | Vui lòng nộp bài tập về nhà vào ngày mai. |
+| to head for | /tə hed fɔːr/ | v. phr. | đi về phía; hướng đến | We headed for the station. | /wi ˈhedɪd fɔːr ðə ˈsteɪʃən/ | Chúng tôi đi về phía nhà ga. |
+| to pay for | /tə peɪ fɔːr/ | v. phr. | trả tiền cho | I paid for the meal. | /aɪ peɪd fɔːr ðə miːl/ | Tôi đã trả tiền cho bữa ăn. |
+| to pick out | /tə pɪk aʊt/ | v. phr. | chọn ra | She picked out a beautiful dress. | /ʃi pɪkt aʊt ə ˈbjuːtəfəl dres/ | Cô ấy chọn ra một chiếc váy đẹp. |
+| to pick up | /tə pɪk ʌp/ | v. phr. | nhặt lên; đón; học được | I will pick you up at six. | /aɪ wɪl pɪk ju ʌp æt sɪks/ | Tôi sẽ đón bạn lúc sáu giờ. |
+| to plug in | /tə plʌɡ ɪn/ | v. phr. | cắm điện; kết nối phích cắm | Plug in the computer before turning it on. | /plʌɡ ɪn ðə kəmˈpjuːtər bɪˈfɔːr ˈtɝːnɪŋ ɪt ɑːn/ | Hãy cắm điện máy tính trước khi bật. |
+| to run into | /tə rʌn ˈɪntuː/ | v. phr. | tình cờ gặp; gặp phải | I ran into my teacher at the mall. | /aɪ ræn ˈɪntuː maɪ ˈtiːtʃər æt ðə mɔːl/ | Tôi tình cờ gặp giáo viên ở trung tâm thương mại. |
+| to stand for | /tə stænd fɔːr/ | v. phr. | viết tắt cho; đại diện cho | “OUTEREF” stands for “Outerspace Reflex American English.” | /ˈaʊtərɛf stændz fɔːr ˈaʊtərˌspeɪs ˈriːfleks əˈmerɪkən ˈɪŋɡlɪʃ/ | “OUTEREF” là chữ viết tắt của “Outerspace Reflex American English”. |
+
 ## LESSON 03-1000
 
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
