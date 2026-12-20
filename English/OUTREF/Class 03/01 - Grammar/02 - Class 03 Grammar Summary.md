@@ -392,6 +392,7 @@ Bảng ghi chú ngắn để gợi nhớ mục đích của từng chủ đề �
 | 1 | To Be | Dùng để mô tả trạng thái, đặc điểm, danh tính hoặc vị trí của chủ ngữ; đồng thời tạo câu khẳng định, phủ định và nghi vấn. | Class 03 | [Lesson 07 — To Be](../00%20-%20lesson/07%20-%20Lesson%2007%20-%20To%20Be.md) |
 | 2 | Descriptive Formula | Ghi nhớ cách phát triển câu mô tả người/vật bằng tính từ, trạng từ chỉ mức độ, chi tiết hành động và liên từ. | Class 03 | [Lesson 10 — Adjectives](../00%20-%20lesson/10%20-%20Lesson%2010%20-%20Adjectives.md); [Lesson 12 — Descriptive Formula](../00%20-%20lesson/12%20-%20Lesson%2012%20-%20Descriptive%20Formula.md) |
 | 3 | Job / School | Ghi nhớ cách giới thiệu nghề nghiệp, ngành học, quá trình học tập, công việc và trách nhiệm. | Class 03 | [Lesson 14 — Talking About Your Job or School](../00%20-%20lesson/14%20-%20Lesson%2014%20-%20Talking%20About%20Your%20Job%20or%20School.md) |
+| 4 | Phrasal Verbs | Ghi nhớ các cụm động từ theo nhóm 2 từ/3 từ; phân biệt cụm có tân ngữ, không có tân ngữ và cách dùng tách được/không tách được. | Class 03 | Section 10 — Phrasal Verbs |
 
 ## 15. Grammar Terminology — Bảng thuật ngữ
 
