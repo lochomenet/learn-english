@@ -30,7 +30,8 @@ Danh mục từ vựng theo từng Lesson. Chỉ tạo note khi bài học có d
 | 15 | [[15 - Lesson 15|15 - What Did You Do Yesterday]] |
 | 16 | [[16 - Lesson 16|16 - The Simple Future Tense]] |
 | 19 | [[19 - Lesson 19 - The Noun List|19 - The Noun List]] |
-| 20 | [[20 - Lesson 20 - List 1 - The Transitive Verbs|20 - List 1 - The Transitive Verbs]] |
+| 20 | [[20 - Lesson 20 - List 1 - The Transitive Verbs|20 - List 1 - The Transitive Verbs]]
+| 21 | [[21 - Lesson 21 - List 2 - The Intransitive Verbs|21 - List 2 - The Intransitive Verbs]] |
 
 ## Quy tắc thêm từ
 
