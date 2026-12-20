@@ -393,6 +393,10 @@ Bảng ghi chú ngắn để gợi nhớ mục đích của từng chủ đề �
 | 2 | Descriptive Formula | Ghi nhớ cách phát triển câu mô tả người/vật bằng tính từ, trạng từ chỉ mức độ, chi tiết hành động và liên từ. | Class 03 | [Lesson 10 — Adjectives](../00%20-%20lesson/10%20-%20Lesson%2010%20-%20Adjectives.md); [Lesson 12 — Descriptive Formula](../00%20-%20lesson/12%20-%20Lesson%2012%20-%20Descriptive%20Formula.md) |
 | 3 | Job / School | Ghi nhớ cách giới thiệu nghề nghiệp, ngành học, quá trình học tập, công việc và trách nhiệm. | Class 03 | [Lesson 14 — Talking About Your Job or School](../00%20-%20lesson/14%20-%20Lesson%2014%20-%20Talking%20About%20Your%20Job%20or%20School.md) |
 | 4 | Phrasal Verbs | Ghi nhớ các cụm động từ theo nhóm 2 từ/3 từ; phân biệt cụm có tân ngữ, không có tân ngữ và cách dùng tách được/không tách được. | Class 03 | Section 10 — Phrasal Verbs |
+| 5 | Simple Present | Ghi nhớ cách diễn đạt thói quen, sự thật và trạng thái hiện tại; nắm công thức khẳng định, phủ định, nghi vấn và dấu hiệu thời gian. | Class 03 | Section 11.1 — Tense Overview |
+| 6 | Simple Past | Ghi nhớ cách diễn đạt hành động đã xảy ra trong quá khứ; nắm V2/ed, did/did not và dấu hiệu thời gian. | Class 03 | Section 11.1 — Tense Overview |
+| 7 | Simple Future | Ghi nhớ cách diễn đạt hành động tương lai với will; nắm công thức khẳng định, phủ định, nghi vấn và cách dùng Present Simple trong mệnh đề thời gian/điều kiện. | Class 03 | Section 11.1, 11.4 — Tense Overview / Simple Future |
+| 8 | Verb Changes | Ghi nhớ quy tắc biến đổi động từ khi thêm -ed và ba cách phát âm -ed: /t/, /d/, /ɪd/. | Class 03 | Section 11.2–11.3 — Past Simple Verb Changes |
 
 ## 15. Grammar Terminology — Bảng thuật ngữ
 
