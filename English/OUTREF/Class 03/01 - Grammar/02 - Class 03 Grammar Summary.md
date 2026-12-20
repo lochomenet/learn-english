@@ -406,7 +406,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | 8 | so...that | Nêu kết quả | The food was so delicious that everybody ate a lot. |
 | 9 | **Question / frame** | **How is + person/thing?** | **How is your teacher? — My teacher is very careful, clever but too strict.** |
 
-### 13.2 Job / School — Lesson 14
+### 14.3 Job / School — Lesson 14
 
 | STT | Chủ đề | Mẫu câu / từ khóa |
 |---:|---|---|
