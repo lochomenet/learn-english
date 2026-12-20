@@ -15,9 +15,9 @@
 | 9 | [Result Structures — So...that & Such...that](#9-result-structures--sothat--suchthat) |
 | 10 | [Phrasal Verbs](#10-phrasal-verbs) |
 | 11 | [Tenses và Verb Changes](#11-tenses-và-verb-changes) |
-| 12 | [Prepositions và Conjunctions](#12-prepositions-và-conjunctions) |
-| 14 | [Quick Reference Index](#14-quick-reference-index) |
-| 15 | [Grammar Terminology — Bảng thuật ngữ](#15-grammar-terminology--bảng-thuật-ngữ) |
+| 10 | [Prepositions và Conjunctions](#10-prepositions-và-conjunctions) |
+| 12 | [Quick Reference Index](#12-quick-reference-index) |
+| 13 | [Grammar Terminology — Bảng thuật ngữ](#13-grammar-terminology--bảng-thuật-ngữ) |
 
 
 ---
@@ -308,56 +308,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 
 **Phân biệt:** **so** bổ nghĩa cho adjective/adverb; **such** đi với noun phrase. Với danh từ đếm được số ít, thường dùng **such a/an + adjective + noun**.
 
-## 10. Phrasal Verbs
-
-| STT | Nhóm | Pattern / ví dụ | Nghĩa / ghi nhớ |
-|---:|---|---|---|
-| 1 | Transitive 2-word verbs | I gave away my old books.<br>I picked up my sister after work.<br>I put off the meeting until Friday. | Có object; một số cụm có thể tách |
-| 2 | Intransitive 2-word verbs | My sister dresses up for the party.<br>He fell behind his classmates.<br>They gave up after several attempts. | Không có Direct Object trong cách phân loại của lesson |
-| 3 | 3-word verbs | I catch up with my classmates.<br>I brush up on my grammar before the test.<br>She keeps up with the latest news. | Học cả cụm và giới từ/particle đi kèm |
-| 4 | **Tách được — separable** | Verb + particle + noun / Verb + noun + particle / Verb + pronoun + particle | I check over my homework.<br>I check my homework over.<br>I check it over. |
-| 5 | **Không tự suy rộng** | Khả năng tách tùy từng phrasal verb | Học theo từng cụm cụ thể trong lesson. |
-
-## 11. Tenses và Verb Changes
-
-### 11.1 Tense overview
-
-| STT | Tense | Affirmative | Negative | Question | Time cues |
-|---:|---|---|---|---|---|
-| 1 | Simple Present | S + V(s/es) | S + do/does not + V | Do/Does + S + V? | every day, usually, often |
-| 2 | Simple Past | S + V2/ed | S + did not + V | Did + S + V? | yesterday, last week, ago |
-| 3 | Simple Future | S + will + V | S + will not (won't) + V | Will + S + V? | tomorrow, next week |
-
-### 11.2 Past Simple — quy tắc viết -ed
-
-| STT | Trường hợp | Quy tắc | Ví dụ |
-|---:|---|---|---|
-| 1 | Kết thúc bằng e | + d | I danced yesterday. |
-| 2 | Phụ âm + y | y → ied | I studied English last night. |
-| 3 | Nguyên âm + y | + ed | The children played outside. |
-| 4 | Một nguyên âm + một phụ âm (mẫu phù hợp) | Gấp đôi phụ âm + ed | The driver stopped the car. |
-| 5 | Hai âm tiết, nhấn âm cuối theo mẫu lesson | Gấp đôi phụ âm + ed | She admitted her mistake. |
-| 6 | Hai âm tiết, nhấn âm đầu theo mẫu lesson | + ed | I visited my aunt last week. |
-
-### 11.3 Pronunciation of -ed
-
-| STT | Phát âm | Khi nào | Ví dụ trong lesson |
-|---:|---|---|---|
-| 1 | /t/ | Sau âm vô thanh | I crossed the road.<br>She fixed the bicycle.<br>He washed the dishes. |
-| 2 | /d/ | Sau âm hữu thanh | Someone robbed the shop.<br>I cleaned my room.<br>She loved the film. |
-| 3 | /ɪd/ | Sau /t/ hoặc /d/ | I wanted a new book.<br>We visited our grandparents.<br>She needed some help. |
-
-### 11.4 Simple Future — will
-
-| STT | Hình thức | Công thức | Ví dụ |
-|---:|---|---|---|
-| 1 | Affirmative | S + will + V | I will see him tomorrow. |
-| 2 | Negative | S + will not (won't) + V | I won't see him tomorrow. |
-| 3 | Interrogative | Will + S + V? | Will you see him tomorrow? |
-| 4 | Interro-negative | Won't + S + V? | Won't you see him tomorrow? |
-| 5 | **Future + time / condition clauses — Lesson 16** | Sau when, before, after, while, whenever, as soon as, once, until/till, as long as, if, unless: dùng **Present Simple** trong mệnh đề thời gian/điều kiện theo mẫu lesson. | I will call you when I arrive. |
-
-## 12. Prepositions và Conjunctions
+## 10. Prepositions và Conjunctions
 
 ### 12.1 Prepositions — giới từ đi với object
 
@@ -383,7 +334,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | 7 | Điều kiện | if, unless, as long as | conjunction + S + V |
 | 8 | **Ghi nhớ** | Conjunction có thể nối **2 words, 2 phrases hoặc 2 clauses**. | Một clause có hình thức một Correct Sentence (CS) theo cách trình bày trong lesson. |
 
-## 14. Quick Reference Index
+## 12. Quick Reference Index
 
 Bảng ghi chú ngắn để gợi nhớ mục đích của từng chủ đề đã học; không lặp lại nội dung bài học chi tiết.
 
@@ -392,13 +343,13 @@ Bảng ghi chú ngắn để gợi nhớ mục đích của từng chủ đề �
 | 1 | To Be | Dùng để mô tả trạng thái, đặc điểm, danh tính hoặc vị trí của chủ ngữ; đồng thời tạo câu khẳng định, phủ định và nghi vấn. | Class 03 | [Lesson 07 — To Be](../00%20-%20lesson/07%20-%20Lesson%2007%20-%20To%20Be.md) |
 | 2 | Descriptive Formula | Ghi nhớ cách phát triển câu mô tả người/vật bằng tính từ, trạng từ chỉ mức độ, chi tiết hành động và liên từ. | Class 03 | [Lesson 10 — Adjectives](../00%20-%20lesson/10%20-%20Lesson%2010%20-%20Adjectives.md); [Lesson 12 — Descriptive Formula](../00%20-%20lesson/12%20-%20Lesson%2012%20-%20Descriptive%20Formula.md) |
 | 3 | Job / School | Ghi nhớ cách giới thiệu nghề nghiệp, ngành học, quá trình học tập, công việc và trách nhiệm. | Class 03 | [Lesson 14 — Talking About Your Job or School](../00%20-%20lesson/14%20-%20Lesson%2014%20-%20Talking%20About%20Your%20Job%20or%20School.md) |
-| 4 | Phrasal Verbs | Ghi nhớ các cụm động từ theo nhóm 2 từ/3 từ; phân biệt cụm có tân ngữ, không có tân ngữ và cách dùng tách được/không tách được. | Class 03 | Section 10 — Phrasal Verbs |
-| 5 | Simple Present | Ghi nhớ cách diễn đạt thói quen, sự thật và trạng thái hiện tại; nắm công thức khẳng định, phủ định, nghi vấn và dấu hiệu thời gian. | Class 03 | Section 11.1 — Tense Overview |
-| 6 | Simple Past | Ghi nhớ cách diễn đạt hành động đã xảy ra trong quá khứ; nắm V2/ed, did/did not và dấu hiệu thời gian. | Class 03 | Section 11.1 — Tense Overview |
-| 7 | Simple Future | Ghi nhớ cách diễn đạt hành động tương lai với will; nắm công thức khẳng định, phủ định, nghi vấn và cách dùng Present Simple trong mệnh đề thời gian/điều kiện. | Class 03 | Section 11.1, 11.4 — Tense Overview / Simple Future |
-| 8 | Verb Changes | Ghi nhớ quy tắc biến đổi động từ khi thêm -ed và ba cách phát âm -ed: /t/, /d/, /ɪd/. | Class 03 | Section 11.2–11.3 — Past Simple Verb Changes |
+| 4 | Phrasal Verbs | Ghi nhớ các cụm động từ theo nhóm 2 từ/3 từ; phân biệt cụm có tân ngữ, không có tân ngữ và cách dùng tách được/không tách được. | Class 03 | Quick Reference — Phrasal Verbs |
+| 5 | Simple Present | Ghi nhớ cách diễn đạt thói quen, sự thật và trạng thái hiện tại; nắm công thức khẳng định, phủ định, nghi vấn và dấu hiệu thời gian. | Class 03 | Quick Reference — Tenses |
+| 6 | Simple Past | Ghi nhớ cách diễn đạt hành động đã xảy ra trong quá khứ; nắm V2/ed, did/did not và dấu hiệu thời gian. | Class 03 | Quick Reference — Tenses |
+| 7 | Simple Future | Ghi nhớ cách diễn đạt hành động tương lai với will; nắm công thức khẳng định, phủ định, nghi vấn và cách dùng Present Simple trong mệnh đề thời gian/điều kiện. | Class 03 | Quick Reference — Simple Future |
+| 8 | Verb Changes | Ghi nhớ quy tắc biến đổi động từ khi thêm -ed và ba cách phát âm -ed: /t/, /d/, /ɪd/. | Class 03 | Quick Reference — Verb Changes |
 
-## 15. Grammar Terminology — Bảng thuật ngữ
+## 13. Grammar Terminology — Bảng thuật ngữ
 
 Bảng tổng hợp các thuật ngữ và ký hiệu được sử dụng trong Class 03. Cột **Nhóm kiến thức** giúp tra cứu thuật ngữ theo chủ đề; cột **Viết tắt / Ký hiệu** ghi dạng rút gọn nếu có.
 
