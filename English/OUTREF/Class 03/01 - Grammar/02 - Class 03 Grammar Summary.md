@@ -137,9 +137,9 @@
 
 
 
-## 6. Adverb Patterns — HOW, WHERE, WHEN, WHY, PURPOSE
+## 5. Adverb Patterns — HOW, WHERE, WHEN, WHY, PURPOSE
 
-### 6.1 HOW — Manner (cách thức)
+### 5.1 HOW — Manner (cách thức)
 
 | Nhóm cấu trúc | Pattern | Cách dùng | Ví dụ |
 |---|---|---|---|
@@ -149,7 +149,7 @@
 | Công cụ / cách thức | with + noun | Công cụ hoặc cách thực hiện | I write with a pen.<br>She sings with all her heart. |
 | Phương pháp / không làm | by + V-ing / without + V-ing | Dùng **by + V-ing** để nói cách thực hiện một việc; dùng **without + V-ing** để nói làm việc gì mà không thực hiện hành động khác. Sau giới từ, động từ dùng dạng V-ing. | I learn English by studying hard.<br>I save money by not going out.<br>He answered without thinking. |
 
-### 6.2 WHERE — Place (nơi chốn)
+### 5.2 WHERE — Place (nơi chốn)
 
 | Nhóm | Prepositions / patterns | Ví dụ |
 |---|---|---|
@@ -161,7 +161,7 @@
 | Hướng / nguồn / đường đi | to, from, along | I go to school every morning.<br>She walked from home.<br>We walked along the street. |
 | Adverb clause of place | where + S + V; wherever + S + V | I know where he works.<br>She follows him wherever he goes. |
 
-### 6.3 WHEN — Time (thời gian)
+### 5.3 WHEN — Time (thời gian)
 
 | Preposition / pattern | Dùng với | Ví dụ / ghi nhớ |
 |---|---|---|
@@ -179,7 +179,7 @@
 | Adverb clause of time | when, whenever, before, after, once + clause | I will call him when he comes back.<br>I visit her whenever she has free time.<br>I eat breakfast before I go to school.<br>I relax after I finish my work.<br>I will tell you once I know him. |
 | **Ghi nhớ — Lesson 04** | Cụm có **every, last, this, next** | I practise English every week.<br>I studied last night.<br>I have several tests this month.<br>We will travel next week.<br>**Ghi nhớ:** Không thêm at/on/in trước các cụm có every, last, this, next theo mẫu Lesson 04. |
 
-### 6.4 WHY — Reason (lý do)
+### 5.4 WHY — Reason (lý do)
 
 | Hình thức | Pattern | Ví dụ |
 |---|---|---|
@@ -190,7 +190,7 @@
 | Reason clause | because / since / as / for + S + V | I stayed home because it rained.<br>She walked because she had no money. |
 | Reason clause | now that + S + V | Now that I have a new car, I can drive to work. |
 
-### 6.5 WHAT...FOR? — Purpose (mục đích)
+### 5.5 WHAT...FOR? — Purpose (mục đích)
 
 | Hình thức | Pattern | Ví dụ / ghi nhớ |
 |---|---|---|
