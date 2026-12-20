@@ -32,63 +32,61 @@
 | **1b** | **eNF1 — Adj + N**<br>(từ bổ nghĩa + N) | <span style="color:#22D3EE"><strong>A nice girl</strong></span> follows me.<br><span style="color:#22D3EE"><strong>Which man</strong></span> works? | I see <span style="color:#22D3EE"><strong>a nice girl</strong></span>.<br>I agree with <span style="color:#22D3EE"><strong>a nice girl</strong></span>.<br><span style="color:#22D3EE"><strong>Which man</strong></span> do you see? | My niece is <span style="color:#22D3EE"><strong>a nice girl</strong></span>.<br><span style="color:#22D3EE"><strong>Which man</strong></span> is that? |
 | **2** | **NF2 — Pronoun** | <span style="color:#22D3EE"><strong>She</strong></span> makes a cake. | You hate <span style="color:#22D3EE"><strong>her</strong></span>.<br>He thinks of <span style="color:#22D3EE"><strong>her</strong></span>. | It's <span style="color:#22D3EE"><strong>hers</strong></span>. |
 | **3** | **NF3 — Gerund (V-ing)** | <span style="color:#22D3EE"><strong>Swimming</strong></span> is good. | I like <span style="color:#22D3EE"><strong>swimming</strong></span>.<br>I exercise by <span style="color:#22D3EE"><strong>swimming</strong></span>. | My hobby is <span style="color:#22D3EE"><strong>swimming</strong></span>. |
-| **Ghi nhớ** | **NF** | NF có thể là danh từ/cụm danh từ, đại từ hoặc danh động từ. | Nhận diện NF theo vai trò trong câu. | **Nhìn toàn bộ cụm eNF1**, không chỉ danh từ chính. |
 
 ### 1.2 Nhận diện SOC qua câu hỏi
 
-| Vai trò | Cách nhận diện | Ví dụ từ lesson |
-|---|---|---|
-| **Subject (S)** | NF đứng ở vị trí chủ ngữ; câu hỏi có thể hỏi trực tiếp vào chủ ngữ. | <span style="color:#22D3EE"><strong>Which teacher</strong></span> eats dinner?<br><span style="color:#22D3EE"><strong>Which woman</strong></span> looks at me? |
-| **Object (O)** | NF đứng sau động từ; khi hỏi tân ngữ, cụm hỏi được đưa lên đầu câu. | I like <span style="color:#22D3EE"><strong>which teacher</strong></span> → <span style="color:#22D3EE"><strong>Which teacher</strong></span> do I like? |
-| **Complement (C)** | NF đứng sau To Be để bổ nghĩa hoặc định danh Subject. | He is <span style="color:#22D3EE"><strong>whose son</strong></span> → <span style="color:#22D3EE"><strong>Whose son</strong></span> is he?<br>This is <span style="color:#22D3EE"><strong>what university</strong></span> → <span style="color:#22D3EE"><strong>What university</strong></span> is this? |
-| **Object of preposition** | NF đứng ngay sau giới từ (with, to, at...). Đây là vị trí object của giới từ, không phải vai trò SOC thứ tư. | I go with <span style="color:#22D3EE"><strong>whose teacher</strong></span> → <span style="color:#22D3EE"><strong>Whose teacher</strong></span> do I go with? |
-| **Ghi nhớ** | Ba vai trò NF trong câu là **Subject – Object – Complement (SOC)**. | Nguồn: Lesson 01 — *Where? / Place*; Lesson 02 — *3 Verb Functions*, mục Noun Function và SOC. |
+| STT | Vai trò | Cách nhận diện | Ví dụ từ lesson |
+|---:|---|---|---|
+| 1 | **Subject (S)** | NF đứng ở vị trí chủ ngữ; câu hỏi có thể hỏi trực tiếp vào chủ ngữ. | <span style="color:#22D3EE"><strong>Which teacher</strong></span> eats dinner?<br><span style="color:#22D3EE"><strong>Which woman</strong></span> looks at me? |
+| 2 | **Object (O)** | NF đứng sau động từ; khi hỏi tân ngữ, cụm hỏi được đưa lên đầu câu. | I like <span style="color:#22D3EE"><strong>which teacher</strong></span> → <span style="color:#22D3EE"><strong>Which teacher</strong></span> do I like? |
+| 3 | **Complement (C)** | NF đứng sau To Be để bổ nghĩa hoặc định danh Subject. | He is <span style="color:#22D3EE"><strong>whose son</strong></span> → <span style="color:#22D3EE"><strong>Whose son</strong></span> is he?<br>This is <span style="color:#22D3EE"><strong>what university</strong></span> → <span style="color:#22D3EE"><strong>What university</strong></span> is this? |
+| 4 | **Object of preposition** | NF đứng ngay sau giới từ (with, to, at...). Đây là vị trí object của giới từ, không phải vai trò SOC thứ tư. | I go with <span style="color:#22D3EE"><strong>whose teacher</strong></span> → <span style="color:#22D3EE"><strong>Whose teacher</strong></span> do I go with? |
 
 ## 2. Verb Forms — Chọn dạng động từ
 
 ### V-ing
 
-| Nhóm | Công thức | Ví dụ | Ghi nhớ |
-|---|---|---|---|
-| **V-ing làm Subject (S)** | V-ing + Verb | **Swimming** is good. | V-ing đóng vai trò danh từ (Gerund / NF3). |
-| **V-ing làm Object (O)** | Verb + V-ing | I like **swimming**. | Học theo động từ đi trước và ví dụ trong lesson. |
-| **V-ing làm Complement (C)** | S + be + Gerund (V-ing) | My hobby is **swimming**. | V-ing làm bổ ngữ cho Subject. |
-| **Sau giới từ** | Preposition + V-ing | I improve my English by **studying** hard.<br>He answered without **thinking**.<br>I pay you for **working**. | Nếu object của giới từ là một hành động, dùng V-ing. |
-| **Phủ định sau giới từ** | Preposition + not + V-ing | I save money by not **eating** out.<br>I do not pay you for not **working**. | not đứng trước V-ing. |
-| **Sau Adjective + Preposition** | adjective + preposition + V-ing | I am tired of **swimming**.<br>She is capable of **singing**. | Học cả adjective và giới từ đi kèm. |
-| **Sau cụm động từ** | feel like + V-ing | I feel like **dancing**. | Học nguyên cụm. |
-| **Sau cụm động từ** | go on / keep on + V-ing | He went on **working**.<br>She keeps on **studying**. | Học nguyên cụm. |
-| **Sau cụm động từ** | put off + V-ing | I put off **studying** until tomorrow. | Học nguyên cụm. |
-| **Sau cụm động từ** | do without + V-ing | We can do without **working** overtime today. | Học nguyên cụm. |
+| STT | Nhóm | Công thức | Ví dụ | Ghi nhớ |
+|---:|---|---|---|---|
+| 1 | **V-ing làm Subject (S)** | V-ing + Verb | **Swimming** is good. | V-ing đóng vai trò danh từ (Gerund / NF3). |
+| 2 | **V-ing làm Object (O)** | Verb + V-ing | I like **swimming**. | Học theo động từ đi trước và ví dụ trong lesson. |
+| 3 | **V-ing làm Complement (C)** | S + be + Gerund (V-ing) | My hobby is **swimming**. | V-ing làm bổ ngữ cho Subject. |
+| 4 | **Sau giới từ** | Preposition + V-ing | I improve my English by **studying** hard.<br>He answered without **thinking**.<br>I pay you for **working**. | Nếu object của giới từ là một hành động, dùng V-ing. |
+| 5 | **Phủ định sau giới từ** | Preposition + not + V-ing | I save money by not **eating** out.<br>I do not pay you for not **working**. | not đứng trước V-ing. |
+| 6 | **Sau Adjective + Preposition** | adjective + preposition + V-ing | I am tired of **swimming**.<br>She is capable of **singing**. | Học cả adjective và giới từ đi kèm. |
+| 7 | **Sau cụm động từ** | feel like + V-ing | I feel like **dancing**. | Học nguyên cụm. |
+| 8 | **Sau cụm động từ** | go on / keep on + V-ing | He went on **working**.<br>She keeps on **studying**. | Học nguyên cụm. |
+| 9 | **Sau cụm động từ** | put off + V-ing | I put off **studying** until tomorrow. | Học nguyên cụm. |
+| 10 | **Sau cụm động từ** | do without + V-ing | We can do without **working** overtime today. | Học nguyên cụm. |
 
 ### To + V
 
-| Nhóm | Công thức | Ví dụ | Ghi nhớ |
-|---|---|---|---|
-| **To-infinitive** | to + V | I go to school to **learn** English. | Sau dấu hiệu To-infinitive dùng V nguyên mẫu. |
-| **Mục đích** | in order to + V | They study English in order to **go** overseas. | Diễn tả mục đích. |
-| **Mục đích phủ định** | not to + V | I got up early not to **miss** the plane. | not đứng trước to. |
-| **Mục đích phủ định** | in order not to + V | I closed my door in order not to **meet** him. | not đứng giữa in order và to. |
-| **Sau Adjective** | adjective + to + V | It is easy to **answer** this question. | Dùng để đánh giá hành động. |
-| **Đánh giá hành động đối với ai** | It is + adjective + for + person + to + V | It is good for you to **stay** home today. | for + người được đánh giá. |
-| **Nhận xét tính cách / hành vi** | It is + adjective + of + person + to + V | It is kind of you to **help** me. | of + người được nhận xét. |
-| **Đủ mức độ** | adjective + enough + to + V | He is clever enough to **learn** quickly. | enough = đủ để. |
-| **Quá mức** | too + adjective + to + V | He is too lazy to **learn** new skills. | too = quá ... đến mức không thể. |
-| **Khả năng** | be able to + V | She is able to **dance** beautifully. | Sau able to dùng V nguyên mẫu. |
+| STT | Nhóm | Công thức | Ví dụ | Ghi nhớ |
+|---:|---|---|---|---|
+| 1 | **To-infinitive** | to + V | I go to school to **learn** English. | Sau dấu hiệu To-infinitive dùng V nguyên mẫu. |
+| 2 | **Mục đích** | in order to + V | They study English in order to **go** overseas. | Diễn tả mục đích. |
+| 3 | **Mục đích phủ định** | not to + V | I got up early not to **miss** the plane. | not đứng trước to. |
+| 4 | **Mục đích phủ định** | in order not to + V | I closed my door in order not to **meet** him. | not đứng giữa in order và to. |
+| 5 | **Sau Adjective** | adjective + to + V | It is easy to **answer** this question. | Dùng để đánh giá hành động. |
+| 6 | **Đánh giá hành động đối với ai** | It is + adjective + for + person + to + V | It is good for you to **stay** home today. | for + người được đánh giá. |
+| 7 | **Nhận xét tính cách / hành vi** | It is + adjective + of + person + to + V | It is kind of you to **help** me. | of + người được nhận xét. |
+| 8 | **Đủ mức độ** | adjective + enough + to + V | He is clever enough to **learn** quickly. | enough = đủ để. |
+| 9 | **Quá mức** | too + adjective + to + V | He is too lazy to **learn** new skills. | too = quá ... đến mức không thể. |
+| 10 | **Khả năng** | be able to + V | She is able to **dance** beautifully. | Sau able to dùng V nguyên mẫu. |
 
-### Bảng 3 — V bare (V nguyên mẫu không to)
+### V bare (V nguyên mẫu không to)
 
-| Nhóm | Công thức | Ví dụ | Ghi nhớ |
-|---|---|---|---|
-| **Modal — khả năng** | can + V | I can **swim**. | Không thêm to hoặc -ing. |
-| **Modal — khả năng trong quá khứ** | could + V | She could **dance** when she was young. | Động từ theo sau ở dạng nguyên mẫu. |
-| **Modal — khả năng / dự đoán** | may / might + V | You may **stay** here.<br>He might **go** home early. | Không thêm to. |
-| **Modal — lời khuyên** | should + V | You should **study** every day. | Không thêm -s/-ed vào động từ chính. |
-| **Modal — tương lai** | will + V | I will **work** tomorrow. | Không thêm to. |
-| **Câu hỏi hiện tại** | Do / Does + S + V? | Does he **work**? | Động từ chính trở về nguyên mẫu. |
-| **Câu hỏi quá khứ** | Did + S + V? | Did you **study**? | Sau did dùng V nguyên mẫu. |
-| **Phủ định hiện tại** | S + do / does + not + V | He does not **work**. | Không dùng works sau does not. |
-| **Phủ định quá khứ** | S + did + not + V | I did not **study**. | Không dùng studied sau did not. |
+| STT | Nhóm | Công thức | Ví dụ | Ghi nhớ |
+|---:|---|---|---|---|
+| 1 | **Modal — khả năng** | can + V | I can **swim**. | Không thêm to hoặc -ing. |
+| 2 | **Modal — khả năng trong quá khứ** | could + V | She could **dance** when she was young. | Động từ theo sau ở dạng nguyên mẫu. |
+| 3 | **Modal — khả năng / dự đoán** | may / might + V | You may **stay** here.<br>He might **go** home early. | Không thêm to. |
+| 4 | **Modal — lời khuyên** | should + V | You should **study** every day. | Không thêm -s/-ed vào động từ chính. |
+| 5 | **Modal — tương lai** | will + V | I will **work** tomorrow. | Không thêm to. |
+| 6 | **Câu hỏi hiện tại** | Do / Does + S + V? | Does he **work**? | Động từ chính trở về nguyên mẫu. |
+| 7 | **Câu hỏi quá khứ** | Did + S + V? | Did you **study**? | Sau did dùng V nguyên mẫu. |
+| 8 | **Phủ định hiện tại** | S + do / does + not + V | He does not **work**. | Không dùng works sau does not. |
+| 9 | **Phủ định quá khứ** | S + did + not + V | I did not **study**. | Không dùng studied sau did not. |
 
 ## 3. Verb Functions (VF)
 
@@ -97,199 +95,198 @@
 | **1** | **VF1** | S + Vi | Intransitive verb — không cần Direct Object | I <span style="color:#22D3EE"><strong>dance</strong></span>. |
 | **2** | **VF2** | S + Vt + DO | Transitive verb — có Direct Object | I <span style="color:#22D3EE"><strong>like</strong></span> music. |
 | **3** | **VF3** | S + Vlk + C | Linking verb — nối Subject với Complement | I <span style="color:#22D3EE"><strong>am</strong></span> a student.<br>She <span style="color:#22D3EE"><strong>looks</strong></span> happy. |
-| **4a** | **VF4a** | S + Vt + DO + to + IO | Ditransitive — DO đứng trước; IO theo sau giới từ **to** | I <span style="color:#22D3EE"><strong>send</strong></span> a letter to my father. |
-| **4b** | **VF4b** | S + Vt + IO + DO | Ditransitive — IO đứng trước DO; không dùng **to** | I <span style="color:#22D3EE"><strong>send</strong></span> my father a letter. |
+| **4a** | **VF4** | S + Vt + DO + to + IO | Ditransitive — DO đứng trước; IO theo sau giới từ **to** | I <span style="color:#22D3EE"><strong>send</strong></span> a letter to my father. |
+| **4b** | **VF4** | S + Vt + IO + DO | Ditransitive — IO đứng trước DO; không dùng **to** | I <span style="color:#22D3EE"><strong>send</strong></span> my father a letter. |
 
 ## 4. Long Sentence (LS)
 
 ### 4.1 LS1 — Mở rộng câu bằng Adverb, Adverb Phrase và Adverb Clause
 
-| Hình thức | **HOW? — Manner** | **WHERE? — Place** | **WHEN? — Time** | **WHY? — Reason** | **WHAT...FOR? — Purpose** |
-|---|---|---|---|---|---|
-| **Câu lõi** | Correct Sentence (CS) | Correct Sentence (CS) | Correct Sentence (CS) | Correct Sentence (CS) | Correct Sentence (CS) |
-| **Adverb**<br>(trạng từ) | I work hard.<br>She sings well.<br>He runs fast.<br>She answered cleverly.<br>They spoke nicely to the guests.<br>He finished the task quickly. | I live here.<br>She works there.<br>They studied overseas.<br>He came back yesterday.<br>The bird flew away.<br>Our team moved ahead. | I will finish this today.<br>I met her yesterday.<br>We will leave tomorrow.<br>I need the answer now.<br>Please try again.<br>The bus will arrive soon. | Không dùng adverb để trả lời WHY theo bảng trong giáo trình. | Không dùng adverb để trả lời WHAT...FOR theo bảng trong giáo trình. |
-| **Adverb Phrase**<br>(cụm trạng từ) | I go to work by car.<br>She goes to school on foot.<br>He writes in English.<br>She sings with all her heart.<br>I work within my abilities.<br>He answered without thinking.<br>She sings like him. | I study at home.<br>The book is on the table.<br>We talked in the living room.<br>The bus stop is by the school.<br>I waited in front of the building.<br>He stood behind me.<br>The cat is under the chair.<br>She lives near the station.<br>The hotel is far from here.<br>He sat next to me.<br>Our office is close to the bank.<br>She stood among her friends.<br>The shop is between two banks.<br>We walked along the river.<br>The children ran around the park. | I read at night.<br>We visit our grandparents on Sunday.<br>My birthday is in June.<br>I practise English every day.<br>We meet every other month.<br>I have an exam this week.<br>We will travel next week.<br>I visited my aunt last week. | The match was cancelled due to the rain.<br>I succeeded owing to my parents' support.<br>We stayed inside because of the heat.<br>I passed the exam thanks to her. | I study English to learn new words.<br>They study English in order to go overseas.<br>We play chess for fun.<br>I use this room for doing homework.<br>I took another route not to see her.<br>I studied hard in order not to fail an exam. |
-| **Adverb Clause**<br>(mệnh đề trạng từ) | Chưa học ở phần này — giáo trình ghi sẽ học ở Level 25. | I know where he works.<br>She follows him wherever he goes. | I will call you when he comes back.<br>I visit her whenever she has free time.<br>I eat breakfast before I go to school.<br>I relax after I finish my work.<br>I will tell you once I know him. | I stayed home because it rained.<br>She walked because she had no money.<br>I apologized, for I had forgotten his name.<br>As I have a lot of money, I can afford a new car.<br>Now that I have a new car, I can drive to work. | I cancelled my trip in order that I may stay home.<br>I left early so that I shouldn't be late.<br>I study English so that I can go overseas. |
+| STT | Hình thức | **HOW? — Manner** | **WHERE? — Place** | **WHEN? — Time** | **WHY? — Reason** | **WHAT...FOR? — Purpose** |
+|---:|---|---|---|---|---|---|
+| 1 | **Câu lõi** | Correct Sentence (CS) | Correct Sentence (CS) | Correct Sentence (CS) | Correct Sentence (CS) | Correct Sentence (CS) |
+| 2 | **Adverb**<br>(trạng từ) | I work hard.<br>She sings well.<br>He runs fast.<br>She answered cleverly.<br>They spoke nicely to the guests.<br>He finished the task quickly. | I live here.<br>She works there.<br>They studied overseas.<br>He came back yesterday.<br>The bird flew away.<br>Our team moved ahead. | I will finish this today.<br>I met her yesterday.<br>We will leave tomorrow.<br>I need the answer now.<br>Please try again.<br>The bus will arrive soon. | Không dùng adverb để trả lời WHY theo bảng trong giáo trình. | Không dùng adverb để trả lời WHAT...FOR theo bảng trong giáo trình. |
+| 3 | **Adverb Phrase**<br>(cụm trạng từ) | I go to work by car.<br>She goes to school on foot.<br>He writes in English.<br>She sings with all her heart.<br>I work within my abilities.<br>He answered without thinking.<br>She sings like him. | I study at home.<br>The book is on the table.<br>We talked in the living room.<br>The bus stop is by the school.<br>I waited in front of the building.<br>He stood behind me.<br>The cat is under the chair.<br>She lives near the station.<br>The hotel is far from here.<br>He sat next to me.<br>Our office is close to the bank.<br>She stood among her friends.<br>The shop is between two banks.<br>We walked along the river.<br>The children ran around the park. | I read at night.<br>We visit our grandparents on Sunday.<br>My birthday is in June.<br>I practise English every day.<br>We meet every other month.<br>I have an exam this week.<br>We will travel next week.<br>I visited my aunt last week. | The match was cancelled due to the rain.<br>I succeeded owing to my parents' support.<br>We stayed inside because of the heat.<br>I passed the exam thanks to her. | I study English to learn new words.<br>They study English in order to go overseas.<br>We play chess for fun.<br>I use this room for doing homework.<br>I took another route not to see her.<br>I studied hard in order not to fail an exam. |
+| 4 | **Adverb Clause**<br>(mệnh đề trạng từ) | Chưa học ở phần này — giáo trình ghi sẽ học ở Level 25. | I know where he works.<br>She follows him wherever he goes. | I will call you when he comes back.<br>I visit her whenever she has free time.<br>I eat breakfast before I go to school.<br>I relax after I finish my work.<br>I will tell you once I know him. | I stayed home because it rained.<br>She walked because she had no money.<br>I apologized, for I had forgotten his name.<br>As I have a lot of money, I can afford a new car.<br>Now that I have a new car, I can drive to work. | I cancelled my trip in order that I may stay home.<br>I left early so that I shouldn't be late.<br>I study English so that I can go overseas. |
 
 ### 4.2 LS2 — Nối hai mệnh đề
 
-| Công thức | Chức năng | Liên từ tiêu biểu | Ví dụ / ghi nhớ |
-|---|---|---|---|
-| Clause + and + Clause | Bổ sung | and | I study and he works. |
-| Clause + but + Clause | Tương phản | but, yet, however, nevertheless | I was tired, but I continued. |
-| Clause + because/since/as + Clause | Nêu lý do | because, since, as, now that | I stayed home because it rained. |
-| Clause + so that + Clause | Nêu mục đích | so that, in order that | I study so that I can improve. |
-| Clause + time conjunction + Clause | Trình tự/thời điểm | when, before, after, while, once, until | I study when I have time. |
-| Clause + condition conjunction + Clause | Điều kiện/nhượng bộ | if, unless, although, even though | I will go if I have time. |
-| **Ghi nhớ** | **Clause** | Một clause trong cách trình bày của giáo trình có dạng một Correct Sentence (CS). | Liên từ có thể nối **words, phrases hoặc clauses**. |
+| STT | Công thức | Chức năng | Liên từ tiêu biểu | Ví dụ / ghi nhớ |
+|---:|---|---|---|---|
+| 1 | Clause + and + Clause | Bổ sung | and | I study and he works. |
+| 2 | Clause + but + Clause | Tương phản | but, yet, however, nevertheless | I was tired, but I continued. |
+| 3 | Clause + because/since/as + Clause | Nêu lý do | because, since, as, now that | I stayed home because it rained. |
+| 4 | Clause + so that + Clause | Nêu mục đích | so that, in order that | I study so that I can improve. |
+| 5 | Clause + time conjunction + Clause | Trình tự/thời điểm | when, before, after, while, once, until | I study when I have time. |
+| 6 | Clause + condition conjunction + Clause | Điều kiện/nhượng bộ | if, unless, although, even though | I will go if I have time. |
 
 ## 5. WH-Question Patterns
 
 ### Bảng 1 — WH và cách đặt câu hỏi
 
-| WH | Thành phần được hỏi | Công thức | VD |
-|---|---|---|---|
-| Who | Subject (S) | Who + V chia theo thì + ...? | Who teaches you French? |
-| Who | Direct Object (DO) | Who + trợ động từ + S + V ...? | Who did you please? |
-| Who | Object of Preposition | Who + trợ động từ + S + V ... + giới từ? | Who would you like to drink beer with? |
-| Who | Complement (C) | Who + To Be + S? | Who is he? |
-| Whom | Object of Preposition | Whom + trợ động từ + S + V ... + giới từ? | Whom did he talk about? |
-| What | Direct Object (DO) | What + trợ động từ + S + V ...? | What did you buy? |
-| What | Complement (C) | What + To Be + S? | What are they? |
-| What + N | Subject (S) | What + N + V chia theo thì + ...? | What architect called you up? |
-| What + N | Direct Object (DO) | What + N + trợ động từ + S + V ...? | What shirt did you buy? |
-| What + N | Object of Preposition | What + N + trợ động từ + S + V ... + giới từ? | What room does he intend to sleep in? |
-| What + N | Complement (C) | What + N + To Be + S? | What university is this? |
-| What kind/sort of + N | Direct Object (DO) | What kind/sort of + N + trợ động từ + S + V ...? | What kind of beer did you drink last night? |
-| Which + N | Subject (S) | Which + N + V chia theo thì + ...? | Which man drinks beer with you today? |
-| Which + N | Direct Object (DO) | Which + N + trợ động từ + S + V ...? | Which nurse does he admire? |
-| Which + N | Object of Preposition | Which + N + trợ động từ + S + V ... + giới từ? | Which house does she want to live in? |
-| Whose + N | Subject (S) | Whose + N + V chia theo thì + ...? | Whose children go to school by bus? |
-| Whose + N | Direct Object (DO) | Whose + N + trợ động từ + S + V ...? | Whose brother did you marry? |
-| Whose + N | Object of Preposition | Whose + N + trợ động từ + S + V ... + giới từ? | Whose teacher do I go with? |
-| Whose + N | Complement (C) | Whose + N + To Be + S? | Whose son is he? |
-| How many + N | Subject (S) | How many + N + V chia theo thì + ...? | How many boys dug a well? |
-| How many + N | Direct Object (DO) | How many + N + trợ động từ + S + V ...? | How many girls do they tease? |
-| How many + N | Object of Preposition | How many + N + trợ động từ + S + V ... + giới từ? | How many pilots did he speak to? |
-| How much + N | Direct Object (DO) | How much + N + trợ động từ + S + V ...? | How much beer did you drink? |
-| How | Complement (C) | How + To Be + S? | How are you? |
-| How | Adverb | How + trợ động từ + S + V ...? | How does she go shopping? |
-| How + adjective | Complement (C) | How + adjective + To Be + S? | How tall is that actor? |
-| How long | Adverb | How long + trợ động từ + S + V ...? | How long does it take you to get there? |
-| How often | Adverb | How often + trợ động từ + S + V ...? | How often does your nephew go dancing? |
-| How soon | Adverb | How soon + trợ động từ + S + V ...? | How soon do you send that letter for me? |
-| Where | Adverb | Where + trợ động từ + S + V ...? | Where does the doctor work? |
-| When | Adverb | When + trợ động từ + S + V ...? | When did the mason build that house? |
-| What time | Adverb | What time + trợ động từ + S + V ...? | What time do you usually get up? |
-| Why | Adverb | Why + trợ động từ + S + V ...? | Why does he always tell a lie? |
-| What ... for | Adverb — Purpose | What + trợ động từ + S + V ... + for? | What do the children often go there for? |
+| STT | WH | Thành phần được hỏi | Công thức | VD |
+|---:|---|---|---|---|
+| 1 | Who | Subject (S) | Who + V chia theo thì + ...? | Who teaches you French? |
+| 2 | Who | Direct Object (DO) | Who + trợ động từ + S + V ...? | Who did you please? |
+| 3 | Who | Object of Preposition | Who + trợ động từ + S + V ... + giới từ? | Who would you like to drink beer with? |
+| 4 | Who | Complement (C) | Who + To Be + S? | Who is he? |
+| 5 | Whom | Object of Preposition | Whom + trợ động từ + S + V ... + giới từ? | Whom did he talk about? |
+| 6 | What | Direct Object (DO) | What + trợ động từ + S + V ...? | What did you buy? |
+| 7 | What | Complement (C) | What + To Be + S? | What are they? |
+| 8 | What + N | Subject (S) | What + N + V chia theo thì + ...? | What architect called you up? |
+| 9 | What + N | Direct Object (DO) | What + N + trợ động từ + S + V ...? | What shirt did you buy? |
+| 10 | What + N | Object of Preposition | What + N + trợ động từ + S + V ... + giới từ? | What room does he intend to sleep in? |
+| 11 | What + N | Complement (C) | What + N + To Be + S? | What university is this? |
+| 12 | What kind/sort of + N | Direct Object (DO) | What kind/sort of + N + trợ động từ + S + V ...? | What kind of beer did you drink last night? |
+| 13 | Which + N | Subject (S) | Which + N + V chia theo thì + ...? | Which man drinks beer with you today? |
+| 14 | Which + N | Direct Object (DO) | Which + N + trợ động từ + S + V ...? | Which nurse does he admire? |
+| 15 | Which + N | Object of Preposition | Which + N + trợ động từ + S + V ... + giới từ? | Which house does she want to live in? |
+| 16 | Whose + N | Subject (S) | Whose + N + V chia theo thì + ...? | Whose children go to school by bus? |
+| 17 | Whose + N | Direct Object (DO) | Whose + N + trợ động từ + S + V ...? | Whose brother did you marry? |
+| 18 | Whose + N | Object of Preposition | Whose + N + trợ động từ + S + V ... + giới từ? | Whose teacher do I go with? |
+| 19 | Whose + N | Complement (C) | Whose + N + To Be + S? | Whose son is he? |
+| 20 | How many + N | Subject (S) | How many + N + V chia theo thì + ...? | How many boys dug a well? |
+| 21 | How many + N | Direct Object (DO) | How many + N + trợ động từ + S + V ...? | How many girls do they tease? |
+| 22 | How many + N | Object of Preposition | How many + N + trợ động từ + S + V ... + giới từ? | How many pilots did he speak to? |
+| 23 | How much + N | Direct Object (DO) | How much + N + trợ động từ + S + V ...? | How much beer did you drink? |
+| 24 | How | Complement (C) | How + To Be + S? | How are you? |
+| 25 | How | Adverb | How + trợ động từ + S + V ...? | How does she go shopping? |
+| 26 | How + adjective | Complement (C) | How + adjective + To Be + S? | How tall is that actor? |
+| 27 | How long | Adverb | How long + trợ động từ + S + V ...? | How long does it take you to get there? |
+| 28 | How often | Adverb | How often + trợ động từ + S + V ...? | How often does your nephew go dancing? |
+| 29 | How soon | Adverb | How soon + trợ động từ + S + V ...? | How soon do you send that letter for me? |
+| 30 | Where | Adverb | Where + trợ động từ + S + V ...? | Where does the doctor work? |
+| 31 | When | Adverb | When + trợ động từ + S + V ...? | When did the mason build that house? |
+| 32 | What time | Adverb | What time + trợ động từ + S + V ...? | What time do you usually get up? |
+| 33 | Why | Adverb | Why + trợ động từ + S + V ...? | Why does he always tell a lie? |
+| 34 | What ... for | Adverb — Purpose | What + trợ động từ + S + V ... + for? | What do the children often go there for? |
 
 ### Bảng 2 — WH Matrix
 
-| WH | Subject | Direct Object | Object of Preposition | Complement | Adverb |
-|---|:---:|:---:|:---:|:---:|:---:|
-| Who | ✓ | ✓ | ✓ | ✓ | ✕ |
-| Whom | ✕ | ✕ | ✓ | ✕ | ✕ |
-| What | ✕ | ✓ | ✕ | ✓ | ✕ |
-| What + N | ✓ | ✓ | ✓ | ✓ | ✕ |
-| What kind/sort of + N | ✕ | ✓ | ✕ | ✕ | ✕ |
-| Which + N | ✓ | ✓ | ✓ | ✕ | ✕ |
-| Whose + N | ✓ | ✓ | ✓ | ✓ | ✕ |
-| How many + N | ✓ | ✓ | ✓ | ✕ | ✕ |
-| How much + N | ✕ | ✓ | ✕ | ✕ | ✕ |
-| How | ✕ | ✕ | ✕ | ✓ | ✓ |
-| How + adjective | ✕ | ✕ | ✕ | ✓ | ✕ |
-| How long | ✕ | ✕ | ✕ | ✕ | ✓ |
-| How often | ✕ | ✕ | ✕ | ✕ | ✓ |
-| How soon | ✕ | ✕ | ✕ | ✕ | ✓ |
-| Where | ✕ | ✕ | ✕ | ✕ | ✓ |
-| When | ✕ | ✕ | ✕ | ✕ | ✓ |
-| What time | ✕ | ✕ | ✕ | ✕ | ✓ |
-| Why | ✕ | ✕ | ✕ | ✕ | ✓ |
-| What ... for | ✕ | ✕ | ✕ | ✕ | ✓ |
+| STT | WH | Subject | Direct Object | Object of Preposition | Complement | Adverb |
+|---:|---|---|---|---|---|---|
+| 1 | Who | ✓ | ✓ | ✓ | ✓ | ✕ |
+| 2 | Whom | ✕ | ✕ | ✓ | ✕ | ✕ |
+| 3 | What | ✕ | ✓ | ✕ | ✓ | ✕ |
+| 4 | What + N | ✓ | ✓ | ✓ | ✓ | ✕ |
+| 5 | What kind/sort of + N | ✕ | ✓ | ✕ | ✕ | ✕ |
+| 6 | Which + N | ✓ | ✓ | ✓ | ✕ | ✕ |
+| 7 | Whose + N | ✓ | ✓ | ✓ | ✓ | ✕ |
+| 8 | How many + N | ✓ | ✓ | ✓ | ✕ | ✕ |
+| 9 | How much + N | ✕ | ✓ | ✕ | ✕ | ✕ |
+| 10 | How | ✕ | ✕ | ✕ | ✓ | ✓ |
+| 11 | How + adjective | ✕ | ✕ | ✕ | ✓ | ✕ |
+| 12 | How long | ✕ | ✕ | ✕ | ✕ | ✓ |
+| 13 | How often | ✕ | ✕ | ✕ | ✕ | ✓ |
+| 14 | How soon | ✕ | ✕ | ✕ | ✕ | ✓ |
+| 15 | Where | ✕ | ✕ | ✕ | ✕ | ✓ |
+| 16 | When | ✕ | ✕ | ✕ | ✕ | ✓ |
+| 17 | What time | ✕ | ✕ | ✕ | ✕ | ✓ |
+| 18 | Why | ✕ | ✕ | ✕ | ✕ | ✓ |
+| 19 | What ... for | ✕ | ✕ | ✕ | ✕ | ✓ |
 
 ## 6. Adjectives (ADJ) — Tính từ
 
 ### 6.1 Adjective và Adjective + Preposition
 
-| Nhóm | Dấu hiệu / ví dụ | Ghi chú |
-|---|---|---|
-| Adjective sau To Be | He is handsome. | Adjective làm Complement cho Subject. |
-| Adjective trước noun | He is a handsome man. | Bổ nghĩa cho noun. |
-| Adjective + preposition | I am interested in this lesson.<br>She is proud of her family.<br>He is worried about the exam.<br>I am afraid of snakes. | Học adjective cùng giới từ đi kèm. |
-| Adjective + preposition | I am tired of swimming.<br>She is capable of singing. | Ví dụ thuộc nhóm V-ing, xem Section 2 — V-ing. |
-| Khả năng | She is able to dance. | Ví dụ thuộc nhóm To + V, xem Section 2 — To + V. |
-| Đánh giá hành động | It is easy to answer. | Ví dụ thuộc nhóm To + V, xem Section 2 — To + V. |
-| for/of + person | It is good for you to stay home.<br>It is kind of you to help me. | Ví dụ thuộc nhóm To + V, xem Section 2 — To + V; for đánh giá hành động, of nhận xét người. |
-| Enough / Too | He is clever enough to learn quickly.<br>He is too lazy to learn new skills. | Ví dụ thuộc nhóm To + V, xem Section 2 — To + V. |
+| STT | Nhóm | Dấu hiệu / ví dụ | Ghi chú |
+|---:|---|---|---|
+| 1 | Adjective sau To Be | He is handsome. | Adjective làm Complement cho Subject. |
+| 2 | Adjective trước noun | He is a handsome man. | Bổ nghĩa cho noun. |
+| 3 | Adjective + preposition | I am interested in this lesson.<br>She is proud of her family.<br>He is worried about the exam.<br>I am afraid of snakes. | Học adjective cùng giới từ đi kèm. |
+| 4 | Adjective + preposition | I am tired of swimming.<br>She is capable of singing. | Ví dụ thuộc nhóm V-ing, xem Section 2 — V-ing. |
+| 5 | Khả năng | She is able to dance. | Ví dụ thuộc nhóm To + V, xem Section 2 — To + V. |
+| 6 | Đánh giá hành động | It is easy to answer. | Ví dụ thuộc nhóm To + V, xem Section 2 — To + V. |
+| 7 | for/of + person | It is good for you to stay home.<br>It is kind of you to help me. | Ví dụ thuộc nhóm To + V, xem Section 2 — To + V; for đánh giá hành động, of nhận xét người. |
+| 8 | Enough / Too | He is clever enough to learn quickly.<br>He is too lazy to learn new skills. | Ví dụ thuộc nhóm To + V, xem Section 2 — To + V. |
 
 ## 7. Adverbs (ADV) — Trạng từ
 
 ### 7.1 Adverbs of Degree — Trạng từ chỉ mức độ
 
-| Từ | Cách dùng |
-|---|---|
-| very, fairly, pretty, rather, quite, too, really, extremely | Thường đứng trước adjective/adverb để bổ nghĩa mức độ. |
+| STT | Từ | Cách dùng |
+|---:|---|---|
+| 1 | very, fairly, pretty, rather, quite, too, really, extremely | Thường đứng trước adjective/adverb để bổ nghĩa mức độ. |
 
 ### 7.2 Adverbs of Frequency — Trạng từ chỉ tần suất
 
-| Từ | Vị trí / cách dùng |
-|---|---|
-| always, usually, often, frequently, sometimes, seldom, rarely, never | Thường đứng trước động từ thường; đứng sau To Be. |
+| STT | Từ | Vị trí / cách dùng |
+|---:|---|---|
+| 1 | always, usually, often, frequently, sometimes, seldom, rarely, never | Thường đứng trước động từ thường; đứng sau To Be. |
 
 ## 8. Adverb Patterns — HOW, WHERE, WHEN, WHY, PURPOSE
 
 ### 8.1 HOW — Manner (cách thức)
 
-| Nhóm cấu trúc | Pattern | Cách dùng | Ví dụ |
-|---|---|---|---|
-| Adverb | adverb | Diễn tả cách hành động | I work hard.<br>I speak clearly. |
-| Phương tiện | by + noun | Phương tiện di chuyển | I go to work by car.<br>She travels by bus. |
-| Cách thức | on foot | Đi bộ | I go to school on foot. |
-| Công cụ / cách thức | with + noun | Công cụ hoặc cách thực hiện | I write with a pen.<br>She sings with all her heart. |
-| Phương pháp / không làm | by + V-ing / without + V-ing | Dùng **by + V-ing** để nói cách thực hiện một việc; dùng **without + V-ing** để nói làm việc gì mà không thực hiện hành động khác. Sau giới từ, động từ dùng dạng V-ing. | I learn English by studying hard.<br>I save money by not going out.<br>He answered without thinking. |
+| STT | Nhóm cấu trúc | Pattern | Cách dùng | Ví dụ |
+|---:|---|---|---|---|
+| 1 | Adverb | adverb | Diễn tả cách hành động | I work hard.<br>I speak clearly. |
+| 2 | Phương tiện | by + noun | Phương tiện di chuyển | I go to work by car.<br>She travels by bus. |
+| 3 | Cách thức | on foot | Đi bộ | I go to school on foot. |
+| 4 | Công cụ / cách thức | with + noun | Công cụ hoặc cách thực hiện | I write with a pen.<br>She sings with all her heart. |
+| 5 | Phương pháp / không làm | by + V-ing / without + V-ing | Dùng **by + V-ing** để nói cách thực hiện một việc; dùng **without + V-ing** để nói làm việc gì mà không thực hiện hành động khác. Sau giới từ, động từ dùng dạng V-ing. | I learn English by studying hard.<br>I save money by not going out.<br>He answered without thinking. |
 
 ### 8.2 WHERE — Place (nơi chốn)
 
-| Nhóm | Prepositions / patterns | Ví dụ |
-|---|---|---|
-| Phía trước / phía sau | in front of, behind | I waited in front of the school.<br>He stood behind me. |
-| Trên / dưới | on, above, over, under, beneath | The book is on the table.<br>The cat is under the chair. |
-| Bên trong / bên ngoài | in, inside, outside | The students are in the room.<br>We waited outside the school. |
-| Gần / cạnh | near, close to, next to, beside | She sat next to me.<br>We live near the museum. |
-| Giữa / xung quanh | between, among, around | The café is between two buildings.<br>We travelled around the city. |
-| Hướng / nguồn / đường đi | to, from, along | I go to school every morning.<br>She walked from home.<br>We walked along the street. |
-| Adverb clause of place | where + S + V; wherever + S + V | I know where he works.<br>She follows him wherever he goes. |
+| STT | Nhóm | Prepositions / patterns | Ví dụ |
+|---:|---|---|---|
+| 1 | Phía trước / phía sau | in front of, behind | I waited in front of the school.<br>He stood behind me. |
+| 2 | Trên / dưới | on, above, over, under, beneath | The book is on the table.<br>The cat is under the chair. |
+| 3 | Bên trong / bên ngoài | in, inside, outside | The students are in the room.<br>We waited outside the school. |
+| 4 | Gần / cạnh | near, close to, next to, beside | She sat next to me.<br>We live near the museum. |
+| 5 | Giữa / xung quanh | between, among, around | The café is between two buildings.<br>We travelled around the city. |
+| 6 | Hướng / nguồn / đường đi | to, from, along | I go to school every morning.<br>She walked from home.<br>We walked along the street. |
+| 7 | Adverb clause of place | where + S + V; wherever + S + V | I know where he works.<br>She follows him wherever he goes. |
 
 ### 8.3 WHEN — Time (thời gian)
 
-| Preposition / pattern | Dùng với | Ví dụ / ghi nhớ |
-|---|---|---|
-| at | Giờ, mốc thời điểm | I get up at 6 AM.<br>We have lunch at noon.<br>The street is quiet at midnight. |
-| on | Ngày, thứ, ngày cụ thể | I have a meeting on Monday.<br>We celebrate on my birthday. |
-| in | Tháng, năm, mùa, buổi | My birthday is in June.<br>She was born in 1995.<br>I exercise in the morning. |
-| since | Mốc bắt đầu | I have lived here since 1997. |
-| for | Khoảng thời gian | I have studied English for three days. |
-| before / after | Trước / sau một mốc | We decorate the house before Christmas.<br>I go home after 5 PM. |
-| by | Hạn chót | I will finish the project by June. |
-| until / till | Đến thời điểm | I will stay here until Monday. |
-| within | Trong giới hạn thời gian | I will reply within three days. |
-| during | Trong suốt một giai đoạn | We visit our grandparents during the summer. |
-| from...to... | Khoảng từ–đến | I will be away from Monday to Wednesday. |
-| Adverb clause of time | when, whenever, before, after, once + clause | I will call him when he comes back.<br>I visit her whenever she has free time.<br>I eat breakfast before I go to school.<br>I relax after I finish my work.<br>I will tell you once I know him. |
-| **Ghi nhớ — Lesson 04** | Cụm có **every, last, this, next** | I practise English every week.<br>I studied last night.<br>I have several tests this month.<br>We will travel next week.<br>**Ghi nhớ:** Không thêm at/on/in trước các cụm có every, last, this, next theo mẫu Lesson 04. |
+| STT | Preposition / pattern | Dùng với | Ví dụ / ghi nhớ |
+|---:|---|---|---|
+| 1 | at | Giờ, mốc thời điểm | I get up at 6 AM.<br>We have lunch at noon.<br>The street is quiet at midnight. |
+| 2 | on | Ngày, thứ, ngày cụ thể | I have a meeting on Monday.<br>We celebrate on my birthday. |
+| 3 | in | Tháng, năm, mùa, buổi | My birthday is in June.<br>She was born in 1995.<br>I exercise in the morning. |
+| 4 | since | Mốc bắt đầu | I have lived here since 1997. |
+| 5 | for | Khoảng thời gian | I have studied English for three days. |
+| 6 | before / after | Trước / sau một mốc | We decorate the house before Christmas.<br>I go home after 5 PM. |
+| 7 | by | Hạn chót | I will finish the project by June. |
+| 8 | until / till | Đến thời điểm | I will stay here until Monday. |
+| 9 | within | Trong giới hạn thời gian | I will reply within three days. |
+| 10 | during | Trong suốt một giai đoạn | We visit our grandparents during the summer. |
+| 11 | from...to... | Khoảng từ–đến | I will be away from Monday to Wednesday. |
+| 12 | Adverb clause of time | when, whenever, before, after, once + clause | I will call him when he comes back.<br>I visit her whenever she has free time.<br>I eat breakfast before I go to school.<br>I relax after I finish my work.<br>I will tell you once I know him. |
+| 13 | **Ghi nhớ — Lesson 04** | Cụm có **every, last, this, next** | I practise English every week.<br>I studied last night.<br>I have several tests this month.<br>We will travel next week.<br>**Ghi nhớ:** Không thêm at/on/in trước các cụm có every, last, this, next theo mẫu Lesson 04. |
 
 ### 8.4 WHY — Reason (lý do)
 
-| Hình thức | Pattern | Ví dụ |
-|---|---|---|
-| Reason phrase | due to + noun / noun phrase | The game was cancelled due to the rain. |
-| Reason phrase | because of + noun / noun phrase | We stayed inside because of the heat. |
-| Reason phrase | owing to + noun / noun phrase | I succeeded owing to my parents' support. |
-| Reason phrase | thanks to + noun / noun phrase | I passed the exam thanks to her. |
-| Reason clause | because / since / as / for + S + V | I stayed home because it rained.<br>She walked because she had no money. |
-| Reason clause | now that + S + V | Now that I have a new car, I can drive to work. |
+| STT | Hình thức | Pattern | Ví dụ |
+|---:|---|---|---|
+| 1 | Reason phrase | due to + noun / noun phrase | The game was cancelled due to the rain. |
+| 2 | Reason phrase | because of + noun / noun phrase | We stayed inside because of the heat. |
+| 3 | Reason phrase | owing to + noun / noun phrase | I succeeded owing to my parents' support. |
+| 4 | Reason phrase | thanks to + noun / noun phrase | I passed the exam thanks to her. |
+| 5 | Reason clause | because / since / as / for + S + V | I stayed home because it rained.<br>She walked because she had no money. |
+| 6 | Reason clause | now that + S + V | Now that I have a new car, I can drive to work. |
 
 ### 8.5 WHAT...FOR? — Purpose (mục đích)
 
-| Hình thức | Pattern | Ví dụ / ghi nhớ |
-|---|---|---|
-| Purpose example | I study English to learn new words. | Cấu trúc To + V xem Section 2 — To + V. |
-| Purpose example | They study English in order to go overseas. | Cấu trúc To + V xem Section 2 — To + V. |
-| Purpose examples | We play chess for fun.<br>I use this room for doing homework. | Quy tắc dạng động từ xem Section 2 — V-ing. |
-| Negative purpose | I took another route not to see her.<br>I got up early not to miss the plane. | Cấu trúc To + V xem Section 2 — To + V. |
-| Negative purpose | I studied hard in order not to fail an exam. | Cấu trúc To + V xem Section 2 — To + V. |
-| Purpose clause | so that / in order that + S + modal + V | I left early so that I shouldn't be late.<br>I cancelled my trip in order that I may stay home. |
-| Purpose clause (mẫu trong giáo trình) | that + S + modal + V | I study English so that I can go overseas. |
+| STT | Hình thức | Pattern | Ví dụ / ghi nhớ |
+|---:|---|---|---|
+| 1 | Purpose example | I study English to learn new words. | Cấu trúc To + V xem Section 2 — To + V. |
+| 2 | Purpose example | They study English in order to go overseas. | Cấu trúc To + V xem Section 2 — To + V. |
+| 3 | Purpose examples | We play chess for fun.<br>I use this room for doing homework. | Quy tắc dạng động từ xem Section 2 — V-ing. |
+| 4 | Negative purpose | I took another route not to see her.<br>I got up early not to miss the plane. | Cấu trúc To + V xem Section 2 — To + V. |
+| 5 | Negative purpose | I studied hard in order not to fail an exam. | Cấu trúc To + V xem Section 2 — To + V. |
+| 6 | Purpose clause | so that / in order that + S + modal + V | I left early so that I shouldn't be late.<br>I cancelled my trip in order that I may stay home. |
+| 7 | Purpose clause (mẫu trong giáo trình) | that + S + modal + V | I study English so that I can go overseas. |
 
 ## 9. Result Structures — So...that & Such...that
 
 Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm gây ra. Mệnh đề bắt đầu bằng **that** nêu kết quả.
 
-| Cấu trúc | Công thức | Ví dụ |
-|---|---|---|
-| **so...that** | so + adjective/adverb + that + clause | She was **so tired that** she fell asleep. |
-| **such...that** | such + (a/an) + adjective + noun + that + clause | It was **such a difficult test that** many students failed. |
+| STT | Cấu trúc | Công thức | Ví dụ |
+|---:|---|---|---|
+| 1 | **so...that** | so + adjective/adverb + that + clause | She was **so tired that** she fell asleep. |
+| 2 | **such...that** | such + (a/an) + adjective + noun + that + clause | It was **such a difficult test that** many students failed. |
 
 **Phân biệt:** **so** bổ nghĩa cho adjective/adverb; **such** đi với noun phrase. Với danh từ đếm được số ít, thường dùng **such a/an + adjective + noun**.
 
@@ -297,115 +294,115 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 
 ### 10.1 To Be — Present và Past
 
-| Dạng câu | Công thức | Ví dụ / ghi nhớ |
-|---|---|---|
-| Affirmative | S + am/is/are/was/were + ... | She is happy. |
-| Negative | S + be + not + ... | She is not happy. |
-| Interrogative | Be + S + ...? | Is she happy? |
-| Interro-negative | Be + not + S...? / Be contraction | Isn't she happy? |
-| **Ghi nhớ** | Đảo **am/is/are/was/were** lên trước Subject khi đặt câu hỏi với To Be. | **Không thêm do/does/did** trong câu hỏi với To Be. |
+| STT | Dạng câu | Công thức | Ví dụ / ghi nhớ |
+|---:|---|---|---|
+| 1 | Affirmative | S + am/is/are/was/were + ... | She is happy. |
+| 2 | Negative | S + be + not + ... | She is not happy. |
+| 3 | Interrogative | Be + S + ...? | Is she happy? |
+| 4 | Interro-negative | Be + not + S...? / Be contraction | Isn't she happy? |
+| 5 | **Ghi nhớ** | Đảo **am/is/are/was/were** lên trước Subject khi đặt câu hỏi với To Be. | **Không thêm do/does/did** trong câu hỏi với To Be. |
 
 ## 11. Phrasal Verbs
 
-| Nhóm | Pattern / ví dụ | Nghĩa / ghi nhớ |
-|---|---|---|
-| Transitive 2-word verbs | I gave away my old books.<br>I picked up my sister after work.<br>I put off the meeting until Friday. | Có object; một số cụm có thể tách |
-| Intransitive 2-word verbs | My sister dresses up for the party.<br>He fell behind his classmates.<br>They gave up after several attempts. | Không có Direct Object trong cách phân loại của lesson |
-| 3-word verbs | I catch up with my classmates.<br>I brush up on my grammar before the test.<br>She keeps up with the latest news. | Học cả cụm và giới từ/particle đi kèm |
-| **Tách được — separable** | Verb + particle + noun / Verb + noun + particle / Verb + pronoun + particle | I check over my homework.<br>I check my homework over.<br>I check it over. |
-| **Không tự suy rộng** | Khả năng tách tùy từng phrasal verb | Học theo từng cụm cụ thể trong lesson. |
+| STT | Nhóm | Pattern / ví dụ | Nghĩa / ghi nhớ |
+|---:|---|---|---|
+| 1 | Transitive 2-word verbs | I gave away my old books.<br>I picked up my sister after work.<br>I put off the meeting until Friday. | Có object; một số cụm có thể tách |
+| 2 | Intransitive 2-word verbs | My sister dresses up for the party.<br>He fell behind his classmates.<br>They gave up after several attempts. | Không có Direct Object trong cách phân loại của lesson |
+| 3 | 3-word verbs | I catch up with my classmates.<br>I brush up on my grammar before the test.<br>She keeps up with the latest news. | Học cả cụm và giới từ/particle đi kèm |
+| 4 | **Tách được — separable** | Verb + particle + noun / Verb + noun + particle / Verb + pronoun + particle | I check over my homework.<br>I check my homework over.<br>I check it over. |
+| 5 | **Không tự suy rộng** | Khả năng tách tùy từng phrasal verb | Học theo từng cụm cụ thể trong lesson. |
 
 ## 12. Tenses và Verb Changes
 
 ### 12.1 Tense overview
 
-| Tense | Affirmative | Negative | Question | Time cues |
-|---|---|---|---|---|
-| Simple Present | S + V(s/es) | S + do/does not + V | Do/Does + S + V? | every day, usually, often |
-| Simple Past | S + V2/ed | S + did not + V | Did + S + V? | yesterday, last week, ago |
-| Simple Future | S + will + V | S + will not (won't) + V | Will + S + V? | tomorrow, next week |
+| STT | Tense | Affirmative | Negative | Question | Time cues |
+|---:|---|---|---|---|---|
+| 1 | Simple Present | S + V(s/es) | S + do/does not + V | Do/Does + S + V? | every day, usually, often |
+| 2 | Simple Past | S + V2/ed | S + did not + V | Did + S + V? | yesterday, last week, ago |
+| 3 | Simple Future | S + will + V | S + will not (won't) + V | Will + S + V? | tomorrow, next week |
 
 ### 12.2 Past Simple — quy tắc viết -ed
 
-| Trường hợp | Quy tắc | Ví dụ |
-|---|---|---|
-| Kết thúc bằng e | + d | I danced yesterday. |
-| Phụ âm + y | y → ied | I studied English last night. |
-| Nguyên âm + y | + ed | The children played outside. |
-| Một nguyên âm + một phụ âm (mẫu phù hợp) | Gấp đôi phụ âm + ed | The driver stopped the car. |
-| Hai âm tiết, nhấn âm cuối theo mẫu lesson | Gấp đôi phụ âm + ed | She admitted her mistake. |
-| Hai âm tiết, nhấn âm đầu theo mẫu lesson | + ed | I visited my aunt last week. |
+| STT | Trường hợp | Quy tắc | Ví dụ |
+|---:|---|---|---|
+| 1 | Kết thúc bằng e | + d | I danced yesterday. |
+| 2 | Phụ âm + y | y → ied | I studied English last night. |
+| 3 | Nguyên âm + y | + ed | The children played outside. |
+| 4 | Một nguyên âm + một phụ âm (mẫu phù hợp) | Gấp đôi phụ âm + ed | The driver stopped the car. |
+| 5 | Hai âm tiết, nhấn âm cuối theo mẫu lesson | Gấp đôi phụ âm + ed | She admitted her mistake. |
+| 6 | Hai âm tiết, nhấn âm đầu theo mẫu lesson | + ed | I visited my aunt last week. |
 
 ### 12.3 Pronunciation of -ed
 
-| Phát âm | Khi nào | Ví dụ trong lesson |
-|---|---|---|
-| /t/ | Sau âm vô thanh | I crossed the road.<br>She fixed the bicycle.<br>He washed the dishes. |
-| /d/ | Sau âm hữu thanh | Someone robbed the shop.<br>I cleaned my room.<br>She loved the film. |
-| /ɪd/ | Sau /t/ hoặc /d/ | I wanted a new book.<br>We visited our grandparents.<br>She needed some help. |
+| STT | Phát âm | Khi nào | Ví dụ trong lesson |
+|---:|---|---|---|
+| 1 | /t/ | Sau âm vô thanh | I crossed the road.<br>She fixed the bicycle.<br>He washed the dishes. |
+| 2 | /d/ | Sau âm hữu thanh | Someone robbed the shop.<br>I cleaned my room.<br>She loved the film. |
+| 3 | /ɪd/ | Sau /t/ hoặc /d/ | I wanted a new book.<br>We visited our grandparents.<br>She needed some help. |
 
 ### 12.4 Simple Future — will
 
-| Hình thức | Công thức | Ví dụ |
-|---|---|---|
-| Affirmative | S + will + V | I will see him tomorrow. |
-| Negative | S + will not (won't) + V | I won't see him tomorrow. |
-| Interrogative | Will + S + V? | Will you see him tomorrow? |
-| Interro-negative | Won't + S + V? | Won't you see him tomorrow? |
-| **Future + time / condition clauses — Lesson 16** | Sau when, before, after, while, whenever, as soon as, once, until/till, as long as, if, unless: dùng **Present Simple** trong mệnh đề thời gian/điều kiện theo mẫu lesson. | I will call you when I arrive. |
+| STT | Hình thức | Công thức | Ví dụ |
+|---:|---|---|---|
+| 1 | Affirmative | S + will + V | I will see him tomorrow. |
+| 2 | Negative | S + will not (won't) + V | I won't see him tomorrow. |
+| 3 | Interrogative | Will + S + V? | Will you see him tomorrow? |
+| 4 | Interro-negative | Won't + S + V? | Won't you see him tomorrow? |
+| 5 | **Future + time / condition clauses — Lesson 16** | Sau when, before, after, while, whenever, as soon as, once, until/till, as long as, if, unless: dùng **Present Simple** trong mệnh đề thời gian/điều kiện theo mẫu lesson. | I will call you when I arrive. |
 
 ## 13. Prepositions và Conjunctions
 
 ### 13.1 Prepositions — giới từ đi với object
 
-| Ý nghĩa | Prepositions / phrases | Object theo sau |
-|---|---|---|
-| Place | in, on, at, under, behind, between, among, next to, in front of | noun / pronoun / noun phrase |
-| Time | at, on, in, since, before, after, by, for, until, within, during | noun / time phrase |
-| Manner / means | by, on, with, without | noun / pronoun; cấu trúc với hành động xem Section 2 — V-ing |
-| Reason | due to, because of, thanks to, owing to | noun / noun phrase |
-| Adjective combinations | interested in, worried about, proud of, afraid of, similar to, tired of, capable of | noun / pronoun; ví dụ hành động xem Section 2 — V-ing |
-| **Cấu trúc cần nhớ** | Preposition giới thiệu object | Object có thể là noun, pronoun, noun phrase hoặc Gerund (xem Section 2 — V-ing). |
+| STT | Ý nghĩa | Prepositions / phrases | Object theo sau |
+|---:|---|---|---|
+| 1 | Place | in, on, at, under, behind, between, among, next to, in front of | noun / pronoun / noun phrase |
+| 2 | Time | at, on, in, since, before, after, by, for, until, within, during | noun / time phrase |
+| 3 | Manner / means | by, on, with, without | noun / pronoun; cấu trúc với hành động xem Section 2 — V-ing |
+| 4 | Reason | due to, because of, thanks to, owing to | noun / noun phrase |
+| 5 | Adjective combinations | interested in, worried about, proud of, afraid of, similar to, tired of, capable of | noun / pronoun; ví dụ hành động xem Section 2 — V-ing |
+| 6 | **Cấu trúc cần nhớ** | Preposition giới thiệu object | Object có thể là noun, pronoun, noun phrase hoặc Gerund (xem Section 2 — V-ing). |
 
 ### 13.2 Conjunctions — liên từ nối ý
 
-| Ý nghĩa | Conjunctions tiêu biểu | Cấu trúc |
-|---|---|---|
-| Bổ sung | and | clause + and + clause |
-| Kết quả | so | clause + so + clause |
-| Tương phản | but, yet, although, though, even though, however, nevertheless | clause + conjunction + clause |
-| Lý do | because, since, as, now that, inasmuch as | conjunction + S + V |
-| Mục đích | so that, in order that, that (mẫu trong giáo trình) | conjunction + S + modal + V |
-| Thời gian | when, before, after, while, whenever, as soon as, once, until, till | conjunction + S + V |
-| Điều kiện | if, unless, as long as | conjunction + S + V |
-| **Ghi nhớ** | Conjunction có thể nối **2 words, 2 phrases hoặc 2 clauses**. | Một clause có hình thức một Correct Sentence (CS) theo cách trình bày trong lesson. |
+| STT | Ý nghĩa | Conjunctions tiêu biểu | Cấu trúc |
+|---:|---|---|---|
+| 1 | Bổ sung | and | clause + and + clause |
+| 2 | Kết quả | so | clause + so + clause |
+| 3 | Tương phản | but, yet, although, though, even though, however, nevertheless | clause + conjunction + clause |
+| 4 | Lý do | because, since, as, now that, inasmuch as | conjunction + S + V |
+| 5 | Mục đích | so that, in order that, that (mẫu trong giáo trình) | conjunction + S + modal + V |
+| 6 | Thời gian | when, before, after, while, whenever, as soon as, once, until, till | conjunction + S + V |
+| 7 | Điều kiện | if, unless, as long as | conjunction + S + V |
+| 8 | **Ghi nhớ** | Conjunction có thể nối **2 words, 2 phrases hoặc 2 clauses**. | Một clause có hình thức một Correct Sentence (CS) theo cách trình bày trong lesson. |
 
 ## 14. Application Patterns
 
 ### 14.1 Descriptive Formula — Lesson 10 và 12
 
-| Thành phần | Cách mở rộng | Ví dụ |
-|---|---|---|
-| Subject | Người/vật được mô tả | My teacher is patient. |
-| Adjective | Đặc điểm chính | My teacher is patient. |
-| Degree adverb | Tăng/giảm mức độ | My teacher is very patient. |
-| More adjectives | Thêm 2–3 tính từ | My teacher is patient, careful and kind. |
-| Verbs / details | Nêu hành động chứng minh đặc điểm | She explains clearly and helps students. |
-| AND | Thêm ý cùng chiều | My teacher is kind and patient. |
-| BUT | Thêm ý tương phản | He is intelligent but lazy. |
-| so...that | Nêu kết quả | The food was so delicious that everybody ate a lot. |
-| **Question / frame** | **How is + person/thing?** | **How is your teacher? — My teacher is very careful, clever but too strict.** |
+| STT | Thành phần | Cách mở rộng | Ví dụ |
+|---:|---|---|---|
+| 1 | Subject | Người/vật được mô tả | My teacher is patient. |
+| 2 | Adjective | Đặc điểm chính | My teacher is patient. |
+| 3 | Degree adverb | Tăng/giảm mức độ | My teacher is very patient. |
+| 4 | More adjectives | Thêm 2–3 tính từ | My teacher is patient, careful and kind. |
+| 5 | Verbs / details | Nêu hành động chứng minh đặc điểm | She explains clearly and helps students. |
+| 6 | AND | Thêm ý cùng chiều | My teacher is kind and patient. |
+| 7 | BUT | Thêm ý tương phản | He is intelligent but lazy. |
+| 8 | so...that | Nêu kết quả | The food was so delicious that everybody ate a lot. |
+| 9 | **Question / frame** | **How is + person/thing?** | **How is your teacher? — My teacher is very careful, clever but too strict.** |
 
 ### 14.2 Job / School — Lesson 14
 
-| Chủ đề | Mẫu câu / từ khóa |
-|---|---|
-| Occupation | What's your occupation? — I'm a student.<br>What's your occupation? — I'm an artist. |
-| Major | What do you major in? — I major in architecture. |
-| Study | I attend an English course.<br>I took an exam yesterday.<br>I passed the exam.<br>I failed the exam. |
-| Progress | I graduated last year.<br>She succeeded in the exam.<br>He fell behind his classmates.<br>I caught up with my classmates. |
-| Work | I work with an international team.<br>He makes a living as a teacher.<br>I have to work tomorrow.<br>She represents the director at the meeting. |
-| Responsibilities | I greet customers every morning.<br>We serve them politely.<br>She solves customer complaints.<br>I submit my homework on time. |
+| STT | Chủ đề | Mẫu câu / từ khóa |
+|---:|---|---|
+| 1 | Occupation | What's your occupation? — I'm a student.<br>What's your occupation? — I'm an artist. |
+| 2 | Major | What do you major in? — I major in architecture. |
+| 3 | Study | I attend an English course.<br>I took an exam yesterday.<br>I passed the exam.<br>I failed the exam. |
+| 4 | Progress | I graduated last year.<br>She succeeded in the exam.<br>He fell behind his classmates.<br>I caught up with my classmates. |
+| 5 | Work | I work with an international team.<br>He makes a living as a teacher.<br>I have to work tomorrow.<br>She represents the director at the meeting. |
+| 6 | Responsibilities | I greet customers every morning.<br>We serve them politely.<br>She solves customer complaints.<br>I submit my homework on time. |
 
 ## 15. Grammar Terminology — Bảng thuật ngữ
 
