@@ -291,21 +291,13 @@ Các từ được sắp xếp từ tần suất cao xuống thấp. Thứ tự 
 
 ## 9. Result Structures — So...that & Such...that
 
-**Ý nghĩa:** Hai cấu trúc **so...that** và **such...that** dùng để nhấn mạnh mức độ hoặc đặc điểm của người/vật/sự việc, từ đó dẫn đến một kết quả cụ thể. Mệnh đề bắt đầu bằng **that** cho biết kết quả xảy ra vì mức độ hoặc đặc điểm được nhấn mạnh ở mệnh đề trước.
+| STT | Cấu trúc | Ý nghĩa và cách dùng | Công thức | Ví dụ |
+|---:|---|---|---|---|
+| 1 | **so...that** | Nhấn mạnh mức độ của **tính từ hoặc trạng từ**, dẫn đến một kết quả cụ thể. **That + clause** nêu kết quả. | so + adjective/adverb + that + clause | She was **so tired that** she fell asleep. (Cô ấy mệt đến mức ngủ thiếp đi.)<br>She ran **so quickly that** nobody could catch her. (Cô ấy chạy nhanh đến mức không ai đuổi kịp.) |
+| 2 | **such...that** | Nhấn mạnh đặc điểm của **cả cụm danh từ**, dẫn đến một kết quả cụ thể. **That + clause** nêu kết quả. | such + (a/an) + adjective + noun + that + clause | It was **such a difficult test that** many students failed. (Đó là bài kiểm tra khó đến mức nhiều học sinh không làm đạt.) |
+| 3 | **such...that** — danh từ số nhiều / không đếm được | Dùng **such** trước danh từ số nhiều hoặc không đếm được; không dùng **a/an**. | such + adjective + plural / uncountable noun + that + clause | They were **such difficult questions that** nobody could answer them all. (Đó là những câu hỏi khó đến mức không ai có thể trả lời hết.)<br>It was **such bad weather that** we stayed home. (Thời tiết tệ đến mức chúng tôi phải ở nhà.) |
 
-| STT | Cấu trúc | Công thức | Ví dụ |
-|---:|---|---|---|
-| 1 | **so...that** | so + adjective/adverb + that + clause | She was **so tired that** she fell asleep. |
-| 2 | **such...that** | such + (a/an) + adjective + noun + that + clause | It was **such a difficult test that** many students failed. |
-
-**Cách phân biệt:**
-
-- **So + adjective/adverb:** nhấn mạnh mức độ của một tính từ hoặc trạng từ; không đặt danh từ ngay sau adjective trong cấu trúc này.  
-  *She ran **so quickly that** nobody could catch her.* (Cô ấy chạy nhanh đến mức không ai đuổi kịp.)
-- **Such + noun phrase:** nhấn mạnh đặc điểm của cả cụm danh từ (thường gồm a/an + adjective + noun).  
-  *It was **such a difficult test that** many students failed.* (Đó là một bài kiểm tra khó đến mức nhiều học sinh làm không đạt.)
-
-**Ghi nhớ:** Với danh từ đếm được số ít: **such + a/an + adjective + noun**. Với danh từ số nhiều hoặc không đếm được, không dùng a/an: **such + adjective + plural/uncountable noun**.
+**Ghi nhớ:** **So** đi trực tiếp với adjective/adverb; **such** đi với noun phrase. Với danh từ đếm được số ít, dùng **such + a/an + adjective + noun**. Với danh từ số nhiều hoặc không đếm được, không dùng **a/an**.
 
 ## 10. Prepositions và Conjunctions
 
