@@ -18,22 +18,9 @@
 | 12 | [Tenses và Verb Changes](#12-tenses-và-verb-changes) |
 | 13 | [Prepositions và Conjunctions](#13-prepositions-và-conjunctions) |
 | 14 | [Application Patterns](#14-application-patterns) |
----:|---|
-| 1 | [Verb Forms — Chọn dạng động từ](#1-verb-forms) |
-| 2 | [Noun Functions (NF)](#2-noun-functions-nf) |
-| 3 | [Verb Functions (VF)](#3-verb-functions-vf) |
-| 4 | [Sentence Expansion — Long Sentence (LS)](#4-sentence-expansion--long-sentence-ls) |
-| 5 | [Adverb Patterns — HOW, WHERE, WHEN, WHY, PURPOSE](#5-adverb-patterns--how-where-when-why-purpose) |
-| 6 | [WH-Question Patterns](#6-wh-question-patterns) |
-| 7 | [To Be — Cấu trúc và cách dùng](#7-to-be--cấu-trúc-và-cách-dùng) |
-| 8 | [Adjectives (ADJ) — Tính từ](#8-adjectives-adj--tính-từ) |
-| 9 | [Adverbs (ADV) — Trạng từ](#9-adverbs-adv--trạng-từ) |
-| 10 | [Result Structures — So...that & Such...that](#10-result-structures--sothat--suchthat) |
-| 11 | [Phrasal Verbs](#11-phrasal-verbs) |
-| 12 | [Tenses và Verb Changes](#12-tenses-và-verb-changes) |
-| 13 | [Prepositions và Conjunctions](#13-prepositions-và-conjunctions) |
-| 14 | [Application Patterns](#14-application-patterns) |
+
 ---
+
 ## 1. Noun Functions (NF)
 
 ### 2.1 NF đảm nhiệm ba vai trò trong câu (SOC)
