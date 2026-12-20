@@ -21,7 +21,7 @@
 ---
 ## 1. Noun Functions (NF)
 
-### 1.1 NF đảm nhiệm ba vai trò trong câu (SOC)
+### 1.1 Noun Functions in Sentence Structure
 
 | STT | NF | **Subject (S)** | **Object (O)** | **Complement (C)** |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@
 | **2** | **NF2 — Pronoun** | <span style="color:#22D3EE"><strong>She</strong></span> makes a cake. | You hate <span style="color:#22D3EE"><strong>her</strong></span>.<br>He thinks of <span style="color:#22D3EE"><strong>her</strong></span>. | It's <span style="color:#22D3EE"><strong>hers</strong></span>. |
 | **3** | **NF3 — Gerund (V-ing)** | <span style="color:#22D3EE"><strong>Swimming</strong></span> is good. | I like <span style="color:#22D3EE"><strong>swimming</strong></span>.<br>I exercise by <span style="color:#22D3EE"><strong>swimming</strong></span>. | My hobby is <span style="color:#22D3EE"><strong>swimming</strong></span>. |
 
-### 1.2 Nhận diện SOC qua câu hỏi
+### 1.2 Identifying Sentence Functions Through Questions
 
 | STT | Vai trò | Cách nhận diện | Ví dụ từ lesson |
 |---:|---|---|---|
@@ -102,9 +102,9 @@
 | STT | Hình thức | **HOW? — Manner** | **WHERE? — Place** | **WHEN? — Time** | **WHY? — Reason** | **WHAT...FOR? — Purpose** |
 |---:|---|---|---|---|---|---|
 | 1 | **Câu lõi** | Correct Sentence (CS) | Correct Sentence (CS) | Correct Sentence (CS) | Correct Sentence (CS) | Correct Sentence (CS) |
-| 2 | **Adverb**<br>(trạng từ) | I work hard.<br>She sings well.<br>He runs fast.<br>She answered cleverly.<br>They spoke nicely to the guests.<br>He finished the task quickly. | I live here.<br>She works there.<br>They studied overseas.<br>He came back yesterday.<br>The bird flew away.<br>Our team moved ahead. | I will finish this today.<br>I met her yesterday.<br>We will leave tomorrow.<br>I need the answer now.<br>Please try again.<br>The bus will arrive soon. | Không dùng adverb để trả lời WHY theo bảng trong giáo trình. | Không dùng adverb để trả lời WHAT...FOR theo bảng trong giáo trình. |
+| 2 | **Adverb**<br>(trạng từ) | I work hard.<br>She sings well.<br>He runs fast.<br>She answered cleverly.<br>They spoke nicely to the guests.<br>He finished the task quickly. | I live here.<br>She works there.<br>They studied overseas.<br>He came back yesterday.<br>The bird flew away.<br>Our team moved ahead. | I will finish this today.<br>I met her yesterday.<br>We will leave tomorrow.<br>I need the answer now.<br>Please try again.<br>The bus will arrive soon. | Not expressed by a single adverb in this pattern. | Purpose is expressed through phrases or clauses. |
 | 3 | **Adverb Phrase**<br>(cụm trạng từ) | I go to work by car.<br>She goes to school on foot.<br>He writes in English.<br>She sings with all her heart.<br>I work within my abilities.<br>He answered without thinking.<br>She sings like him. | I study at home.<br>The book is on the table.<br>We talked in the living room.<br>The bus stop is by the school.<br>I waited in front of the building.<br>He stood behind me.<br>The cat is under the chair.<br>She lives near the station.<br>The hotel is far from here.<br>He sat next to me.<br>Our office is close to the bank.<br>She stood among her friends.<br>The shop is between two banks.<br>We walked along the river.<br>The children ran around the park. | I read at night.<br>We visit our grandparents on Sunday.<br>My birthday is in June.<br>I practise English every day.<br>We meet every other month.<br>I have an exam this week.<br>We will travel next week.<br>I visited my aunt last week. | The match was cancelled due to the rain.<br>I succeeded owing to my parents' support.<br>We stayed inside because of the heat.<br>I passed the exam thanks to her. | I study English to learn new words.<br>They study English in order to go overseas.<br>We play chess for fun.<br>I use this room for doing homework.<br>I took another route not to see her.<br>I studied hard in order not to fail an exam. |
-| 4 | **Adverb Clause**<br>(mệnh đề trạng từ) | Chưa học ở phần này — giáo trình ghi sẽ học ở Level 25. | I know where he works.<br>She follows him wherever he goes. | I will call you when he comes back.<br>I visit her whenever she has free time.<br>I eat breakfast before I go to school.<br>I relax after I finish my work.<br>I will tell you once I know him. | I stayed home because it rained.<br>She walked because she had no money.<br>I apologized, for I had forgotten his name.<br>As I have a lot of money, I can afford a new car.<br>Now that I have a new car, I can drive to work. | I cancelled my trip in order that I may stay home.<br>I left early so that I shouldn't be late.<br>I study English so that I can go overseas. |
+| 4 | **Adverb Clause**<br>(mệnh đề trạng từ) | — | I know where he works.<br>She follows him wherever he goes. | I will call you when he comes back.<br>I visit her whenever she has free time.<br>I eat breakfast before I go to school.<br>I relax after I finish my work.<br>I will tell you once I know him. | I stayed home because it rained.<br>She walked because she had no money.<br>I apologized, for I had forgotten his name.<br>As I have a lot of money, I can afford a new car.<br>Now that I have a new car, I can drive to work. | I cancelled my trip in order that I may stay home.<br>I left early so that I shouldn't be late.<br>I study English so that I can go overseas. |
 
 ### 4.2 LS2 — Nối hai mệnh đề
 
@@ -119,9 +119,9 @@
 
 ## 5. WH-Question Patterns
 
-### Bảng 1 — WH và cách đặt câu hỏi
+### WH-Question Formation Patterns
 
-| STT | WH | Thành phần được hỏi | Công thức | VD |
+| STT | WH | Question Function | Công thức | Example |
 |---:|---|---|---|---|
 | 1 | Who | Subject (S) | Who + V chia theo thì + ...? | Who teaches you French? |
 | 2 | Who | Direct Object (DO) | Who + trợ động từ + S + V ...? | Who did you please? |
@@ -158,7 +158,7 @@
 | 33 | Why | Adverb | Why + trợ động từ + S + V ...? | Why does he always tell a lie? |
 | 34 | What ... for | Adverb — Purpose | What + trợ động từ + S + V ... + for? | What do the children often go there for? |
 
-### Bảng 2 — WH Matrix
+### WH-Question Function Matrix
 
 | STT | WH | Subject | Direct Object | Object of Preposition | Complement | Adverb |
 |---:|---|---|---|---|---|---|
@@ -308,7 +308,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 
 ## 10. Prepositions và Conjunctions
 
-### 12.1 Prepositions — giới từ đi với object
+### 10.1 Prepositions — Giới từ và Object
 
 | STT | Ý nghĩa | Prepositions / phrases | Object theo sau |
 |---:|---|---|---|
@@ -319,7 +319,7 @@ Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm g
 | 5 | Adjective combinations | interested in, worried about, proud of, afraid of, similar to, tired of, capable of | noun / pronoun; ví dụ hành động xem Section 2 — V-ing |
 | 6 | **Cấu trúc cần nhớ** | Preposition giới thiệu object | Object có thể là noun, pronoun, noun phrase hoặc Gerund (xem Section 2 — V-ing). |
 
-### 12.2 Conjunctions — liên từ nối ý
+### 10.2 Conjunctions — Liên từ
 
 | STT | Ý nghĩa | Conjunctions tiêu biểu | Cấu trúc |
 |---:|---|---|---|
@@ -341,17 +341,17 @@ Bảng ghi chú ngắn để gợi nhớ mục đích của từng chủ đề �
 | 1 | To Be | Dùng để mô tả trạng thái, đặc điểm, danh tính hoặc vị trí của chủ ngữ; đồng thời tạo câu khẳng định, phủ định và nghi vấn. | Class 03 | [Lesson 07 — To Be](../00%20-%20lesson/07%20-%20Lesson%2007%20-%20To%20Be.md) |
 | 2 | Descriptive Formula | Ghi nhớ cách phát triển câu mô tả người/vật bằng tính từ, trạng từ chỉ mức độ, chi tiết hành động và liên từ. | Class 03 | [Lesson 10 — Adjectives](../00%20-%20lesson/10%20-%20Lesson%2010%20-%20Adjectives.md); [Lesson 12 — Descriptive Formula](../00%20-%20lesson/12%20-%20Lesson%2012%20-%20Descriptive%20Formula.md) |
 | 3 | Job / School | Ghi nhớ cách giới thiệu nghề nghiệp, ngành học, quá trình học tập, công việc và trách nhiệm. | Class 03 | [Lesson 14 — Talking About Your Job or School](../00%20-%20lesson/14%20-%20Lesson%2014%20-%20Talking%20About%20Your%20Job%20or%20School.md) |
-| 4 | Phrasal Verbs | Ghi nhớ các cụm động từ theo nhóm 2 từ/3 từ; phân biệt cụm có tân ngữ, không có tân ngữ và cách dùng tách được/không tách được. | Class 03 | Quick Reference — Phrasal Verbs |
-| 5 | Simple Present | Ghi nhớ cách diễn đạt thói quen, sự thật và trạng thái hiện tại; nắm công thức khẳng định, phủ định, nghi vấn và dấu hiệu thời gian. | Class 03 | Quick Reference — Tenses |
+| 4 | Phrasal Verbs | Ghi nhớ các cụm động từ theo nhóm 2 từ/3 từ; phân biệt cụm có tân ngữ, không có tân ngữ và cách dùng tách được/không tách được. | Class 03 | Not linked to a dedicated lesson |
+| 5 | Simple Present | Ghi nhớ cách diễn đạt thói quen, sự thật và trạng thái hiện tại; nắm công thức khẳng định, phủ định, nghi vấn và dấu hiệu thời gian. | Class 03 | Not linked to a dedicated lesson |
 | 6 | Simple Past | Ghi nhớ cách diễn đạt hành động đã xảy ra trong quá khứ; nắm V2/ed, did/did not và dấu hiệu thời gian. | Class 03 | Quick Reference — Tenses |
-| 7 | Simple Future | Ghi nhớ cách diễn đạt hành động tương lai với will; nắm công thức khẳng định, phủ định, nghi vấn và cách dùng Present Simple trong mệnh đề thời gian/điều kiện. | Class 03 | Quick Reference — Simple Future |
-| 8 | Verb Changes | Ghi nhớ quy tắc biến đổi động từ khi thêm -ed và ba cách phát âm -ed: /t/, /d/, /ɪd/. | Class 03 | Quick Reference — Verb Changes |
+| 7 | Simple Future | Ghi nhớ cách diễn đạt hành động tương lai với will; nắm công thức khẳng định, phủ định, nghi vấn và cách dùng Present Simple trong mệnh đề thời gian/điều kiện. | Class 03 | Not linked to a dedicated lesson |
+| 8 | Verb Changes | Ghi nhớ quy tắc biến đổi động từ khi thêm -ed và ba cách phát âm -ed: /t/, /d/, /ɪd/. | Class 03 | Not linked to a dedicated lesson |
 
 ## 13. Grammar Terminology — Bảng thuật ngữ
 
-Bảng tổng hợp các thuật ngữ và ký hiệu được sử dụng trong Class 03. Cột **Nhóm kiến thức** giúp tra cứu thuật ngữ theo chủ đề; cột **Viết tắt / Ký hiệu** ghi dạng rút gọn nếu có.
+Bảng tổng hợp các thuật ngữ và ký hiệu được sử dụng trong Class 03. Cột **Topic Category** giúp tra cứu thuật ngữ theo chủ đề; cột **Abbreviation / Symbol** ghi dạng rút gọn nếu có.
 
-| STT | Title — Thuật ngữ | Short — Viết tắt / Ký hiệu | Description — Giải thích | Nhóm kiến thức |
+| STT | Term — Thuật ngữ | Abbreviation / Symbol — Viết tắt / Ký hiệu | Definition — Định nghĩa | Topic Category — Nhóm kiến thức |
 |---:|---|---|---|---|
 | 1 | Noun Functions | NF | Các chức năng của danh từ/cụm danh từ, đại từ và Gerund trong câu. | Noun Functions |
 | 2 | Expanded Noun Phrase | eNF1 | Cụm danh từ mở rộng theo mẫu Adj + N trong tài liệu. | Noun Functions |
