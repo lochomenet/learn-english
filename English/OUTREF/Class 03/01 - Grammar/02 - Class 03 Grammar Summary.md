@@ -291,14 +291,21 @@ Các từ được sắp xếp từ tần suất cao xuống thấp. Thứ tự 
 
 ## 9. Result Structures — So...that & Such...that
 
-Dùng để diễn tả kết quả do một mức độ hoặc đặc điểm gây ra. Mệnh đề bắt đầu bằng **that** nêu kết quả.
+**Ý nghĩa:** Hai cấu trúc **so...that** và **such...that** dùng để nhấn mạnh mức độ hoặc đặc điểm của người/vật/sự việc, từ đó dẫn đến một kết quả cụ thể. Mệnh đề bắt đầu bằng **that** cho biết kết quả xảy ra vì mức độ hoặc đặc điểm được nhấn mạnh ở mệnh đề trước.
 
 | STT | Cấu trúc | Công thức | Ví dụ |
 |---:|---|---|---|
 | 1 | **so...that** | so + adjective/adverb + that + clause | She was **so tired that** she fell asleep. |
 | 2 | **such...that** | such + (a/an) + adjective + noun + that + clause | It was **such a difficult test that** many students failed. |
 
-**Phân biệt:** **so** bổ nghĩa cho adjective/adverb; **such** đi với noun phrase. Với danh từ đếm được số ít, thường dùng **such a/an + adjective + noun**.
+**Cách phân biệt:**
+
+- **So + adjective/adverb:** nhấn mạnh mức độ của một tính từ hoặc trạng từ; không đặt danh từ ngay sau adjective trong cấu trúc này.  
+  *She ran **so quickly that** nobody could catch her.* (Cô ấy chạy nhanh đến mức không ai đuổi kịp.)
+- **Such + noun phrase:** nhấn mạnh đặc điểm của cả cụm danh từ (thường gồm a/an + adjective + noun).  
+  *It was **such a difficult test that** many students failed.* (Đó là một bài kiểm tra khó đến mức nhiều học sinh làm không đạt.)
+
+**Ghi nhớ:** Với danh từ đếm được số ít: **such + a/an + adjective + noun**. Với danh từ số nhiều hoặc không đếm được, không dùng a/an: **such + adjective + plural/uncountable noun**.
 
 ## 10. Prepositions và Conjunctions
 
