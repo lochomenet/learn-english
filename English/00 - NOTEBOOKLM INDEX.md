@@ -36,10 +36,18 @@ English/
 │       ├── 02 - vocabulary/
 │       ├── 03 - Homework/
 │       └── 04 - Câu cần học thuộc/
+├── Research/
+│   └── 01 - English Paragraph Structure and Components.md
 ├── Oxford 3000/
 ├── Phrasal Verbs/
 └── Irregular Verbs/
 ```
+
+## Research
+
+Tài liệu tham khảo chuyên đề về đọc hiểu, cấu trúc đoạn văn, cấu trúc câu và phân tích ngữ pháp.
+
+- **01 - English Paragraph Structure and Components.md** — `Research/01 - English Paragraph Structure and Components.md`
 
 ## Danh mục thư mục và tài liệu
 
@@ -154,5 +162,5 @@ Cụm động từ theo cấp độ A1–C1
 
 ## Thống kê
 
-- Số file kiến thức đã được lập danh mục (không tính index mới): **58**.
-- Số nhóm thư mục chứa file: **9**.
+- Số file kiến thức đã được lập danh mục (không tính index mới): **59**.
+- Số nhóm thư mục chứa file: **10**.
