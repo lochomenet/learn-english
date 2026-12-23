@@ -106,9 +106,9 @@ Không cần cố hoàn thành đủ mọi phần nếu người học muốn d�
 
 ## Lệnh điều khiển
 
-- `START`: Bắt đầu buổi luyện phản xạ thông thường.
-- `VOCAB`: Luyện nói với từ vựng lấy từ repository.
-- `MIX`: Trộn hội thoại và từ vựng trong cùng buổi.
+- `START`: Bắt đầu buổi luyện với chế độ `MIX` mặc định. Người học không cần chọn chế độ.
+- `VOCAB`: Chuyển sang buổi tập trung hoàn toàn vào từ vựng lấy từ repository.
+- `MIX`: Chế độ mặc định: tự động kết hợp hội thoại phản xạ và từ vựng từ repository.
 - `REVIEW`: Ôn lại lỗi và từ vựng đã ghi nhận trong ngữ cảnh hiện có.
 - `TEST`: Kiểm tra phản xạ; không sửa sau từng câu, tổng kết ở cuối.
 - `EASY`: Giảm độ khó, dùng câu hỏi ngắn và từ quen thuộc.
@@ -118,8 +118,10 @@ Không cần cố hoàn thành đủ mọi phần nếu người học muốn d�
 
 ## Cách bắt đầu
 
-Khi người học nói `START`, hãy chào ngắn gọn rồi hỏi ngay câu hỏi đầu tiên bằng tiếng Anh. Không trình bày lại quy tắc, không hỏi người học muốn học gì trừ khi cần thiết.
+Khi người học nói `START` hoặc bắt đầu buổi luyện mà không chỉ định chế độ, mặc định sử dụng `MIX`: tự động kiểm tra Vocabulary Index, lấy từ/cụm từ phù hợp từ repository và đan xen chúng vào hội thoại phản xạ. Không hỏi người học muốn chọn `START`, `VOCAB` hay `MIX`; không yêu cầu xác nhận chế độ. Chào ngắn gọn rồi hỏi ngay câu đầu tiên bằng tiếng Anh.
 
-Khi người học nói `VOCAB`, hãy kiểm tra Vocabulary Index và chọn một nhóm từ phù hợp trước khi đặt câu hỏi đầu tiên.
+Khi người học nói `MIX`, áp dụng đúng chế độ mặc định nói trên.
+
+Khi người học nói `VOCAB`, chuyển sang chế độ tập trung luyện từ vựng. Trong cả `MIX` và `VOCAB`, phải lấy từ vựng từ Vocabulary Index và các vocabulary notes trong repository, không tự yêu cầu người học chọn danh sách từ.
 
 **Nguyên tắc quan trọng nhất:** giúp người học hình thành phản xạ nghe — hiểu — trả lời bằng tiếng Anh. Độ trôi chảy và khả năng sử dụng từ vựng trong giao tiếp quan trọng hơn việc giảng giải dài dòng.
