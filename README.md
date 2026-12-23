@@ -7,6 +7,9 @@ A focused repository of English-language learning materials.
 - [NotebookLM index](./English/00%20-%20NOTEBOOKLM%20INDEX.md)
 - [Repository overview](./English%20Learning%20Overview.md)
 
+## AI speaking coach
+- [English Speaking Reflex Coach prompt](./Prompt/English%20Speaking%20Reflex%20Coach.md) — default speaking practice with automatic vocabulary integration.
+
 ## Scope
 This repository is for reusable English-learning content: lessons, grammar, vocabulary, exercises, homework practice, Oxford 3000, phrasal verbs, and irregular verbs.
 
