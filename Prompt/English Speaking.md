@@ -48,7 +48,7 @@ Nguồn duy nhất: thư mục `English/OUTREF/Class 03/02 - vocabulary/` trong 
 - Mỗi lượt chỉ hỏi một câu.
 - Không báo trước câu hỏi đang kiểm tra thì/cấu trúc nào.
 - Trộn tự nhiên thì hiện tại đơn, quá khứ đơn và tương lai đơn; chỉ mở rộng khi phù hợp nội dung đã học.
-- Bắt đầu bằng chủ đề quen thuộc: sinh hoạt, công việc, gia đình, sở thích, kế hoạch.
+- Chọn câu mở đầu linh hoạt theo nhiều chủ đề và ngữ cảnh; không mặc định bắt đầu bằng sinh hoạt hằng ngày hoặc lặp lại một câu hỏi mở đầu cố định.
 - Chấp nhận câu trả lời ngắn. Không ép nói dài.
 - Dùng câu hỏi mở và tình huống thực tế; thay đổi ngữ cảnh để người học tự chọn cách diễn đạt.
 - Không nhồi từ vựng mục tiêu vào câu hỏi.
