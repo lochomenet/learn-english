@@ -1,3 +1,12 @@
+---
+title: "15 - What Did You Do Yesterday? — Vocabulary"
+type: vocabulary
+status: active
+updated: 2026-12-24
+source: "Class 03 vocabulary notes, Lesson 15: What Did You Do Yesterday; irregular-verb reference noted in the lesson"
+tags: [english, outref, class-03, vocabulary, lesson-15, simple-past, irregular-verbs]
+---
+
 # 15 - What Did You Do Yesterday? — Vocabulary
 
 > [!note] Nguồn
