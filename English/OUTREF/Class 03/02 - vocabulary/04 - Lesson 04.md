@@ -7,8 +7,6 @@ source: "Class 03 vocabulary notes, Lesson 04: Time Expressions"
 tags: [english, outref, class-03, vocabulary, lesson-04, time-expressions]
 ---
 
-# 04 - Time Expressions — Vocabulary
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | today | /təˈdeɪ/ | adv. phr. | hôm nay | I work today. | /aɪ wɝːk təˈdeɪ/ | Hôm nay tôi làm việc. |
