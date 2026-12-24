@@ -7,27 +7,6 @@ source: "OUTEREF 23 Student's Book, pages 71–72"
 tags: [english, outref, class-03, vocabulary, lesson-20, transitive-verbs]
 ---
 
-# Lesson 20 — List 1: The Transitive Verbs
-
-> [!note] Phạm vi và nguồn dữ liệu
-> Danh sách mục từ được lấy theo thứ tự từ Lesson 20 trong giáo trình OUTEREF 23 Student's Book, trang 71–72. Giáo trình chỉ cung cấp từ/cụm từ, không cung cấp IPA, nghĩa tiếng Việt hoặc câu ví dụ.
->
-> IPA (US) và nghĩa tiếng Việt được bổ sung để phục vụ tra cứu. Các câu ví dụ và bản dịch do AI soạn để minh họa cách dùng, không phải câu trích từ giáo trình. IPA câu ví dụ là phiên âm rộng theo phát âm Anh–Mỹ; có thể có khác biệt nhỏ theo giọng vùng và cách nối âm.
-
-## Mục lục
-
-- [[#LESSON 03-1000|LESSON 03-1000]]
-- [[#LESSON 06-1000|LESSON 06-1000]]
-- [[#LESSON 07-1000|LESSON 07-1000]]
-- [[#LESSON 08-1000|LESSON 08-1000]]
-- [[#LESSON 02-2000|LESSON 02-2000]]
-- [[#LESSON 04-2000|LESSON 04-2000]]
-- [[#LESSON 02-3000|LESSON 02-3000]]
-
-## BỔ SUNG TỪ LESSON 08 — PHRASAL VERBS
-
-> Các mục dưới đây được bổ sung từ List 1 — Transitive Verbs (Lesson 08, trang 30). Chỉ thêm các cụm chưa có mục từ/cụm từ tương ứng trong danh sách Lesson 20; không thêm các mục đã có cùng động từ/cụm từ như `call up` nếu đã có động từ gốc hay mục liên quan.
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | to come across | /tə kʌm əˈkrɔːs/ | v. phr. | tình cờ gặp; bắt gặp | I came across an old friend yesterday. | /aɪ keɪm əˈkrɔːs ən oʊld frend ˈjestərdeɪ/ | Hôm qua tôi tình cờ gặp một người bạn cũ. |
@@ -44,8 +23,6 @@ tags: [english, outref, class-03, vocabulary, lesson-20, transitive-verbs]
 | to plug in | /tə plʌɡ ɪn/ | v. phr. | cắm điện; kết nối phích cắm | Plug in the computer before turning it on. | /plʌɡ ɪn ðə kəmˈpjuːtər bɪˈfɔːr ˈtɝːnɪŋ ɪt ɑːn/ | Hãy cắm điện máy tính trước khi bật. |
 | to run into | /tə rʌn ˈɪntuː/ | v. phr. | tình cờ gặp; gặp phải | I ran into my teacher at the mall. | /aɪ ræn ˈɪntuː maɪ ˈtiːtʃər æt ðə mɔːl/ | Tôi tình cờ gặp giáo viên ở trung tâm thương mại. |
 | to stand for | /tə stænd fɔːr/ | v. phr. | viết tắt cho; đại diện cho | “OUTEREF” stands for “Outerspace Reflex American English.” | /ˈaʊtərɛf stændz fɔːr ˈaʊtərˌspeɪs ˈriːfleks əˈmerɪkən ˈɪŋɡlɪʃ/ | “OUTEREF” là chữ viết tắt của “Outerspace Reflex American English”. |
-
-## LESSON 03-1000
 
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
@@ -85,8 +62,6 @@ tags: [english, outref, class-03, vocabulary, lesson-20, transitive-verbs]
 | to paint | /tə peɪnt/ | v. | sơn; vẽ màu | They paint the wall blue. | /ðeɪ peɪnt ðə wɔːl bluː/ | Họ sơn bức tường màu xanh. |
 | to carry | /tə ˈkæri/ | v. | mang; xách; vác | He carries a heavy box. | /hi ˈkæriz ə ˈhevi bɑːks/ | Anh ấy mang một chiếc hộp nặng. |
 
-## LESSON 06-1000
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | to expect | /tə ɪkˈspekt/ | v. | mong đợi; dự đoán | I expect good results. | /aɪ ɪkˈspekt ɡʊd rɪˈzʌlts/ | Tôi mong đợi kết quả tốt. |
@@ -124,8 +99,6 @@ tags: [english, outref, class-03, vocabulary, lesson-20, transitive-verbs]
 | to water | /tə ˈwɔːtər/ | v. | tưới nước | I water the plants every morning. | /aɪ ˈwɔːtər ðə plænts ˈevri ˈmɔːrnɪŋ/ | Tôi tưới cây mỗi sáng. |
 | to climb | /tə klaɪm/ | v. | leo; trèo | The boy climbed the tree. | /ðə bɔɪ klaɪmd ðə triː/ | Cậu bé đã trèo lên cây. |
 | to follow | /tə ˈfɑːloʊ/ | v. | theo; làm theo | Follow the instructions carefully. | /ˈfɑːloʊ ði ɪnˈstrʌkʃənz ˈkerfəli/ | Hãy làm theo hướng dẫn một cách cẩn thận. |
-
-## LESSON 07-1000
 
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
@@ -165,8 +138,6 @@ tags: [english, outref, class-03, vocabulary, lesson-20, transitive-verbs]
 | to kick | /tə kɪk/ | v. | đá | The boy kicked the ball. | /ðə bɔɪ kɪkt ðə bɔːl/ | Cậu bé đã đá quả bóng. |
 | to sweep | /tə swiːp/ | v. | quét | She sweeps the floor every morning. | /ʃi swiːps ðə flɔːr ˈevri ˈmɔːrnɪŋ/ | Cô ấy quét sàn mỗi sáng. |
 
-## LESSON 08-1000
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | to bake | /tə beɪk/ | v. | nướng (bánh) | We bake bread at home. | /wi beɪk bred æt hoʊm/ | Chúng tôi nướng bánh mì tại nhà. |
@@ -190,8 +161,6 @@ tags: [english, outref, class-03, vocabulary, lesson-20, transitive-verbs]
 | to grow | /tə ɡroʊ/ | v. | trồng; nuôi lớn | They grow vegetables in the garden. | /ðeɪ ɡroʊ ˈvedʒtəbəlz ɪn ðə ˈɡɑːrdən/ | Họ trồng rau trong vườn. |
 | to show | /tə ʃoʊ/ | v. | cho xem; chỉ | Please show me your passport. | /pliːz ʃoʊ mi jʊr ˈpæsˌpɔːrt/ | Vui lòng cho tôi xem hộ chiếu của bạn. |
 | to cut | /tə kʌt/ | v. | cắt | Cut the paper into small pieces. | /kʌt ðə ˈpeɪpər ˈɪntuː smɔːl ˈpiːsɪz/ | Hãy cắt tờ giấy thành những mảnh nhỏ. |
-
-## LESSON 02-2000
 
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
@@ -220,8 +189,6 @@ tags: [english, outref, class-03, vocabulary, lesson-20, transitive-verbs]
 | to advertise | /tə ˈædvərˌtaɪz/ | v. | quảng cáo | The store advertises its products online. | /ðə stɔːr ˈædvərˌtaɪzɪz ɪts ˈprɑːdʌkts ˈɑːnˌlaɪn/ | Cửa hàng quảng cáo sản phẩm trực tuyến. |
 | to photograph | /tə ˈfoʊtəˌɡræf/ | v. | chụp ảnh | She photographed the beautiful sunset. | /ʃi ˈfoʊtəˌɡræft ðə ˈbjuːtəfəl ˈsʌnˌset/ | Cô ấy chụp ảnh cảnh hoàng hôn tuyệt đẹp. |
 | to store | /tə stɔːr/ | v. | lưu trữ; cất giữ | Store the files in this folder. | /stɔːr ðə faɪlz ɪn ðɪs ˈfoʊldər/ | Hãy lưu trữ các tệp trong thư mục này. |
-
-## LESSON 04-2000
 
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
@@ -256,8 +223,6 @@ tags: [english, outref, class-03, vocabulary, lesson-20, transitive-verbs]
 | to call off | /tə kɔːl ɔːf/ | v. phr. | hủy bỏ | They called off the meeting. | /ðeɪ kɔːld ɔːf ðə ˈmiːtɪŋ/ | Họ đã hủy cuộc họp. |
 | to delay | /tə dɪˈleɪ/ | v. | trì hoãn; làm chậm trễ | The rain delayed our trip. | /ðə reɪn dɪˈleɪd aʊər trɪp/ | Cơn mưa đã làm chuyến đi của chúng tôi bị trì hoãn. |
 
-## LESSON 02-3000
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | to smoke | /tə smoʊk/ | v. | hút thuốc | He does not smoke cigarettes. | /hi dʌz nɑːt smoʊk ˌsɪɡəˈrets/ | Anh ấy không hút thuốc lá. |
@@ -276,11 +241,3 @@ tags: [english, outref, class-03, vocabulary, lesson-20, transitive-verbs]
 | to notify | /tə ˈnoʊtəˌfaɪ/ | v. | thông báo | Please notify me of any changes. | /pliːz ˈnoʊtəˌfaɪ mi əv ˈeni ˈtʃeɪndʒɪz/ | Vui lòng thông báo cho tôi về mọi thay đổi. |
 | to please | /tə pliːz/ | v. | làm hài lòng | The gift pleased her very much. | /ðə ɡɪft pliːzd hər ˈveri mʌtʃ/ | Món quà khiến cô ấy rất hài lòng. |
 | to hire | /tə haɪər/ | v. | thuê; tuyển dụng | The company hired two developers. | /ðə ˈkʌmpəni ˈhaɪərd tuː dɪˈveləpərz/ | Công ty đã tuyển hai lập trình viên. |
-
-
-## Related Notes
-
-- [[0 - Vocabulary Index|Class 03 — Vocabulary Index]]
-- [[../00 - lesson/20 - List 1 - The Transitive Verbs|Lesson 20 — Source list]]
-- [[../01 - Grammar/00 - Grammar - By Lesson|Grammar by Lesson]]
-- [[../../00 - Tong quan|OUTREF — English Learning Hub]]
