@@ -1,3 +1,12 @@
+---
+title: "01 - Where - Place — Vocabulary"
+type: vocabulary
+status: active
+updated: 2026-12-24
+source: "Class 03 vocabulary notes, Lesson 01: Where - Place"
+tags: [english, outref, class-03, vocabulary, lesson-01, place, prepositions]
+---
+
 # 01 - Where - Place — Vocabulary
 
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
