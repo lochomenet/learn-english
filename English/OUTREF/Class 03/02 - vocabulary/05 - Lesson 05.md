@@ -3,7 +3,6 @@ title: "05 - Why and Reasons — Vocabulary"
 type: vocabulary
 status: active
 updated: 2026-12-24
-source: "Class 03 vocabulary notes, Lesson 05: Why and Reasons"
 tags: [english, outref, class-03, vocabulary, lesson-05, reasons, cause]
 ---
 
