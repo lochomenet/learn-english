@@ -3,7 +3,6 @@ title: "02 - 3 Verb Functions — Vocabulary"
 type: vocabulary
 status: active
 updated: 2026-12-24
-source: "Learner notebook photos, Lesson 2: 3 Verb Function"
 tags: [english, outref, class-03, vocabulary, lesson-02, verb-functions]
 ---
 
