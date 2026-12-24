@@ -1,3 +1,12 @@
+---
+title: "11 - Adjective and Preposition — Vocabulary"
+type: vocabulary
+status: active
+updated: 2026-12-24
+source: "Class 03 vocabulary notes, Lesson 11: Adjective and Preposition"
+tags: [english, outref, class-03, vocabulary, lesson-11, adjectives, prepositions]
+---
+
 # 11 - Adjective and Preposition — Vocabulary
 
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
