@@ -7,13 +7,6 @@ source: "Class 03 vocabulary notes, Lesson 14: Talking About Your Job or School;
 tags: [english, outref, class-03, vocabulary, lesson-14, work, school, verb-functions]
 ---
 
-# 14 - Talking About Your Job or School — Vocabulary
-
-> [!note] Nguồn
-> Cụm từ được trích từ hai bảng Verb Functions ở trang 54–55 của giáo trình. Giữ các dạng viết tắt `sb` và `st` theo bản in. Những mục đã có trong Vocabulary các Lesson trước được ghi ở phần cuối để tránh tạo duplicate. Ví dụ, IPA câu ví dụ và bản dịch được trình bày trực tiếp trong bảng.
-
-## VF1 — Verb Function 1
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | to study | /tə ˈstʌdi/ | v. phr. | học | I study English every evening. | /aɪ ˈstʌdi ˈɪŋɡlɪʃ ˈɛvri ˈivnɪŋ/ | Tôi học tiếng Anh mỗi tối. |
@@ -28,8 +21,6 @@ tags: [english, outref, class-03, vocabulary, lesson-14, work, school, verb-func
 | to travel | /tə ˈtrævəl/ | v. phr. | đi du lịch | I want to travel around Vietnam. | /aɪ wɑːnt tə ˈtrævəl əˈraʊnd ˌviːɛtˈnɑːm/ | Tôi muốn du lịch khắp Việt Nam. |
 | to fly | /tə flaɪ/ | v. phr. | bay | We usually fly to Hanoi. | /wi ˈjuːʒuəli flaɪ tə hæˈnɔɪ/ | Chúng tôi thường bay đến Hà Nội. |
 | to dive | /tə daɪv/ | v. phr. | lặn | They learned to dive last summer. | /ðeɪ lɝːnd tə daɪv læst ˈsʌmər/ | Họ đã học lặn vào mùa hè năm ngoái. |
-
-## VF2 — Verb Function 2
 
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
@@ -58,8 +49,6 @@ tags: [english, outref, class-03, vocabulary, lesson-14, work, school, verb-func
 | to enter into a contest | /tə ˈentər ˈɪntu ə ˈkɑːntest/ | v. phr. | tham gia một cuộc thi | Did you ever go into a contest? | /dɪd ju ˈɛvər ɡoʊ ˈɪntu ə ˈkɑːntɛst/ | Bạn đã từng tham gia một cuộc thi chưa? |
 | to rent a studio | /tə rent ə ˈstuːdioʊ/ | v. phr. | thuê một xưởng/phòng vẽ | Yes, I rented it last week. | /jɛs aɪ ˈrɛntɪd ɪt læst wiːk/ | Vâng, tôi đã thuê nó vào tuần trước. |
 
-## VF3 — Verb Function 3
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | to be good at | /tə bi ɡʊd æt/ | v. phr. | giỏi về | My sister is good at drawing. | /maɪ ˈsɪstər ɪz ɡʊd æt ˈdrɔːɪŋ/ | Em gái tôi giỏi vẽ. |
@@ -79,8 +68,6 @@ tags: [english, outref, class-03, vocabulary, lesson-14, work, school, verb-func
 | to be a well-known artist | /tə bi ə ˌwel ˈnoʊn ˈɑːrtɪst/ | v. phr. | nghệ sĩ nổi tiếng | She wants to be a well-known artist. | /ʃi wɑːnts tə bi ə ˌwɛl ˈnoʊn ˈɑːrtɪst/ | Cô ấy muốn trở thành một nghệ sĩ nổi tiếng. |
 | to be a conservative artist | /tə bi ə kənˈsɝːvətɪv ˈɑːrtɪst/ | v. phr. | nghệ sĩ theo khuynh hướng bảo thủ | He is a conservative artist. | /hi ɪz ə kənˈsɝːvətɪv ˈɑːrtɪst/ | Anh ấy là một nghệ sĩ theo khuynh hướng bảo thủ. |
 | to be a liberal artist | /tə bi ə ˈlɪbərəl ˈɑːrtɪst/ | v. phr. | nghệ sĩ theo khuynh hướng tự do | She is a liberal artist. | /ʃi ɪz ə ˈlɪbərəl ˈɑːrtɪst/ | Cô ấy là một nghệ sĩ theo khuynh hướng tự do. |
-
-## VF4 — Verb Function 4
 
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
@@ -105,9 +92,3 @@ tags: [english, outref, class-03, vocabulary, lesson-14, work, school, verb-func
 | to donate a painting to sb | /tə ˈdoʊˌneɪt ə ˈpeɪntɪŋ tə ˈsʌmbɑːdi/ | v. phr. | tặng/hiến tặng một bức tranh cho ai | She donated a painting to the museum. | /ʃi ˈdoʊˌneɪtɪd ə ˈpeɪntɪŋ tə ðə mjuˈziːəm/ | Cô ấy đã tặng một bức tranh cho bảo tàng. |
 | to explain a painting to sb | /tə ɪkˈspleɪn ə ˈpeɪntɪŋ tə ˈsʌmbɑːdi/ | v. phr. | giải thích một bức tranh cho ai | The guide explained the painting to us. | /ðə ɡaɪd ɪkˈspleɪnd ðə ˈpeɪntɪŋ tə ʌs/ | Hướng dẫn viên đã giải thích bức tranh cho chúng tôi. |
 | to submit sth to sb | /tə səbˈmɪt ˈsʌmθɪŋ tə ˈsʌmbɑːdi/ | v. phr. | nộp thứ gì cho ai | Please submit your report to the manager. | /pliːz səbˈmɪt jʊr rɪˈpɔːrt tə ðə ˈmænɪdʒər/ | Vui lòng nộp báo cáo cho quản lý. |
-
-## Related Notes
-
-- [[../01 - Grammar/00 - Grammar - By Lesson#Lesson 14 — Talking About Your Job or School|Grammar by Lesson — Lesson 14]]
-- [[../01 - Grammar/01 - Class 03 Grammar Guide#13. Talking About Your Job or School — Lesson 14|Class 03 Grammar Guide]]
-- [[../README|Class 03 — Danh mục bài học]]
