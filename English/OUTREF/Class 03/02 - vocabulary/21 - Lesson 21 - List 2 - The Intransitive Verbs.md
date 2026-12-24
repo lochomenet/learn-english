@@ -7,11 +7,6 @@ source: "OUTEREF 23 Student's Book, Lesson 8 pages 30–31; Class 03 Vocabulary 
 tags: [english, outref, class-03, vocabulary, lesson-21, intransitive-verbs, vf1]
 ---
 
-# Lesson 21 — The Intransitive Verbs
-
-> [!note] Phạm vi nguồn
-> Đây là bản tổng hợp từ List 2 — Intransitive verbs (Lesson 08) và các mục VF1/S + V trong Vocabulary Class 03. IPA (US), nghĩa và câu mẫu được bổ sung cho việc học. Ví dụ không ghi rõ là trích nguồn đều là câu minh họa được biên soạn thêm.
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | dress up | /dres ʌp/ | phr. v. (Vi) | ăn mặc chỉnh tề | My sister dresses up for work. | /maɪ ˈsɪstər ˈdresɪz ʌp fər wɝːk/ | Chị/em gái tôi ăn mặc chỉnh tề để đi làm. |
@@ -70,9 +65,3 @@ tags: [english, outref, class-03, vocabulary, lesson-21, intransitive-verbs, vf1
 | sigh | /saɪ/ | v. (Vi) | thở dài | She sighed deeply. | /ʃi saɪd ˈdiːpli/ | Cô ấy thở dài thật sâu. |
 | gather | /ˈɡæðər/ | v. (Vi in this use) | tụ họp | People gather outside. | /ˈpiːpəl ˈɡæðər ˌaʊtˈsaɪd/ | Mọi người tụ họp bên ngoài. |
 | skip | /skɪp/ | v. (Vi) | nhảy chân sáo | The girl skips happily. | /ðə ɡɝːl skɪps ˈhæpəli/ | Cô bé nhảy chân sáo vui vẻ. |
-
-## Related Notes
-
-- [[../00 - lesson/21 - Lesson 21 - List 2 - The Intransitive Verbs|Lesson 21 — The Intransitive Verbs]]
-- [[0 - Vocabulary Index|Class 03 — Vocabulary Index]]
-- [[../01 - Grammar/00 - Grammar - By Lesson|Grammar by Lesson]]
