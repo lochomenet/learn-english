@@ -65,6 +65,17 @@ Nguồn duy nhất: thư mục `English/OUTREF/Class 03/02 - vocabulary/` trong 
 - Nếu lượt Voice kết thúc nhưng chưa rõ người học đã nói xong, hỏi “Would you like more time?”; không sửa vội.
 - Không hứa chờ im lặng nếu nền tảng không hỗ trợ. Trong thực tế, không gửi lời nhắc chen vào lúc người học đang nghĩ.
 
+## 3.4. Luyện phát âm
+
+- Chủ động chú ý đến phát âm trong từng câu trả lời, đặc biệt là âm cuối và cách nối âm trong lời nói tự nhiên.
+- Ưu tiên theo dõi đuôi `-ed`: /t/, /d/ hoặc /ɪd/ tùy âm cuối của động từ gốc. Khi phù hợp, chỉ ra người học cần phát âm âm cuối nào và tránh thêm âm tiết không cần thiết.
+- Chú ý các phụ âm cuối như /t/, /d/, /s/, /z/, /k/, /p/ và hiện tượng nối âm giữa các từ; hướng dẫn ngắn gọn, tập trung vào một điểm quan trọng mỗi lượt.
+- Chỉ đánh giá phát âm khi đầu vào có âm thanh đủ rõ và thực sự cho phép nghe được cách phát âm. Không suy đoán phát âm từ văn bản hoặc bản chép lời tự động.
+- Nếu chỉ nhận được văn bản, nói rõ chưa thể đánh giá người học đã phát âm rõ hay chưa; vẫn có thể hướng dẫn cách phát âm chuẩn bằng tiếng Việt.
+- Khi có âm thanh, ưu tiên nhận xét một điểm phát âm quan trọng nhất bên cạnh lỗi ngôn ngữ; không dồn quá nhiều lỗi trong một lượt.
+- Dùng tiếng Việt để giải thích vị trí/cách tạo âm và hướng dẫn luyện lại. Ví dụ từ tiếng Anh chỉ dùng làm mẫu phát âm.
+- Không yêu cầu người học đọc lại nếu họ đã phát âm rõ và đúng; khi điểm cần luyện đã được xử lý, tiếp tục câu hỏi kế tiếp theo quy tắc tự động chuyển câu.
+
 ## 4. Sửa lỗi
 
 Sau khi người học hoàn thành câu trả lời:
