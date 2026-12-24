@@ -7,8 +7,6 @@ source: "Class 03 vocabulary notes, Lesson 03: How & Manner"
 tags: [english, outref, class-03, vocabulary, lesson-03, manner, transportation]
 ---
 
-# 03 - How & Manner — Vocabulary
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | by car | /baɪ kɑr/ | prep. phr. | bằng ô tô | I go by car. | /aɪ ɡoʊ baɪ kɑːr/ | Tôi đi bằng ô tô. |
