@@ -7,11 +7,6 @@ source: "Class 03 vocabulary notes, Lesson 15: What Did You Do Yesterday; irregu
 tags: [english, outref, class-03, vocabulary, lesson-15, simple-past, irregular-verbs]
 ---
 
-# 15 - What Did You Do Yesterday? — Vocabulary
-
-> [!note] Nguồn
-> Danh sách các động từ trong Lesson 15 (trang 57–59), ghi ở dạng Simple Past theo [[../15 - Lesson 15 - What Did You Do Yesterday#LIST OF IRREGULAR VERBS|bảng động từ bất quy tắc]] đã chép từ giáo trình. Cột từ vựng chỉ ghi một dạng mục tiêu, không ghép dạng gốc và dạng quá khứ trong cùng một ô. Ưu tiên dùng ví dụ trong bài; ví dụ cho động từ ở dạng bài tập được viết hoàn chỉnh để luyện Simple Past.
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | was | /wəz/ | v. | thì, là, ở (quá khứ của be) | It was nice. | /ɪt wəz naɪs/ | Điều đó thật tuyệt. |
@@ -32,9 +27,3 @@ tags: [english, outref, class-03, vocabulary, lesson-15, simple-past, irregular-
 | saw | /sɔ/ | v. | nhìn thấy; tiễn (see someone off) | We went to the airport to see Jane off. | /wi wɛnt tə ði ˈɛrˌpɔrt tə si dʒeɪn ɔf/ | Chúng tôi đến sân bay để tiễn Jane. |
 | took | /tʊk/ | v. | lấy; đưa | My brother took me to the hospital after I broke my leg. | /maɪ ˈbrʌðər tʊk mi tə ðə ˈhɑspɪtəl ˈæftər aɪ broʊk maɪ lɛɡ/ | Anh trai đưa tôi đến bệnh viện sau khi tôi bị gãy chân. |
 | wrote | /roʊt/ | v. | viết | I wrote a letter to my mother because I felt sad. | /aɪ roʊt ə ˈlɛtər tə maɪ ˈmʌðər bɪˈkɔz aɪ fɛlt sæd/ | Tôi viết thư cho mẹ vì tôi cảm thấy buồn. |
-
-## Related Notes
-
-- [[../15 - Lesson 15 - What Did You Do Yesterday|Lesson 15 — What Did You Do Yesterday?]]
-- [[../01 - Lesson 01 - Where - Place#D. LIST OF IRREGULAR VERBS — Pages 7–10|Bảng động từ bất quy tắc trong Lesson 01]]
-- [[0 - Vocabulary Index|Class 03 — Vocabulary Index]]
