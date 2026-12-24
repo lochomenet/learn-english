@@ -1,3 +1,12 @@
+---
+title: "06 - What For - Purpose — Vocabulary"
+type: vocabulary
+status: active
+updated: 2026-12-24
+source: "Class 03 vocabulary notes, Lesson 06: Purpose"
+tags: [english, outref, class-03, vocabulary, lesson-06, purpose, infinitives]
+---
+
 # 06 - What For - Purpose — Vocabulary
 
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
