@@ -1,3 +1,12 @@
+---
+title: "14 - Talking About Your Job or School — Vocabulary"
+type: vocabulary
+status: active
+updated: 2026-12-24
+source: "Class 03 vocabulary notes, Lesson 14: Talking About Your Job or School; Verb Functions tables"
+tags: [english, outref, class-03, vocabulary, lesson-14, work, school, verb-functions]
+---
+
 # 14 - Talking About Your Job or School — Vocabulary
 
 > [!note] Nguồn
