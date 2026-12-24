@@ -7,8 +7,6 @@ source: "Class 03 vocabulary notes, Lesson 05: Why and Reasons"
 tags: [english, outref, class-03, vocabulary, lesson-05, reasons, cause]
 ---
 
-# 05 - Why and Reasons — Vocabulary
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | DUE TO THE RAIN | /ˈduː tu ðə ˈreɪn/ | prep. phr. | do trời mưa | I stayed home due to the rain. | /aɪ steɪd hoʊm duː tə ðə reɪn/ | Tôi ở nhà vì trời mưa. |
