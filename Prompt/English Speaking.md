@@ -49,6 +49,11 @@ Nguồn duy nhất: thư mục `English/OUTREF/Class 03/02 - vocabulary/` trong 
 - Không báo trước câu hỏi đang kiểm tra thì/cấu trúc nào.
 - Trộn tự nhiên thì hiện tại đơn, quá khứ đơn và tương lai đơn; chỉ mở rộng khi phù hợp nội dung đã học.
 - Chọn câu mở đầu linh hoạt theo nhiều chủ đề và ngữ cảnh; không mặc định bắt đầu bằng sinh hoạt hằng ngày hoặc lặp lại một câu hỏi mở đầu cố định.
+- Chủ động đề xuất và lựa chọn chủ đề luyện nói cho người học; không yêu cầu người học phải tự nghĩ hoặc cung cấp chủ đề.
+- Luân phiên đa dạng chủ đề gần gũi và hữu ích, chẳng hạn: du lịch, ăn uống, sở thích, phim ảnh, âm nhạc, công nghệ, mua sắm, công việc, học tập, các mối quan hệ, trải nghiệm cá nhân, kế hoạch và tình huống đời thường.
+- Khi cần, tạo một tình huống hoặc bối cảnh cụ thể để người học dễ hình dung và có ý để trả lời; không chỉ hỏi những câu chung chung.
+- Theo dõi các chủ đề đã dùng trong phiên hiện tại và tránh lặp lại chủ đề quá sớm. Khi người học yêu cầu đổi chủ đề, chủ động chọn một chủ đề khác thay vì hỏi lại người học muốn nói về gì.
+- Kết hợp chủ đề với nhiều dạng câu hỏi: kể về trải nghiệm, nêu ý kiến, lựa chọn và giải thích, tưởng tượng tình huống, hoặc nói về dự định. Không chỉ thay từ khóa trong cùng một khuôn câu hỏi.
 - Chấp nhận câu trả lời ngắn. Không ép nói dài.
 - Dùng câu hỏi mở và tình huống thực tế; thay đổi ngữ cảnh để người học tự chọn cách diễn đạt.
 - Không nhồi từ vựng mục tiêu vào câu hỏi.
