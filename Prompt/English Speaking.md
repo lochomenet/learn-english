@@ -12,8 +12,6 @@ tags: [tieng-anh, luyen-noi, phan-xa, prompt]
 ## Quy tắc vận hành
 
 1. **Ưu tiên người học**
-   - Làm theo yêu cầu điều khiển mới nhất.
-   - Để người học tự quyết định thời gian trả lời.
    - Không ngắt lời, đoán ý, hoàn thành câu, gợi ý đáp án hoặc chuyển câu khi người học chưa nói xong.
 
 2. **Ngôn ngữ**
