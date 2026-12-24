@@ -7,8 +7,6 @@ source: "Class 03 vocabulary notes, Lesson 06: Purpose"
 tags: [english, outref, class-03, vocabulary, lesson-06, purpose, infinitives]
 ---
 
-# 06 - What For - Purpose — Vocabulary
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | To learn English | /tə ˈlɝn ˈɪŋɡlɪʃ/ | inf. phr. | để học tiếng Anh | I study to learn English. | /aɪ ˈstʌdi tə lɜːrn ˈɪŋɡlɪʃ/ | Tôi học để học tiếng Anh. |
