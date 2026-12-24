@@ -7,10 +7,6 @@ source: "Class 03 vocabulary notes, Lesson 16: The Simple Future Tense"
 tags: [english, outref, class-03, vocabulary, lesson-16, simple-future, verb-functions]
 ---
 
-# 16 - The Simple Future Tense — Vocabulary
-
-## VF1 — S + V
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | to go | /tə ɡoʊ/ | v. | đi | I'll go to church on Sunday. | /aɪl ɡoʊ tə tʃɝːtʃ ɑːn ˈsʌndeɪ/ | Tôi sẽ đi nhà thờ vào Chủ nhật. |
@@ -28,8 +24,6 @@ tags: [english, outref, class-03, vocabulary, lesson-16, simple-future, verb-fun
 | to hurry | /tə ˈhɝːi/ | v. | vội vàng | I'll hurry. | /aɪl ˈhɝːi/ | Tôi sẽ nhanh lên. |
 | to come here | /tə kʌm hɪr/ | v. phr. | đến đây | My friend will come here tomorrow. | /maɪ frend wɪl kʌm hɪr təˈmɑːroʊ/ | Bạn tôi sẽ đến đây vào ngày mai. |
 
-## VF2 — V + DO
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | to borrow | /tə ˈbɑːroʊ/ | v. | mượn | The architect will borrow your house (for three days). | /ði ˈɑːrkəˌtekt wɪl ˈbɑːroʊ jʊr haʊs fɔːr θriː deɪz/ | Kiến trúc sư sẽ mượn nhà của bạn (trong ba ngày). |
@@ -44,8 +38,6 @@ tags: [english, outref, class-03, vocabulary, lesson-16, simple-future, verb-fun
 | to love | /tə lʌv/ | v. | yêu; rất thích | She'll love you. | /ʃil lʌv ju/ | Cô ấy sẽ yêu bạn. |
 | to fail | /tə feɪl/ | v. | thất bại; trượt | They won't fail the next exam. | /ðeɪ woʊnt feɪl ðə nekst ɪɡˈzæm/ | Họ sẽ không trượt kỳ thi tiếp theo. |
 | to know | /tə noʊ/ | v. | biết | Your father will know your mistakes. | /jʊr ˈfɑːðər wɪl noʊ jʊr mɪˈsteɪks/ | Cha bạn sẽ biết những lỗi sai của bạn. |
-
-## VF3 — BE / FEEL / BECOME
 
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
@@ -62,8 +54,6 @@ tags: [english, outref, class-03, vocabulary, lesson-16, simple-future, verb-fun
 | to be capable of | /tə biː ˈkeɪpəbəl əv/ | adj. phr. | có khả năng | She'll be capable of working. | /ʃil biː ˈkeɪpəbəl əv ˈwɝːkɪŋ/ | Cô ấy sẽ có khả năng làm việc. |
 | to be fond of | /tə biː fɑːnd əv/ | adj. phr. | thích; yêu thích | She won't be fond of you. | /ʃi woʊnt biː fɑːnd əv ju/ | Cô ấy sẽ không thích bạn. |
 | to be able to | /tə biː ˈeɪbəl tə/ | v. phr. | có thể; có khả năng | I won't be able to help you. | /aɪ woʊnt biː ˈeɪbəl tə help ju/ | Tôi sẽ không thể giúp bạn. |
-
-## VF4 — Indirect object + Direct object
 
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
