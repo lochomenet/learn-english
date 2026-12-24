@@ -1,3 +1,12 @@
+---
+title: "16 - The Simple Future Tense — Vocabulary"
+type: vocabulary
+status: active
+updated: 2026-12-24
+source: "Class 03 vocabulary notes, Lesson 16: The Simple Future Tense"
+tags: [english, outref, class-03, vocabulary, lesson-16, simple-future, verb-functions]
+---
+
 # 16 - The Simple Future Tense — Vocabulary
 
 ## VF1 — S + V
