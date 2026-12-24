@@ -7,8 +7,6 @@ source: "Class 03 vocabulary notes, Lesson 08: Phrasal Verbs"
 tags: [english, outref, class-03, vocabulary, lesson-08, phrasal-verbs]
 ---
 
-# 08 - Phrasal Verbs — Vocabulary
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | brush up on | /brʌʃ ʌp ɑn/ | phr. v. | ôn lại | I brush up on grammar. | /aɪ brʌʃ ʌp ɑn ˈɡræmər/ | Tôi ôn lại ngữ pháp. |
