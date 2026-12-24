@@ -7,8 +7,6 @@ source: "Class 03 vocabulary notes, Lesson 10: Adjectives"
 tags: [english, outref, class-03, vocabulary, lesson-10, adjectives]
 ---
 
-# 10 - Adjectives — Vocabulary
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | kind | /kaɪnd/ | adj. | tốt bụng | She is kind. | /ʃi ɪz kaɪnd/ | Cô ấy tốt bụng. |
