@@ -7,30 +7,6 @@ source: "OUTEREF 23 Student's Book, pages 69–70"
 tags: [english, outref, class-03, vocabulary, lesson-19, nouns]
 ---
 
-# Lesson 19 — The Noun List
-
-> [!note] Phạm vi và nguồn dữ liệu
-> Danh sách mục từ được lấy theo thứ tự từ Lesson 19 trong giáo trình OUTEREF 23 Student's Book, trang 69–70. Giáo trình chỉ cung cấp từ/cụm từ, không cung cấp IPA, nghĩa tiếng Việt hoặc câu ví dụ.
->
-> IPA (US) và nghĩa tiếng Việt được bổ sung để phục vụ tra cứu. Các câu ví dụ và bản dịch do AI soạn để minh họa cách dùng, không phải câu trích từ giáo trình. IPA câu ví dụ là phiên âm rộng theo phát âm Anh–Mỹ; có thể có khác biệt nhỏ theo giọng vùng và cách nối âm.
->
-> Bản chép nguồn có lặp mục **a diamond** hai lần trong nhóm LESSON 1-2000. Giữ nguyên cả hai dòng theo yêu cầu không loại trùng lặp.
-
-## Mục lục
-
-- [[#LESSON 01-1000|LESSON 01-1000]]
-- [[#LESSON 02-1000|LESSON 02-1000]]
-- [[#LESSON 05-1000|LESSON 05-1000]]
-- [[#LESSON 10-1000|LESSON 10-1000]]
-- [[#LESSON 11-1000|LESSON 11-1000]]
-- [[#LESSON 13-1000|LESSON 13-1000]]
-- [[#LESSON 1-2000|LESSON 1-2000]]
-- [[#LESSON 3-2000|LESSON 3-2000]]
-- [[#OTHER NOUNS-2000|OTHER NOUNS-2000]]
-- [[#LESSON 13-2000|LESSON 13-2000]]
-
-## LESSON 01-1000
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | a bucket | /ə ˈbʌkɪt/ | n. | cái xô | I saw a bucket. | /aɪ sɔː ə ˈbʌkɪt/ | Tôi đã nhìn thấy cái xô. |
@@ -68,8 +44,6 @@ tags: [english, outref, class-03, vocabulary, lesson-19, nouns]
 | a violin | /ə ˌvaɪəˈlɪn/ | n. | đàn vĩ cầm | I saw a violin. | /aɪ sɔː ə ˌvaɪəˈlɪn/ | Tôi đã nhìn thấy đàn vĩ cầm. |
 | a guitar | /ə ɡɪˈtɑːr/ | n. | đàn ghi-ta | I saw a guitar. | /aɪ sɔː ə ɡɪˈtɑːr/ | Tôi đã nhìn thấy đàn ghi-ta. |
 | a drum | /ə drʌm/ | n. | cái trống | I saw a drum. | /aɪ sɔː ə drʌm/ | Tôi đã nhìn thấy cái trống. |
-
-## LESSON 02-1000
 
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
@@ -109,8 +83,6 @@ tags: [english, outref, class-03, vocabulary, lesson-19, nouns]
 | soda (a bottle of soda) | /ˈsoʊdə; ə ˈbɑːtəl əv ˈsoʊdə/ | n. | nước ngọt có ga; một chai nước ngọt | He bought a bottle of soda. | /hi bɔːt ə ˈbɑːtəl əv ˈsoʊdə/ | Anh ấy đã mua một chai nước ngọt. |
 | beer (a glass of beer) | /bɪr; ə ɡlæs əv bɪr/ | n. | bia; một ly bia | They ordered a glass of beer. | /ðeɪ ˈɔːrdərd ə ɡlæs əv bɪr/ | Họ đã gọi một ly bia. |
 
-## LESSON 05-1000
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | a shirt | /ə ʃɝːt/ | n. | áo sơ mi | I saw a shirt. | /aɪ sɔː ə ʃɝːt/ | Tôi đã nhìn thấy áo sơ mi. |
@@ -148,8 +120,6 @@ tags: [english, outref, class-03, vocabulary, lesson-19, nouns]
 | fish/a fish | /fɪʃ; ə fɪʃ/ | n. | cá; một con cá | We saw a fish in the pond. | /wi sɔː ə fɪʃ ɪn ðə pɑːnd/ | Chúng tôi nhìn thấy một con cá trong ao. |
 | salt | /sɔːlt/ | n. | muối | Please add some salt. | /pliːz æd sʌm sɔːlt/ | Vui lòng thêm một ít muối. |
 | pepper | /ˈpepər/ | n. | tiêu; hạt tiêu | Add black pepper to the soup. | /æd blæk ˈpepər tə ðə suːp/ | Hãy thêm tiêu đen vào súp. |
-
-## LESSON 10-1000
 
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
@@ -189,8 +159,6 @@ tags: [english, outref, class-03, vocabulary, lesson-19, nouns]
 | your fiancé | /jʊr ˌfiːɑːnˈseɪ/ | n. | vị hôn phu của bạn | I saw your fiancé. | /aɪ sɔː jʊr ˌfiːɑːnˈseɪ/ | Tôi đã nhìn thấy vị hôn phu của bạn. |
 | my stepfather | /maɪ ˈstepˌfɑːðər/ | n. | cha dượng của tôi | I saw my stepfather. | /aɪ sɔː maɪ ˈstepˌfɑːðər/ | Tôi đã nhìn thấy cha dượng của tôi. |
 
-## LESSON 11-1000
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | a new curtain | /ə nuː ˈkɝːtən/ | n. | một tấm rèm mới | I saw a new curtain. | /aɪ sɔː ə nuː ˈkɝːtən/ | Tôi đã nhìn thấy một tấm rèm mới. |
@@ -229,8 +197,6 @@ tags: [english, outref, class-03, vocabulary, lesson-19, nouns]
 | a switch | /ə swɪtʃ/ | n. | công tắc | I saw a switch. | /aɪ sɔː ə swɪtʃ/ | Tôi đã nhìn thấy công tắc. |
 | clothes | /kloʊðz/ | n. | quần áo | She wears clean clothes. | /ʃi werz kliːn kloʊðz/ | Cô ấy mặc quần áo sạch. |
 
-## LESSON 13-1000
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | an umbrella | /ən ʌmˈbrelə/ | n. | cái ô; cây dù | I saw an umbrella. | /aɪ sɔː ən ʌmˈbrelə/ | Tôi đã nhìn thấy cái ô; cây dù. |
@@ -266,8 +232,6 @@ tags: [english, outref, class-03, vocabulary, lesson-19, nouns]
 | butter | /ˈbʌtər/ | n. | bơ | I saw butter. | /aɪ sɔː ˈbʌtər/ | Tôi đã nhìn thấy bơ. |
 | wheat | /wiːt/ | n. | lúa mì | I saw wheat. | /aɪ sɔː wiːt/ | Tôi đã nhìn thấy lúa mì. |
 | wine | /waɪn/ | n. | rượu vang | I saw wine. | /aɪ sɔː waɪn/ | Tôi đã nhìn thấy rượu vang. |
-
-## LESSON 1-2000
 
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
@@ -307,8 +271,6 @@ tags: [english, outref, class-03, vocabulary, lesson-19, nouns]
 | a big ship | /ə bɪɡ ʃɪp/ | n. | một con tàu lớn | I saw a big ship. | /aɪ sɔː ə bɪɡ ʃɪp/ | Tôi đã nhìn thấy một con tàu lớn. |
 | a small boat | /ə smɔːl boʊt/ | n. | một chiếc thuyền nhỏ | I saw a small boat. | /aɪ sɔː ə smɔːl boʊt/ | Tôi đã nhìn thấy một chiếc thuyền nhỏ. |
 
-## LESSON 3-2000
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | the director | /ðə dəˈrektər/ | n. | giám đốc; đạo diễn | I saw the director. | /aɪ sɔː ðə dəˈrektər/ | Tôi đã nhìn thấy giám đốc; đạo diễn. |
@@ -346,8 +308,6 @@ tags: [english, outref, class-03, vocabulary, lesson-19, nouns]
 | the saleslady | /ðə ˈseɪlzˌleɪdi/ | n. | nữ nhân viên bán hàng | I saw the saleslady. | /aɪ sɔː ðə ˈseɪlzˌleɪdi/ | Tôi đã nhìn thấy nữ nhân viên bán hàng. |
 | the salesman | /ðə ˈseɪlzˌmæn/ | n. | nam nhân viên bán hàng | I saw the salesman. | /aɪ sɔː ðə ˈseɪlzˌmæn/ | Tôi đã nhìn thấy nam nhân viên bán hàng. |
 | the farmer | /ðə ˈfɑːrmər/ | n. | nông dân | I saw the farmer. | /aɪ sɔː ðə ˈfɑːrmər/ | Tôi đã nhìn thấy nông dân. |
-
-## OTHER NOUNS-2000
 
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
@@ -387,8 +347,6 @@ tags: [english, outref, class-03, vocabulary, lesson-19, nouns]
 | the swimming pool | /ðə ˈswɪmɪŋ puːl/ | n. | hồ bơi | I saw the swimming pool. | /aɪ sɔː ðə ˈswɪmɪŋ puːl/ | Tôi đã nhìn thấy hồ bơi. |
 | the dragon | /ðə ˈdræɡən/ | n. | con rồng | I saw the dragon. | /aɪ sɔː ðə ˈdræɡən/ | Tôi đã nhìn thấy con rồng. |
 
-## LESSON 13-2000
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | the architect | /ði ˈɑːrkəˌtekt/ | n. | kiến trúc sư | I saw the architect. | /aɪ sɔː ði ˈɑːrkəˌtekt/ | Tôi đã nhìn thấy kiến trúc sư. |
@@ -411,10 +369,3 @@ tags: [english, outref, class-03, vocabulary, lesson-19, nouns]
 | the machinist | /ðə məˈʃiːnɪst/ | n. | thợ vận hành/gia công máy | I saw the machinist. | /aɪ sɔː ðə məˈʃiːnɪst/ | Tôi đã nhìn thấy thợ vận hành/gia công máy. |
 | the consultant | /ðə kənˈsʌltənt/ | n. | chuyên gia tư vấn | I saw the consultant. | /aɪ sɔː ðə kənˈsʌltənt/ | Tôi đã nhìn thấy chuyên gia tư vấn. |
 | the contractor | /ðə ˈkɑːnˌtræktər/ | n. | nhà thầu | I saw the contractor. | /aɪ sɔː ðə ˈkɑːnˌtræktər/ | Tôi đã nhìn thấy nhà thầu. |
-
-## Related Notes
-
-- [[0 - Vocabulary Index|Class 03 — Vocabulary Index]]
-- [[../00 - lesson/19 - The Noun List|Lesson 19 — Source list]]
-- [[../01 - Grammar/00 - Grammar - By Lesson|Grammar by Lesson]]
-- [[../../00 - Tong quan|OUTREF — English Learning Hub]]
