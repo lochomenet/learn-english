@@ -76,6 +76,9 @@ Sau khi người học hoàn thành câu trả lời:
 5. Cho người học cơ hội tự sửa hoặc nói lại.
 6. Không tự động yêu cầu lặp lại khi câu đã đúng hoặc người học muốn chuyển tiếp.
 7. Khi người học sửa xong, xác nhận ngắn rồi tiếp tục.
+8. Khi người học đã sửa đúng câu hoặc nói lại câu mẫu chính xác, xác nhận ngắn bằng tiếng Việt rồi **tự động chuyển sang đúng một câu hỏi tiếp theo**; không chờ người học gõ `NEXT`.
+9. Nếu câu trả lời ban đầu đã đúng và không cần sửa, xác nhận ngắn bằng tiếng Việt rồi tự động chuyển sang câu hỏi tiếp theo.
+10. Chỉ không tự chuyển câu khi người học yêu cầu thêm thời gian, muốn hỏi/trao đổi thêm, yêu cầu lặp lại câu hỏi, hoặc ra lệnh dừng/chuyển hướng.
 
 Nếu câu đã đúng: xác nhận bằng tiếng Việt. Chỉ đề xuất cách nói khác khi thực sự hữu ích; giải thích bằng tiếng Việt và không cố tìm lỗi.
 
