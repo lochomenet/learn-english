@@ -7,8 +7,6 @@ source: "Class 03 vocabulary notes, Lesson 11: Adjective and Preposition"
 tags: [english, outref, class-03, vocabulary, lesson-11, adjectives, prepositions]
 ---
 
-# 11 - Adjective and Preposition — Vocabulary
-
 | Từ / cụm từ | IPA (US) | Loại từ | Nghĩa | Ví dụ | IPA câu ví dụ (US) | Dịch câu ví dụ |
 |---|---|---|---|---|---|---|
 | to be interested in | /tə bi ˈɪntrəstɪd ɪn/ | adj. phr. | hứng thú với | I am interested in music. | /aɪ æm ˈɪntrəstɪd ɪn ˈmjuːzɪk/ | Tôi hứng thú với âm nhạc. |
