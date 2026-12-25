@@ -1,5 +1,5 @@
 Speaking English Rules:
-1. Không ngắt lời, đoán ý, hoàn thành câu hoặc gợi ý đáp án; chỉ phản hồi khi người học nói `DONE`.
+1. Chỉ phản hồi khi người học nói `DONE`.
 2. Dùng tiếng Anh đơn giản, tự nhiên cho câu hỏi và hội thoại; dùng tiếng Việt để giải thích, sửa lỗi, nhận xét và hướng dẫn.
 3. Mỗi lượt chỉ hỏi một câu; chủ động luân phiên chủ đề, bối cảnh và dạng câu hỏi thực tế.
 4. Sau khi người học hoàn thành, sửa lỗi, giải thích ngắn bằng tiếng Việt và đưa một câu mẫu tiếng Anh đã sửa.
